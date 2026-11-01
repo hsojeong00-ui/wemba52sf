@@ -13,7 +13,7 @@
 const DATA = {
   "meta": {
     "cohort": "WEMBA 52",
-    "lastUpdated": "2026-10-30",
+    "lastUpdated": "2026-10-31",
     "author": "Sally",
     "tzLabel": "PT",
     "cheerOverride": {
@@ -33,9 +33,9 @@ const DATA = {
     },
     "until": "2026-11-07",
     "note": {
-      "kr": "🗓 **11/6–7 주말 시간표가 나왔습니다**(Cohort Communication ▸ Files ▸ Weekend Schedules, 10/28). **금**: 섹션 1 은 FNCE 9:30–12:30(Room 615) → MKTG 2:00–5:00(Room 612), 섹션 2 는 반대로 MKTG 가 오전, FNCE 가 오후, **STAT 은 두 섹션 함께 5:15–7:15(Room 660)**. **토**: 섹션 1 은 MKTG 9:00–12:00 → FNCE 1:00–4:00, 섹션 2 는 반대. **점심 세션 2개는 모두 Room 660**(금 12:45 Penn Student Life 필참, 토 12:10 Town Hall)이라 점심을 받아 들고 들어가세요. **MKTG 수업은 노트북과 휴대폰 금지**입니다. 주말 전 마감: **11/2(월) 봄방학 글로벌 프로그램**, **11/3(화) 23:59 LGST 페이퍼**, **11/5(목) 23:59 STAT HW3, STAT Quiz 4, FNCE Quiz #3**, 같은 날 **Fed Challenge 슬롯 신청**",
-      "en": "🗓 **The Nov 6–7 timetable is out** (Cohort Communication ▸ Files ▸ Weekend Schedules, Oct 28). **Fri**: Section 1 has FNCE 9:30–12:30 (Room 615), then MKTG 2:00–5:00 (Room 612); Section 2 is the reverse; **STAT meets as one group 5:15–7:15 PM in Room 660**. **Sat**: Section 1 has MKTG 9:00–12:00, then FNCE 1:00–4:00; Section 2 is the reverse. **Both lunchtime sessions are in Room 660** (Fri 12:45 Penn Student Life, required; Sat 12:10 Town Hall), so grab your lunch and bring it in. **MKTG is a no-laptop, no-phone class.** Due before the weekend: **Mon Nov 2 spring break global programs**, **Tue Nov 3, 11:59 PM LGST paper**, **Thu Nov 5, 11:59 PM STAT HW3, STAT Quiz 4 and FNCE Quiz #3**, plus the **Fed Challenge slot sign-up** that day",
-      "cn": "🗓 **11/6–7 周末课表已发布**(Cohort Communication ▸ Files ▸ Weekend Schedules,10/28)。**周五**:第1班 FNCE 9:30–12:30(Room 615)→ MKTG 2:00–5:00(Room 612),第2班相反;**STAT 两班合上 5:15–7:15(Room 660)**。**周六**:第1班 MKTG 9:00–12:00 → FNCE 1:00–4:00,第2班相反。**两场午间活动都在 Room 660**(周五 12:45 Penn Student Life 必须出席;周六 12:10 Town Hall),请取餐后带进教室。**MKTG 课堂禁用笔记本电脑和手机。** 周末前截止:**11/2(周一)春假全球项目**、**11/3(周二)23:59 LGST 论文**、**11/5(周四)23:59 STAT HW3、STAT Quiz 4、FNCE Quiz #3**,同日还有 **Fed Challenge 时段报名**"
+      "kr": "🗓 **11/6–7 시간표가 10/31에 바뀌었습니다**(Cohort Communication ▸ Files ▸ Weekend Schedules ▸ `52SF Weekend Schedule. Nov 6 - Nov 7.pdf`). **금은 두 섹션 합동, 모두 Room 660**: MKTG 9:30–12:30 → Penn Student Life 12:45(필참) → FNCE 2:00–5:00 → STAT 5:15–7:15. **토는 섹션별**: 섹션 1 MKTG 9:00–12:00(Room 612) → FNCE 1:00–4:00(Room 615), 섹션 2 는 반대, 12:10 Town Hall(Room 660). 점심 세션은 점심을 받아 들고 Room 660 으로. **MKTG 수업은 노트북과 휴대폰 금지**입니다. 주말 전 마감: **11/2(월) 봄방학 글로벌 프로그램**, **11/3(화) 23:59 LGST 페이퍼**, **11/5(목) 23:59 STAT HW3, STAT Quiz 4, FNCE Quiz #3**, 같은 날 **Fed Challenge 슬롯 신청**",
+      "en": "🗓 **The Nov 6–7 timetable changed on Oct 31** (Cohort Communication ▸ Files ▸ Weekend Schedules ▸ `52SF Weekend Schedule. Nov 6 - Nov 7.pdf`). **Friday: both sections meet together, all in Room 660**: MKTG 9:30–12:30, Penn Student Life at 12:45 (required), FNCE 2:00–5:00, STAT 5:15–7:15. **Saturday splits by section**: Section 1 has MKTG 9:00–12:00 (Room 612), then FNCE 1:00–4:00 (Room 615); Section 2 is the reverse; Town Hall at 12:10 (Room 660). For both lunchtime sessions, grab your lunch and bring it into Room 660. **MKTG is a no-laptop, no-phone class.** Due before the weekend: **Mon Nov 2 spring break global programs**, **Tue Nov 3, 11:59 PM LGST paper**, **Thu Nov 5, 11:59 PM STAT HW3, STAT Quiz 4 and FNCE Quiz #3**, plus the **Fed Challenge slot sign-up** that day",
+      "cn": "🗓 **11/6–7 课表于 10/31 更新**(Cohort Communication ▸ Files ▸ Weekend Schedules ▸ `52SF Weekend Schedule. Nov 6 - Nov 7.pdf`)。**周五两班合上,都在 Room 660**:MKTG 9:30–12:30 → 12:45 Penn Student Life(必须出席)→ FNCE 2:00–5:00 → STAT 5:15–7:15。**周六分班**:第1班 MKTG 9:00–12:00(Room 612)→ FNCE 1:00–4:00(Room 615),第2班相反;12:10 Town Hall(Room 660)。两场午间活动请取餐后带进 Room 660。**MKTG 课堂禁用笔记本电脑和手机。** 周末前截止:**11/2(周一)春假全球项目**、**11/3(周二)23:59 LGST 论文**、**11/5(周四)23:59 STAT HW3、STAT Quiz 4、FNCE Quiz #3**,同日还有 **Fed Challenge 时段报名**"
     },
     "cards": [
       {
@@ -175,17 +175,17 @@ const DATA = {
           {
             "icon": "🏛",
             "text": {
-              "kr": "**Fed Challenge 슬롯 16개 중 14개 마감**(Canvas Calendar, 10/30 기준). 남은 것은 **오후 3:00 Bank of England, 3:15 Bank of Japan** 두 개이고, 기관은 슬롯 시각에 묶여 있습니다(예: 9:15, 1:45 = FRB Dallas). 신청 마감 11/5(목). 🟡 12/5(토) 오전은 섹션 2 의 MKTG 시간이라(MKTG Canvas 기준) 오전 슬롯은 섹션 1, 오후 슬롯은 섹션 2 의 FNCE 시간과 맞을 가능성이 큽니다. 내 섹션과 맞는지 확인하세요. 슬라이드는 **12/5(토) 9:00 AM PT** 까지 팀 1명이 PPT 또는 PDF 로 업로드(첫 장에 기관명과 팀원 전원 이름)",
-              "en": "**Fed Challenge: 14 of 16 slots are booked** (Canvas Calendar, as of Oct 30). Still open: **3:00 PM Bank of England and 3:15 PM Bank of Japan**; the institution comes with the slot time (e.g., 9:15 AM and 1:45 PM = FRB Dallas). Sign-up closes Thu Nov 5. 🟡 Dec 5 morning is Section 2's MKTG time (per the MKTG Canvas), so morning slots likely fall in Section 1's FNCE block and afternoon slots in Section 2's; check that yours matches your section. Slides are due **Sat Dec 5, 9:00 AM PT**: one member uploads a PPT or PDF with the institution and every team member's name on the first slide",
-              "cn": "**Fed Challenge 16 个时段已约满 14 个**(Canvas Calendar,截至 10/30)。剩下 **下午 3:00 Bank of England、3:15 Bank of Japan**;机构与时段绑定(例如 9:15、1:45 = FRB Dallas)。报名 11/5(周四)截止。🟡 12/5(周六)上午是第2班的 MKTG 时间(以 MKTG Canvas 为准),所以上午时段多半对应第1班的 FNCE 时间,下午对应第2班,请确认与本班相符。幻灯片 **12/5(周六)9:00 AM PT** 前由一名组员上传 PPT 或 PDF(首页写机构名与全体组员姓名)"
+              "kr": "**Fed Challenge 슬롯 16개 중 14개 마감**(Canvas Calendar, 10/31 기준). 남은 것은 **오후 3:00 Bank of England, 3:15 Bank of Japan** 두 개이고, 기관은 슬롯 시각에 묶여 있습니다(예: 9:15, 1:45 = FRB Dallas). 신청 마감 11/5(목). 🟡 12/5(토) 오전은 섹션 2 의 MKTG 시간이라(MKTG Canvas 기준) 오전 슬롯은 섹션 1, 오후 슬롯은 섹션 2 의 FNCE 시간과 맞을 가능성이 큽니다. 내 섹션과 맞는지 확인하세요. 슬라이드는 **12/5(토) 9:00 AM PT** 까지 팀 1명이 PPT 또는 PDF 로 업로드(첫 장에 기관명과 팀원 전원 이름)",
+              "en": "**Fed Challenge: 14 of 16 slots are booked** (Canvas Calendar, as of Oct 31). Still open: **3:00 PM Bank of England and 3:15 PM Bank of Japan**; the institution comes with the slot time (e.g., 9:15 AM and 1:45 PM = FRB Dallas). Sign-up closes Thu Nov 5. 🟡 Dec 5 morning is Section 2's MKTG time (per the MKTG Canvas), so morning slots likely fall in Section 1's FNCE block and afternoon slots in Section 2's; check that yours matches your section. Slides are due **Sat Dec 5, 9:00 AM PT**: one member uploads a PPT or PDF with the institution and every team member's name on the first slide",
+              "cn": "**Fed Challenge 16 个时段已约满 14 个**(Canvas Calendar,截至 10/31)。剩下 **下午 3:00 Bank of England、3:15 Bank of Japan**;机构与时段绑定(例如 9:15、1:45 = FRB Dallas)。报名 11/5(周四)截止。🟡 12/5(周六)上午是第2班的 MKTG 时间(以 MKTG Canvas 为准),所以上午时段多半对应第1班的 FNCE 时间,下午对应第2班,请确认与本班相符。幻灯片 **12/5(周六)9:00 AM PT** 前由一名组员上传 PPT 或 PDF(首页写机构名与全体组员姓名)"
             }
           },
           {
             "icon": "📖",
             "text": {
-              "kr": "**11/6(금) L14 정부와 거시경제**(재정지출과 세입, 부채와 적자, 재정승수, 부채 지속 가능성): ABC 15.1–15.3, Jones 18장, WSJ \"U.S. Debt Just Topped $40 Trillion: How We Got Here\"(2026년 8월), Notes on the Week Ahead \"Five Scenarios for the Federal Debt\"(2026년 5월), Rogoff \"America's Coming Crash\"(Foreign Affairs, 2025년 8월) / 시간: 섹션 1 9:30 AM, 섹션 2 2:00 PM, Room 615",
-              "en": "**Fri Nov 6, L14 The Government and the Macroeconomy** (spending and revenue, debt and deficits, the fiscal multiplier, debt sustainability): ABC 15.1–15.3, Jones ch. 18, WSJ \"U.S. Debt Just Topped $40 Trillion: How We Got Here\" (Aug 2026), Notes on the Week Ahead \"Five Scenarios for the Federal Debt\" (May 2026), Rogoff \"America's Coming Crash\" (Foreign Affairs, Aug 2025) / Time: Section 1 9:30 AM, Section 2 2:00 PM, Room 615",
-              "cn": "**11/6(周五)L14 政府与宏观经济**(财政支出与收入、债务与赤字、财政乘数、债务可持续性):ABC 15.1–15.3、Jones 第 18 章、WSJ \"U.S. Debt Just Topped $40 Trillion: How We Got Here\"(2026 年 8 月)、Notes on the Week Ahead \"Five Scenarios for the Federal Debt\"(2026 年 5 月)、Rogoff \"America's Coming Crash\"(Foreign Affairs,2025 年 8 月) / 时间:第1班 9:30 AM、第2班 2:00 PM,Room 615"
+              "kr": "**11/6(금) L14 정부와 거시경제**(재정지출과 세입, 부채와 적자, 재정승수, 부채 지속 가능성): ABC 15.1–15.3, Jones 18장, WSJ \"U.S. Debt Just Topped $40 Trillion: How We Got Here\"(2026년 8월), Notes on the Week Ahead \"Five Scenarios for the Federal Debt\"(2026년 5월), Rogoff \"America's Coming Crash\"(Foreign Affairs, 2025년 8월) / 시간: 두 섹션 합동 2:00 PM, Room 660(10/31 변경)",
+              "en": "**Fri Nov 6, L14 The Government and the Macroeconomy** (spending and revenue, debt and deficits, the fiscal multiplier, debt sustainability): ABC 15.1–15.3, Jones ch. 18, WSJ \"U.S. Debt Just Topped $40 Trillion: How We Got Here\" (Aug 2026), Notes on the Week Ahead \"Five Scenarios for the Federal Debt\" (May 2026), Rogoff \"America's Coming Crash\" (Foreign Affairs, Aug 2025) / Time: both sections together, 2:00 PM, Room 660 (changed Oct 31)",
+              "cn": "**11/6(周五)L14 政府与宏观经济**(财政支出与收入、债务与赤字、财政乘数、债务可持续性):ABC 15.1–15.3、Jones 第 18 章、WSJ \"U.S. Debt Just Topped $40 Trillion: How We Got Here\"(2026 年 8 月)、Notes on the Week Ahead \"Five Scenarios for the Federal Debt\"(2026 年 5 月)、Rogoff \"America's Coming Crash\"(Foreign Affairs,2025 年 8 月) / 时间:两班合上 2:00 PM,Room 660(10/31 更新)"
             }
           },
           {
@@ -231,9 +231,9 @@ const DATA = {
           {
             "icon": "🕘",
             "text": {
-              "kr": "**시간(모두 Room 612)**: 섹션 1 금 2:00–5:00, 토 9:00–12:00 / 섹션 2 금 9:30–12:30, 토 1:00–4:00. 금 Session 1 세분화, 타겟팅, 포지셔닝(STP), Session 2 고객 여정과 CLV / 토 Session 3 **Unilever Brazil 케이스 토론**, Session 4 브랜딩",
-              "en": "**When (all in Room 612)**: Section 1 Fri 2:00–5:00 and Sat 9:00–12:00 / Section 2 Fri 9:30–12:30 and Sat 1:00–4:00. Fri: Session 1 Segmentation, Targeting, Positioning (STP), Session 2 Customer Journey and CLV / Sat: Session 3 **Unilever Brazil case discussion**, Session 4 Branding",
-              "cn": "**时间(都在 Room 612)**:第1班 周五 2:00–5:00、周六 9:00–12:00 / 第2班 周五 9:30–12:30、周六 1:00–4:00。周五 Session 1 市场细分、目标市场与定位(STP),Session 2 顾客旅程与 CLV / 周六 Session 3 **Unilever Brazil 案例讨论**,Session 4 品牌"
+              "kr": "**시간**: 11/6(금) 9:30–12:30 **두 섹션 합동, Room 660**(10/31 변경) / 11/7(토) 섹션 1 9:00–12:00, 섹션 2 1:00–4:00, Room 612. 금 Session 1 세분화, 타겟팅, 포지셔닝(STP), Session 2 고객 여정과 CLV / 토 Session 3 **Unilever Brazil 케이스 토론**, Session 4 브랜딩",
+              "en": "**When**: Fri Nov 6, 9:30–12:30, **both sections together in Room 660** (changed Oct 31) / Sat Nov 7, Section 1 9:00–12:00 and Section 2 1:00–4:00 in Room 612. Fri: Session 1 Segmentation, Targeting, Positioning (STP), Session 2 Customer Journey and CLV / Sat: Session 3 **Unilever Brazil case discussion**, Session 4 Branding",
+              "cn": "**时间**:11/6(周五)9:30–12:30 **两班合上,Room 660**(10/31 更新)/ 11/7(周六)第1班 9:00–12:00、第2班 1:00–4:00,Room 612。周五 Session 1 市场细分、目标市场与定位(STP),Session 2 顾客旅程与 CLV / 周六 Session 3 **Unilever Brazil 案例讨论**,Session 4 品牌"
             }
           },
           {
@@ -282,6 +282,16 @@ const DATA = {
   },
   "notice": null,
   "changelog": [
+    {
+      "date": "2026-10-31",
+      "items": [
+        {
+          "kr": "⚠️ **11/6(금) 시간표 변경(10/31 학교 공지 파일)**: MKTG 9:30–12:30 과 FNCE 2:00–5:00 이 **두 섹션 합동, Room 660** 으로 바뀌었습니다. 토요일은 그대로(섹션별, Room 612/615)",
+          "en": "⚠️ **Fri Nov 6 timetable changed (school file, Oct 31)**: MKTG 9:30–12:30 and FNCE 2:00–5:00 now meet **as one group in Room 660**. Saturday is unchanged (split by section, Rooms 612 and 615)",
+          "cn": "⚠️ **11/6(周五)课表更新(10/31 学校文件)**:MKTG 9:30–12:30 与 FNCE 2:00–5:00 改为**两班合上,Room 660**。周六不变(分班,Room 612/615)"
+        }
+      ]
+    },
     {
       "date": "2026-10-30",
       "items": [
@@ -1549,9 +1559,9 @@ const DATA = {
         "cn": "市场营销管理 · Sharif"
       },
       "headline": {
-        "kr": "✅ **Canvas 열림(10/29)**. 첫 수업 **11/6(금)**(섹션 1 2:00 PM, 섹션 2 9:30 AM, Room 612), Unilever 케이스 11/7, 기말 12/19, 0.5 CU, 📵 노트북과 휴대폰 금지",
-        "en": "✅ **Canvas is open (Oct 29)**. First class **Fri Nov 6** (Section 1 2:00 PM, Section 2 9:30 AM, Room 612), Unilever case Nov 7, final Dec 19, 0.5 CU, 📵 no laptops or phones",
-        "cn": "✅ **Canvas 已开放(10/29)**。第一次课 **11/6(周五)**(第1班 2:00 PM、第2班 9:30 AM,Room 612),11/7 Unilever 案例,12/19 期末,0.5 CU,📵 禁用笔记本电脑和手机"
+        "kr": "✅ **Canvas 열림(10/29)**. 첫 수업 **11/6(금) 9:30, 두 섹션 합동 Room 660**(10/31 변경), Unilever 케이스 11/7, 기말 12/19, 0.5 CU, 📵 노트북과 휴대폰 금지",
+        "en": "✅ **Canvas is open (Oct 29)**. First class **Fri Nov 6, 9:30 AM, both sections together in Room 660** (changed Oct 31), Unilever case Nov 7, final Dec 19, 0.5 CU, 📵 no laptops or phones",
+        "cn": "✅ **Canvas 已开放(10/29)**。第一次课 **11/6(周五)9:30,两班合上,Room 660**(10/31 更新),11/7 Unilever 案例,12/19 期末,0.5 CU,📵 禁用笔记本电脑和手机"
       },
       "points": [
         {
@@ -1693,9 +1703,9 @@ const DATA = {
   },
   "schedule": {
     "notes": {
-      "kr": "🕒 출처: `52SF Weekend Schedule_06Nov26-07Nov26_v1.pdf`(Cohort Communication ▸ Files ▸ Weekend Schedules, 10/28) / 🍱 **점심 세션 2개(금 Penn Student Life 필참, 토 Town Hall)는 모두 Room 660**: Dining Room 에서 점심을 받아 들고 들어가세요(Craig 공지 10/30) / 📵 MKTG 는 노트북과 휴대폰 금지, 평평한 태블릿 필기만 허용, 토요일 케이스 토론 중에는 태블릿도 금지 / 📚 Hyatt 스터디룸 Board Rooms A, B, C **금 17:00–23:00** / 🍻 Wharton Pub = Hyatt Eclipse Bar **금 20:30–23:30**, Eclipse Bar 에서 산 음식과 음료만, 해피아워 할인(Craig 공지 10/23) / 🏨 Hyatt Regency SF (5 Embarcadero Ctr)",
-      "en": "🕒 Source: `52SF Weekend Schedule_06Nov26-07Nov26_v1.pdf` (Cohort Communication ▸ Files ▸ Weekend Schedules, Oct 28) / 🍱 **Both lunchtime sessions (Fri Penn Student Life, required; Sat Town Hall) are in Room 660**: pick up lunch in the Dining Room and take it in (Craig's announcement, Oct 30) / 📵 MKTG: no laptops or phones, flat tablets for notes only, and no tablets during Saturday's case discussion / 📚 Hyatt study rooms Board Rooms A, B, C **Fri 5–11 PM** / 🍻 Wharton Pub = Hyatt Eclipse Bar **Fri 8:30–11:30 PM**, only food and drinks bought at Eclipse Bar, happy-hour discounts (Craig's announcement, Oct 23) / 🏨 Hyatt Regency SF (5 Embarcadero Ctr)",
-      "cn": "🕒 来源:`52SF Weekend Schedule_06Nov26-07Nov26_v1.pdf`(Cohort Communication ▸ Files ▸ Weekend Schedules,10/28)/ 🍱 **两场午间活动(周五 Penn Student Life 必须出席,周六 Town Hall)都在 Room 660**:在 Dining Room 取午餐后带进去(Craig 10/30 公告)/ 📵 MKTG 禁用笔记本电脑和手机,平板只能平放记笔记,周六案例讨论时平板也不能用 / 📚 Hyatt 自习室 Board Rooms A、B、C **周五 17:00–23:00** / 🍻 Wharton Pub = Hyatt Eclipse Bar **周五 20:30–23:30**,只能享用在 Eclipse Bar 购买的餐饮,有欢乐时光折扣(Craig 10/23 公告)/ 🏨 Hyatt Regency SF(5 Embarcadero Ctr)"
+      "kr": "🕒 출처: `52SF Weekend Schedule. Nov 6 - Nov 7.pdf`(Cohort Communication ▸ Files ▸ Weekend Schedules, 10/31 갱신: 금요일 MKTG 와 FNCE 가 두 섹션 합동 Room 660 으로 바뀜) / 🍱 **점심 세션 2개(금 Penn Student Life 필참, 토 Town Hall)는 모두 Room 660**: Dining Room 에서 점심을 받아 들고 들어가세요(Craig 공지 10/30) / 📵 MKTG 는 노트북과 휴대폰 금지, 평평한 태블릿 필기만 허용, 토요일 케이스 토론 중에는 태블릿도 금지 / 📚 Hyatt 스터디룸 Board Rooms A, B, C **금 17:00–23:00** / 🍻 Wharton Pub = Hyatt Eclipse Bar **금 20:30–23:30**, Eclipse Bar 에서 산 음식과 음료만, 해피아워 할인(Craig 공지 10/23) / 🏨 Hyatt Regency SF (5 Embarcadero Ctr)",
+      "en": "🕒 Source: `52SF Weekend Schedule. Nov 6 - Nov 7.pdf` (Cohort Communication ▸ Files ▸ Weekend Schedules, updated Oct 31: Friday MKTG and FNCE now meet as one group in Room 660) / 🍱 **Both lunchtime sessions (Fri Penn Student Life, required; Sat Town Hall) are in Room 660**: pick up lunch in the Dining Room and take it in (Craig's announcement, Oct 30) / 📵 MKTG: no laptops or phones, flat tablets for notes only, and no tablets during Saturday's case discussion / 📚 Hyatt study rooms Board Rooms A, B, C **Fri 5–11 PM** / 🍻 Wharton Pub = Hyatt Eclipse Bar **Fri 8:30–11:30 PM**, only food and drinks bought at Eclipse Bar, happy-hour discounts (Craig's announcement, Oct 23) / 🏨 Hyatt Regency SF (5 Embarcadero Ctr)",
+      "cn": "🕒 来源:`52SF Weekend Schedule. Nov 6 - Nov 7.pdf`(Cohort Communication ▸ Files ▸ Weekend Schedules,10/31 更新:周五 MKTG 与 FNCE 改为两班合上,Room 660)/ 🍱 **两场午间活动(周五 Penn Student Life 必须出席,周六 Town Hall)都在 Room 660**:在 Dining Room 取午餐后带进去(Craig 10/30 公告)/ 📵 MKTG 禁用笔记本电脑和手机,平板只能平放记笔记,周六案例讨论时平板也不能用 / 📚 Hyatt 自习室 Board Rooms A、B、C **周五 17:00–23:00** / 🍻 Wharton Pub = Hyatt Eclipse Bar **周五 20:30–23:30**,只能享用在 Eclipse Bar 购买的餐饮,有欢乐时光折扣(Craig 10/23 公告)/ 🏨 Hyatt Regency SF(5 Embarcadero Ctr)"
     },
     "weekends": [
       {
@@ -1724,20 +1734,10 @@ const DATA = {
               },
               {
                 "time": "9:30–12:30",
-                "s1": {
-                  "kr": "FNCE 6130 L14 정부와 거시경제, L15 토론 \"What Should the FOMC Do?\", Landry, Room 615",
-                  "en": "FNCE 6130 L14 The Government and the Macroeconomy, L15 discussion \"What Should the FOMC Do?\", Landry, Room 615",
-                  "cn": "FNCE 6130 L14 政府与宏观经济,L15 讨论 \"What Should the FOMC Do?\",Landry,Room 615",
-                  "read": {
-                    "kr": "ABC 15.1–15.3, Jones 18장, WSJ 미국 부채 40조 달러 기사, \"Five Scenarios for the Federal Debt\", Rogoff \"America's Coming Crash\", 10/28 FOMC 성명",
-                    "en": "ABC 15.1–15.3, Jones ch. 18, WSJ on U.S. debt topping $40 trillion, \"Five Scenarios for the Federal Debt\", Rogoff \"America's Coming Crash\", the Oct 28 FOMC statement",
-                    "cn": "ABC 15.1–15.3、Jones 第 18 章、WSJ 美国债务突破 40 万亿美元一文、\"Five Scenarios for the Federal Debt\"、Rogoff \"America's Coming Crash\"、10/28 FOMC 声明"
-                  }
-                },
-                "s2": {
-                  "kr": "MKTG 6110 Session 1 STP, Session 2 고객 여정과 CLV, Sharif, Room 612",
-                  "en": "MKTG 6110 Session 1 STP, Session 2 Customer Journey and CLV, Sharif, Room 612",
-                  "cn": "MKTG 6110 Session 1 STP,Session 2 顾客旅程与 CLV,Sharif,Room 612",
+                "both": {
+                  "kr": "MKTG 6110 Session 1 STP, Session 2 고객 여정과 CLV, Sharif, 두 섹션 함께, Room 660",
+                  "en": "MKTG 6110 Session 1 STP, Session 2 Customer Journey and CLV, Sharif, both sections together, Room 660",
+                  "cn": "MKTG 6110 Session 1 STP,Session 2 顾客旅程与 CLV,Sharif,两班合上,Room 660",
                   "read": {
                     "kr": "실라버스, (낯설면) 마진 분석과 손익분기 영상 4개, 📵 노트북과 휴대폰 금지",
                     "en": "The syllabus, the four margin and break-even videos if they're new to you, 📵 no laptops or phones",
@@ -1763,20 +1763,10 @@ const DATA = {
               },
               {
                 "time": "2:00–5:00",
-                "s1": {
-                  "kr": "MKTG 6110 Session 1 STP, Session 2 고객 여정과 CLV, Sharif, Room 612",
-                  "en": "MKTG 6110 Session 1 STP, Session 2 Customer Journey and CLV, Sharif, Room 612",
-                  "cn": "MKTG 6110 Session 1 STP,Session 2 顾客旅程与 CLV,Sharif,Room 612",
-                  "read": {
-                    "kr": "실라버스, (낯설면) 마진 분석과 손익분기 영상 4개, 📵 노트북과 휴대폰 금지",
-                    "en": "The syllabus, the four margin and break-even videos if they're new to you, 📵 no laptops or phones",
-                    "cn": "课程大纲,(不熟悉的话)毛利与盈亏平衡视频 4 个,📵 禁用笔记本电脑和手机"
-                  }
-                },
-                "s2": {
-                  "kr": "FNCE 6130 L14 정부와 거시경제, L15 토론 \"What Should the FOMC Do?\", Landry, Room 615",
-                  "en": "FNCE 6130 L14 The Government and the Macroeconomy, L15 discussion \"What Should the FOMC Do?\", Landry, Room 615",
-                  "cn": "FNCE 6130 L14 政府与宏观经济,L15 讨论 \"What Should the FOMC Do?\",Landry,Room 615",
+                "both": {
+                  "kr": "FNCE 6130 L14 정부와 거시경제, L15 토론 \"What Should the FOMC Do?\", Landry, 두 섹션 함께, Room 660",
+                  "en": "FNCE 6130 L14 The Government and the Macroeconomy, L15 discussion \"What Should the FOMC Do?\", Landry, both sections together, Room 660",
+                  "cn": "FNCE 6130 L14 政府与宏观经济,L15 讨论 \"What Should the FOMC Do?\",Landry,两班合上,Room 660",
                   "read": {
                     "kr": "ABC 15.1–15.3, Jones 18장, WSJ 미국 부채 40조 달러 기사, \"Five Scenarios for the Federal Debt\", Rogoff \"America's Coming Crash\", 10/28 FOMC 성명",
                     "en": "ABC 15.1–15.3, Jones ch. 18, WSJ on U.S. debt topping $40 trillion, \"Five Scenarios for the Federal Debt\", Rogoff \"America's Coming Crash\", the Oct 28 FOMC statement",
@@ -1975,9 +1965,9 @@ const DATA = {
         "cn": "**Assignments**:Simulation Debrief(小组报告,12/17)、期末(12/19,Respondus)、Practice Quiz(12/12)/ 案例参与在课堂上评分,无需上传"
       },
       "watch": {
-        "kr": "📵 수업 중 기기 금지라 **슬라이드와 팀 브리프는 인쇄**해 가세요 / 섹션 1, 2 의 수업 시간이 다르고(같은 Room 612) Canvas 도 섹션별이라, 내 섹션 사이트의 날짜를 보세요",
-        "en": "📵 No devices in class, so **print the slides and your team brief** / Sections 1 and 2 meet at different times (same Room 612) and each section has its own Canvas site, so go by your own section's dates",
-        "cn": "📵 课上禁用设备,**幻灯片和小组简报请打印**带去 / 第1、2班上课时间不同(同在 Room 612),Canvas 也按班分开,请以本班页面的日期为准"
+        "kr": "📵 수업 중 기기 금지라 **슬라이드와 팀 브리프는 인쇄**해 가세요 / 11/6(금)은 두 섹션 합동(Room 660), 토요일은 섹션별(Room 612)이고 Canvas 도 섹션별이라, 내 섹션 사이트의 날짜를 보세요",
+        "en": "📵 No devices in class, so **print the slides and your team brief** / Fri Nov 6 both sections meet together in Room 660; on Saturday they split (Room 612). Each section has its own Canvas site, so go by your own section's dates",
+        "cn": "📵 课上禁用设备,**幻灯片和小组简报请打印**带去 / 11/6(周五)两班合上(Room 660),周六分班(Room 612);Canvas 也按班分开,请以本班页面的日期为准"
       }
     },
     {
