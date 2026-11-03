@@ -293,6 +293,11 @@ const DATA = {
           "kr": "🧹 **지난 공지 문구 정리**: \"Class 4–6 슬라이드 게시\", \"Canvas 열림\", \"퀴즈 규칙 변경\", \"시험 형식 공개\"처럼 이미 지난 소식 문구를 참고용으로 바꾸거나 지웠고, 이번 주 준비 칸에서 지난 중간고사 결과와 배점 같은 일반 정보는 강의 정보로만 남겼습니다. 등록이 끝난 서울 블록위크 카드도 내렸습니다",
           "en": "🧹 **Old announcements cleaned up**: past news lines such as \"Class 4–6 slides posted\", \"Canvas is open\", \"quiz rules changed\" and \"exam format released\" are now plain reference notes or removed; general info like past midterm results and grading now lives only in Course info, not in this week's prep; the Seoul block week card (registration closed) is gone",
           "cn": "🧹 **清理过期公告**:\"第 4–6 课幻灯片已上传\"、\"Canvas 已开放\"、\"测验规则变更\"、\"考试形式公布\"等过期消息改为参考说明或删除;本周准备栏不再放期中成绩、评分比例等一般信息(保留在课程信息);已截止报名的首尔 Block Week 卡片也已移除"
+        },
+        {
+          "kr": "🧱 **블록위크 칸을 공통 정보로 바꿨습니다**: 듣는 과목이 사람마다 달라 개별 과목 카드(Innovation, Leading Healthcare Organizations, Accountable AI)를 내리고, 일정별 마감(11/30–12/3, 12/14–16), 봄 지망 제출(11/16), 공통 규칙만 남겼습니다",
+          "en": "🧱 **The Block Week section is now cohort-wide**: since everyone takes different courses, the individual course cards (Innovation, Leading Healthcare Organizations, Accountable AI) are gone; it now shows deadlines by cycle (Nov 30 – Dec 3, Dec 14–16), spring preferences (Nov 16) and the shared rules",
+          "cn": "🧱 **Block Week 栏改为通用信息**:每个人选的课不同,因此撤下单门课程卡片(Innovation、Leading Healthcare Organizations、Accountable AI),只保留各轮截止(11/30–12/3、12/14–16)、春季志愿提交(11/16)与通用规则"
         }
       ]
     },
@@ -854,9 +859,9 @@ const DATA = {
         "cn": "11/30–12/3 Block Week 加课截止(SFO 太平洋时间上午9点,PHL 太平洋时间上午6点)"
       },
       "detail": {
-        "kr": "학교 Add/Drop 안내 PDF 기준: OIDD 6140 Innovation(SFO)은 **9 AM PT**, HCMG 8600(PHL)은 **9 AM ET(=6 AM PT)** / P/F, DROP 은 12/1 / ⚠️ Innovation 은 **Audit 이 안 되고**, 8/23 기준 대기가 71명으로 가장 길었어요. 지금 내 순번은 Course Match 에서 확인하세요 / 📄 OIDD 6140 SF CMQ: Cohort Communication ▸ Files",
-        "en": "Per the school Add/Drop PDF: OIDD 6140 Innovation (SFO) closes at **9 AM PT**, HCMG 8600 (PHL) at **9 AM ET (6 AM PT)** / P/F and DROP Dec 1 / ⚠️ Innovation has **no audit option** and had the longest waitlist as of Aug 23 (71); check your current spot in Course Match / 📄 OIDD 6140 SF CMQ: Cohort Communication ▸ Files",
-        "cn": "依学校 Add/Drop 说明 PDF:OIDD 6140 Innovation(SFO)**太平洋时间上午9点**截止,HCMG 8600(PHL)**东部上午9点(太平洋时间6点)** / P/F、退课截止 12/1 / ⚠️ Innovation **不可旁听**,8/23 时候补最长(71人),现在的排位请在 Course Match 查看 / 📄 OIDD 6140 SF CMQ:Cohort Communication ▸ Files"
+        "kr": "학교 Add/Drop 안내 PDF 기준 11/30–12/3 사이클의 공식 ADD 마감이에요. SFO 과목은 **9 AM PT**, PHL 과목은 **9 AM ET(=6 AM PT)** / P/F, DROP 은 12/1 / 과목마다 마감이 따로 적혀 있을 수 있으니 Course Match 의 과목 설명줄을 확인하세요",
+        "en": "The official ADD deadline for the Nov 30 – Dec 3 cycle, per the school Add/Drop PDF: **9 AM PT** for SFO courses, **9 AM ET (6 AM PT)** for PHL courses / P/F and DROP Dec 1 / individual courses can list their own deadlines, so check each course's line in Course Match",
+        "cn": "依学校 Add/Drop 说明 PDF,这是 11/30–12/3 轮的正式加课截止:SFO 课程**太平洋时间上午9点**,PHL 课程**东部上午9点(太平洋时间6点)** / P/F、退课截止 12/1 / 各课程可能另有截止,请在 Course Match 查看课程说明"
       }
     },
     {
@@ -869,9 +874,9 @@ const DATA = {
         "cn": "12/14–16 Block Week 加课截止(太平洋时间上午9点)"
       },
       "detail": {
-        "kr": "학교 Add/Drop 안내 PDF 기준: LGST 6420 Accountable AI(SFO, Werbach) / P/F, DROP 은 12/15 / ⚠️ **Audit 불가**, 8/23 기준 대기 42명이었어요. 지금 내 순번은 Course Match 에서 확인하세요 / 가을 마지막 블록위크",
-        "en": "Per the school Add/Drop PDF: LGST 6420 Accountable AI (SFO, Werbach) / P/F and DROP Dec 15 / ⚠️ **no audit**, and 42 were waitlisted as of Aug 23; check your current spot in Course Match / the last fall block week",
-        "cn": "依学校 Add/Drop 说明 PDF:LGST 6420 Accountable AI(SFO,Werbach)/ P/F、退课截止 12/15 / ⚠️ **不可旁听**,8/23 时候补42人,现在的排位请在 Course Match 查看 / 秋季最后一个 Block Week"
+        "kr": "학교 Add/Drop 안내 PDF 기준 12/14–16 사이클의 공식 ADD 마감(9 AM PT)이에요 / P/F, DROP 은 12/15 / 가을 마지막 블록위크, 과목별 마감은 Course Match 에서 확인하세요",
+        "en": "The official ADD deadline for the Dec 14–16 cycle (9 AM PT), per the school Add/Drop PDF / P/F and DROP Dec 15 / the last fall block week; check per-course deadlines in Course Match",
+        "cn": "依学校 Add/Drop 说明 PDF,12/14–16 轮正式加课截止(太平洋时间上午9点)/ P/F、退课截止 12/15 / 秋季最后一个 Block Week,各课程截止请在 Course Match 查看"
       }
     },
     {
@@ -1619,63 +1624,63 @@ const DATA = {
   ],
   "blockWeek": {
     "note": {
-      "kr": "남은 가을 블록위크는 **11/30–12/3** 과 **12/14–16** 이고, 최신 블록위크 달력은 `Cal_51_All_BW_V17_10232026.pdf`(10/23, Cohort Communication ▸ Files) / ⚠️ 잔여석·대기 순번은 **8/23 Course Match 기준**이라 지금은 달라졌을 수 있습니다 — 지원 전 본인 계정에서 확인하세요 · 3–4일 압축 선택과목(보통 0.5 CU, 졸업 19 CU에 포함) · 정규 일정에 내장된 여유는 **1 CU = 블록위크 2개** 뿐입니다 · ⚠️ **전공(major)엔 Graded 만 인정** — P/F 불인정 · **전공 = 코어 외 4 CU = 블록위크 8개**, 컨센트레이션 = 3 CU = 6개 · PHL·SFO 혼합 수강 가능 · ⏰ **ADD·DROP 마감은 과목마다 다르고 대부분 블록위크 직전**입니다 — Course Match 시스템이 12/19까지 열려 있다는 것과 개별 마감은 별개예요 · DROP 마감은 대개 **수업 둘째 날 아침**이라 첫날 들어보고 판단할 수 있습니다 · 상세·실라버스·Booklist: Canvas ▸ Files ▸ Course Materials ▸ Term 5 · 📅 **공식 ADD 마감(학교 Add/Drop 안내 PDF)**: 11/30–12/3 사이클 **11/27(금)** · 12/14–16 사이클 **12/11(금)** — SFO 과목 9 AM PT, PHL 과목 9 AM ET(=6 AM PT) · P/F·DROP 은 12/1 · 12/15 · **2027 봄 SF AI 블록위크 2개**: AI-Augmented Innovation(Nave·Korst) 4/26–29 · Developing AI Products(Tambe) 5/3–6 / 🆕 **2027 봄(Term 3) 블록위크 등록이 열렸습니다(11/2 공지): 지망 제출 마감 11/16(월) 09:00 PT**, 추첨은 양식을 낸 학생만 대상이고 2학년 우선, P/F 로 들으면 전공 불인정, SF 52 는 OIDD 6930 Influence 신청 불가, 과목 첫날 10일 전까지는 벌점 없이 취소. 실라버스는 Cohort Communication ▸ Files ▸ Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi, 전공 인정은 MBA Inside majors 목록에 있는 과목만 / 12월 PHL 블록위크 일정표 `HCMG 8600 CMQ_PHL Dec BW.pdf`(10/27)",
-      "en": "The remaining fall block weeks are **Nov 30 – Dec 3** and **Dec 14–16**; the latest block week calendar is `Cal_51_All_BW_V17_10232026.pdf` (Oct 23, Cohort Communication ▸ Files) / ⚠️ Seat and waitlist counts are **as of Aug 23 in Course Match** and may have moved — check your own account before applying · Electives compressed into 3–4 days (usually 0.5 CU, counting toward the 19 CU needed to graduate) · the schedule builds in only **1 CU, i.e. two block weeks** · ⚠️ **only Graded courses count toward a major**, P/F does not · **a major is 4 CU beyond the core, so eight block weeks**; a concentration is 3 CU, or six · mix PHL and SFO freely · ⏰ **ADD and DROP deadlines are per course and mostly sit just before each block week** — the fact that Course Match stays open until Dec 19 is a separate thing · DROP usually closes on the **morning of day two**, so you can attend day one and still decide · details, syllabi and booklist: Canvas ▸ Files ▸ Course Materials ▸ Term 5 · 📅 **Official ADD deadlines (school Add/Drop PDF)**: Nov 30–Dec 3 cycle **Fri Nov 27** · Dec 14–16 cycle **Fri Dec 11** — SFO courses 9 AM PT, PHL courses 9 AM ET (6 AM PT) · P/F and DROP Dec 1, Dec 15 · **Two AI block weeks in SF, spring 2027**: AI-Augmented Innovation (Nave, Korst) Apr 26–29 · Developing AI Products (Tambe) May 3–6 / 🆕 **Spring 2027 (Term 3) block week registration is open (Nov 2 announcement): submit your preferences by Mon Nov 16, 9:00 AM PT**. If a course fills up, there's a lottery open only to students who submitted the form, with second-years first; P/F courses don't count toward a major; SF 52 can't take OIDD 6930 Influence; you can drop without penalty until 10 days before a course starts. Syllabi are in Cohort Communication ▸ Files ▸ Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi; only courses on the MBA Inside majors list count toward a major / December PHL block week schedule: `HCMG 8600 CMQ_PHL Dec BW.pdf` (Oct 27)",
-      "cn": "秋季剩下 **11/30–12/3** 与 **12/14–16**,最新 Block Week 日历为 `Cal_51_All_BW_V17_10232026.pdf`(10/23,Cohort Communication ▸ Files)/ ⚠️ 余位与候补人数为 **8/23 Course Match 数据**,现在可能已变化 — 申请前请在本人账户确认 · 3–4天压缩选修(通常 0.5 CU,计入毕业19 CU)· 常规安排仅内置 **1 CU 即两门** · ⚠️ **专业只认 Graded**,P/F 不计 · **专业 = 核心外 4 CU = 八门**;concentration = 3 CU = 六门 · 可混选 PHL 与 SFO · ⏰ **ADD·DROP 因课而异,多在各 Block Week 前夕** — 与 Course Match 开放至 12/19 是两回事 · DROP 通常在**第二天上午**截止,可先上第一天再决定 · 详情、大纲与书单:Canvas ▸ Files ▸ Course Materials ▸ Term 5 · 📅 **正式加课截止(学校 Add/Drop 说明 PDF)**:11/30–12/3 轮 **11/27(周五)** · 12/14–16 轮 **12/11(周五)** — SFO 课程 PT 上午9点,PHL 课程东部上午9点(PT 6点)· P/F·退课截止 12/1 · 12/15 · **2027 春季 SF 两门 AI Block Week**:AI-Augmented Innovation(Nave·Korst)4/26–29 · Developing AI Products(Tambe)5/3–6 / 🆕 **2027 春季(Term 3)Block Week 已开放报名(11/2 公告):志愿须在 11/16(周一)09:00 PT 前提交**。名额不足时抽签,只有提交表格的学生参加,二年级优先;以 P/F 修读不计入专业;SF 52 不能选 OIDD 6930 Influence;最晚在开课前 10 天可无罚退课。大纲见 Cohort Communication ▸ Files ▸ Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi;只有列在 MBA Inside 专业清单上的课程才计入专业 / 12 月 PHL Block Week 日程:`HCMG 8600 CMQ_PHL Dec BW.pdf`(10/27)"
+      "kr": "블록위크는 3–4일 동안 하는 압축 선택과목(보통 0.5 CU)이고, 듣는 과목은 사람마다 달라요. 내 과목의 ADD, DROP, P/F 마감과 대기 순번은 **Course Match 의 과목 설명줄**에서 확인하세요 / 정규 일정에 들어 있는 여유는 **1 CU(블록위크 2개)** 이고, 전공은 코어 외 4 CU, 컨센트레이션은 3 CU 예요. **전공에는 Graded 로 들은 과목만 인정**돼요(P/F 불인정) / DROP 마감은 대개 수업 둘째 날 아침이라 첫날 들어 보고 정할 수 있어요 / PHL 과 SFO 를 섞어 들을 수 있어요 / 블록위크 달력: `Cal_51_All_BW_V17_10232026.pdf`(Cohort Communication ▸ Files), 과목 상세와 Booklist: Canvas ▸ Files ▸ Course Materials ▸ Term 5, 전공 인정 과목은 MBA Inside majors 목록에서 확인",
+      "en": "Block weeks are compressed electives over 3–4 days (usually 0.5 CU), and everyone takes different ones. Check your own course's ADD, DROP and P/F deadlines and waitlist spot on **its line in Course Match** / the regular schedule leaves room for **1 CU (two block weeks)**; a major is 4 CU beyond the core and a concentration is 3 CU, and **only Graded courses count toward a major** (not P/F) / DROP usually closes on the morning of day two, so you can attend day one before deciding / you can mix PHL and SFO / block week calendar: `Cal_51_All_BW_V17_10232026.pdf` (Cohort Communication ▸ Files); course details and booklist: Canvas ▸ Files ▸ Course Materials ▸ Term 5; check which courses count toward a major on the MBA Inside majors list",
+      "cn": "Block Week 是 3–4 天的压缩选修课(通常 0.5 CU),每个人选的课都不同。自己课程的加课、退课、P/F 截止与候补排位请在 **Course Match 的课程说明**中查看 / 常规课表预留的空间是 **1 CU(两个 Block Week)**,专业需核心课外 4 CU,方向(concentration)需 3 CU,**只有 Graded 修读的课程才计入专业**(P/F 不计)/ 退课截止通常在上课第二天早上,可以先听第一天再决定 / PHL 与 SFO 可以混选 / Block Week 日历:`Cal_51_All_BW_V17_10232026.pdf`(Cohort Communication ▸ Files),课程详情与书单:Canvas ▸ Files ▸ Course Materials ▸ Term 5,计入专业的课程请看 MBA Inside majors 列表"
     },
     "options": [
       {
-        "code": "OIDD 6140",
-        "meta": {
-          "kr": "🟡 8/23 기준 대기 71명, SFO, 11/30–12/3, Netessine, ADD 11/27, Audit ✕",
-          "en": "🟡 71 waitlisted as of Aug 23, SFO, Nov 30 – Dec 3, Netessine, ADD Nov 27, no audit",
-          "cn": "🟡 8/23 时候补71人,SFO,11/30–12/3,Netessine,ADD 11/27,不可旁听"
-        },
+        "code": "11/30–12/3",
         "title": {
-          "kr": "Innovation",
-          "en": "Innovation",
-          "cn": "创新"
+          "kr": "가을 블록위크 (11/30–12/3)",
+          "en": "Fall block week (Nov 30 – Dec 3)",
+          "cn": "秋季 Block Week(11/30–12/3)"
+        },
+        "meta": {
+          "kr": "ADD 마감 11/27(금): SFO 과목 9 AM PT, PHL 과목 6 AM PT / P/F, DROP 12/1",
+          "en": "ADD deadline Fri Nov 27: SFO courses 9 AM PT, PHL courses 6 AM PT / P/F and DROP Dec 1",
+          "cn": "加课截止 11/27(周五):SFO 课程太平洋时间上午9点,PHL 课程太平洋时间上午6点 / P/F、退课 12/1"
         },
         "desc": {
-          "kr": "🔥 8/23 기준 가을 블록위크 중 대기줄이 가장 길었어요 · 👤 Netessine 은 **Senior Vice Dean for Innovation and Global Initiatives** · FAA·싱가포르 정부·Lockheed Martin·P&G·McDonald's·Rolls Royce 협업 이력 · MBA·EMBA 교육상 다수 · **Audit 이 안 되므로 정식 등록만이 유일한 길**입니다 · 📄 **SF 12월 CMQ**: Cohort Communication ▸ Files / 📱 **등록자용 왓츠앱 그룹 'Innovation BW at SF'**(WEMBA52 커뮤니티 안, JK 가 10/24 All Cohort 에 초대 링크, 관리자 승인 후 가입), Canvas 사이트는 11/3 기준 아직 없음",
-          "en": "🔥 The longest fall waitlist as of Aug 23 · 👤 Netessine is **Senior Vice Dean for Innovation and Global Initiatives**, has worked with the FAA, the Government of Singapore, Lockheed Martin, P&G, McDonald's and Rolls Royce, and holds multiple teaching awards · **audit is not allowed, so a seat is the only way in** · 📄 **SF December CMQ**: Cohort Communication ▸ Files / 📱 **WhatsApp group for enrolled students: 'Innovation BW at SF'** (inside the WEMBA52 community; JK posted the invite link in All Cohort on Oct 24; admin approval required); no Canvas site yet as of Nov 3",
-          "cn": "🔥 8/23 时秋季候补最长 · 👤 Netessine 为 **Senior Vice Dean for Innovation and Global Initiatives**,曾与 FAA、新加坡政府、Lockheed Martin、P&G、McDonald's、Rolls Royce 合作,多次获教学奖 · **不可旁听,只能正式选上** · 📄 **SF 12月 CMQ**:Cohort Communication ▸ Files / 📱 **已注册学生的 WhatsApp 群 'Innovation BW at SF'**(在 WEMBA52 社群内,JK 10/24 在 All Cohort 发了邀请链接,需管理员批准),截至 11/3 尚无 Canvas 页面"
+          "kr": "과목별 일정표(CMQ)는 Cohort Communication ▸ Files 에 있어요. 내 과목의 마감과 대기 순번은 Course Match 에서 확인하세요",
+          "en": "Course schedules (CMQs) are in Cohort Communication ▸ Files. Check your own course's deadlines and waitlist spot in Course Match",
+          "cn": "各课程日程(CMQ)在 Cohort Communication ▸ Files。自己课程的截止与候补排位请在 Course Match 查看"
         }
       },
       {
-        "code": "HCMG 8600",
-        "meta": {
-          "kr": "🟢 8/23 기준 78석 중 58석 여유, PHL, 11/30–12/3, Nembhard, ADD 11/27 9 AM ET",
-          "en": "🟢 58 of 78 seats free as of Aug 23, PHL, Nov 30 – Dec 3, Nembhard, ADD Nov 27, 9 AM ET",
-          "cn": "🟢 8/23 时78席中余58席,PHL,11/30–12/3,Nembhard,ADD 11/27 东部9点"
-        },
+        "code": "12/14–16",
         "title": {
-          "kr": "Leading Healthcare Organizations",
-          "en": "Leading Healthcare Organizations",
-          "cn": "医疗机构领导力"
+          "kr": "가을 블록위크 (12/14–16)",
+          "en": "Fall block week (Dec 14–16)",
+          "cn": "秋季 Block Week(12/14–16)"
+        },
+        "meta": {
+          "kr": "ADD 마감 12/11(금) 9 AM PT / P/F, DROP 12/15",
+          "en": "ADD deadline Fri Dec 11, 9 AM PT / P/F and DROP Dec 15",
+          "cn": "加课截止 12/11(周五)太平洋时间上午9点 / P/F、退课 12/15"
         },
         "desc": {
-          "kr": "자리가 넉넉해 비교적 들어가기 쉽습니다",
-          "en": "Plenty of seats, so relatively easy to get into",
-          "cn": "席位充足,较易选入"
+          "kr": "가을 마지막 블록위크예요. 과목별 일정표(CMQ)는 Cohort Communication ▸ Files 에 있어요",
+          "en": "The last fall block week. Course schedules (CMQs) are in Cohort Communication ▸ Files",
+          "cn": "秋季最后一个 Block Week。各课程日程(CMQ)在 Cohort Communication ▸ Files"
         }
       },
       {
-        "code": "LGST 6420",
-        "meta": {
-          "kr": "🟡 8/23 기준 대기 42명, SFO, 12/14–16(3일), Werbach, ADD 12/11, DROP, P/F 12/15, Audit ✕",
-          "en": "🟡 42 waitlisted as of Aug 23, SFO, Dec 14–16 (3 days), Werbach, ADD Dec 11, DROP and P/F Dec 15, no audit",
-          "cn": "🟡 8/23 时候补42人,SFO,12/14–16(3天),Werbach,ADD 12/11,DROP、P/F 12/15,不可旁听"
-        },
+        "code": "Spring 2027",
         "title": {
-          "kr": "Big Data, Big Responsibilities: Toward Accountable AI",
-          "en": "Big Data, Big Responsibilities: Toward Accountable AI",
-          "cn": "大数据、大责任:迈向可问责的人工智能"
+          "kr": "2027 봄 블록위크 지망 제출",
+          "en": "Spring 2027 block week preferences",
+          "cn": "2027 春季 Block Week 志愿提交"
+        },
+        "meta": {
+          "kr": "마감 11/16(월) 09:00 PT, 공지(11/2)의 등록 양식으로",
+          "en": "Due Mon Nov 16, 9:00 AM PT, through the form in the Nov 2 announcement",
+          "cn": "11/16(周一)09:00 PT 截止,用 11/2 公告中的报名表"
         },
         "desc": {
-          "kr": "🔥 이 과목으로 Aspen Institute **Ideas Worth Teaching Award(2021)** 수상 · 👤 Werbach 는 법학·기업윤리 학과장이자 **Wharton Accountable AI Lab** 총괄, Coursera 게이미피케이션 강의 수강생 50만 명 · **3일짜리로 가을 블록위크 중 가장 짧습니다** / 📄 **CMQ 일정표**(Cohort Communication ▸ Files): 12/14–16 매일 **9:00–16:30 Room 660**(조식 8:00, 점심 12:00–1:30 Dining Room), **3일 모두 대면 출석 필수**, 숙소는 각자 예약(Hyatt 문의 Joey Ilagan), Penn ID 와 랜야드, 이름표 지참, P/F 와 최종 DROP 12/15 09:00 PST",
-          "en": "🔥 Won the Aspen Institute **Ideas Worth Teaching Award (2021)** for this course · 👤 Werbach chairs Legal Studies & Business Ethics, leads the **Wharton Accountable AI Lab**, and his Coursera gamification course has 500,000+ learners · **three days, the shortest block week of the fall** / 📄 **CMQ schedule** (Cohort Communication ▸ Files): Dec 14–16, daily **9:00 AM – 4:30 PM, Room 660** (breakfast 8:00, lunch 12:00–1:30 in the Dining Room), **in-person attendance required all three days**, book your own hotel (Hyatt contact: Joey Ilagan), bring your Penn ID, lanyard and name plate, P/F and final drop deadline Dec 15, 9:00 AM PST",
-          "cn": "🔥 本课获 Aspen Institute **Ideas Worth Teaching Award(2021)** · 👤 Werbach 为法学与商业伦理系主任、**Wharton Accountable AI Lab** 负责人,其 Coursera 游戏化课程学员逾50万 · **仅三天,秋季最短** / 📄 **CMQ 日程**(Cohort Communication ▸ Files):12/14–16 每天 **9:00–16:30 Room 660**(早餐 8:00,午餐 12:00–1:30 Dining Room),**三天均须现场出席**,住宿自行预订(Hyatt 联系人 Joey Ilagan),携带 Penn ID、挂绳与名牌,P/F 与最终退课截止 12/15 09:00 PST"
+          "kr": "정원이 넘치면 추첨하고 양식을 낸 학생만 대상, 2학년 우선 / P/F 로 들으면 전공에 인정되지 않아요 / SF 52 는 OIDD 6930 Influence 신청 불가 / 과목 첫날 10일 전까지는 벌점 없이 취소 / 마감 뒤에는 11/16 주부터 Course Match 에서 남은 자리나 대기만 가능 / 과목 목록과 실라버스: Cohort Communication ▸ Files ▸ Classes - Block Week ▸ Term 3 - Spring 2027",
+          "en": "If a course fills up there is a lottery, open only to students who submitted the form, with second-years first / P/F courses don't count toward a major / SF 52 can't take OIDD 6930 Influence / you can drop without penalty until 10 days before a course starts / after the deadline, from the week of Nov 16, only open seats or waitlists in Course Match / course list and syllabi: Cohort Communication ▸ Files ▸ Classes - Block Week ▸ Term 3 - Spring 2027",
+          "cn": "名额不足时抽签,只有提交表格的学生参加,二年级优先 / 以 P/F 修读不计入专业 / SF 52 不能选 OIDD 6930 Influence / 最晚在开课前 10 天可无罚退课 / 截止后从 11/16 那周起只能在 Course Match 选剩余名额或排候补 / 课程列表与大纲:Cohort Communication ▸ Files ▸ Classes - Block Week ▸ Term 3 - Spring 2027"
         }
       }
     ]
@@ -1952,9 +1957,9 @@ const DATA = {
     {
       "subject": "Cohort Communication",
       "where": {
-        "kr": "**Files ▸ Weekend Schedules ▸ Term 2** 에 주말 일정표 PDF, **Files ▸ Course Materials ▸ Term 5** 에 Add/Drop 안내와 Booklist / 최근 파일: `MGMT 6710 - Syllabus - 2026 - Spring Q3 - Parke.pdf`(11/2), **`52SF Weekend Schedule. Nov 6 - Nov 7.pdf`(10/31, 최신 주말 일정표)**, `Modular Courses Spring27 Student Booklist.pdf`(10/30, 봄 블록위크), Startup Bootcamp 자료(10/28), 2027 봄 블록위크 실라버스(Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi, 10/27), `HCMG 8600 CMQ_PHL Dec BW.pdf`(10/27), `LGST 6420 CMQ_SF Dec BW.pdf`(10/26), `Cal_51_All_BW_V17_10232026.pdf`(블록위크 달력, 10/23), `Cal_52_SF_T2_V4`(Term 2 캘린더, 9/29) / 최근 공지: **봄 블록위크 등록 오픈(11/2, 지망 제출 11/16 09:00 PT)**, 11/6–7 주말 일정과 점심 세션 Room 660(10/30), Hyatt 금요일 공간(10/23), Executive Perspectives 동문 대담(10/23), Career Reps(10/19: SF Luis Valencia, PHL Kia Richards, Global Michael Tanner), Excel for Finance 웨비나 11/11(10/19)",
-        "en": "**Files ▸ Weekend Schedules ▸ Term 2** holds the weekend schedule PDFs, **Files ▸ Course Materials ▸ Term 5** has the Add/Drop instructions and booklist / recent files: `MGMT 6710 - Syllabus - 2026 - Spring Q3 - Parke.pdf` (Nov 2), **`52SF Weekend Schedule. Nov 6 - Nov 7.pdf` (Oct 31, the latest weekend schedule)**, `Modular Courses Spring27 Student Booklist.pdf` (Oct 30, spring block weeks), Startup Bootcamp materials (Oct 28), spring 2027 block week syllabi (Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi, Oct 27), `HCMG 8600 CMQ_PHL Dec BW.pdf` (Oct 27), `LGST 6420 CMQ_SF Dec BW.pdf` (Oct 26), `Cal_51_All_BW_V17_10232026.pdf` (block week calendar, Oct 23), `Cal_52_SF_T2_V4` (Term 2 calendar, Sep 29) / recent announcements: **spring block week registration open (Nov 2; preferences due Nov 16, 9 AM PT)**, Nov 6–7 weekend schedule and lunch sessions in Room 660 (Oct 30), Hyatt Friday spaces (Oct 23), Executive Perspectives alumni talks (Oct 23), Career Reps (Oct 19: SF Luis Valencia, PHL Kia Richards, Global Michael Tanner), Excel for Finance webinar Nov 11 (Oct 19)",
-        "cn": "**Files ▸ Weekend Schedules ▸ Term 2** 有周末课表 PDF,**Files ▸ Course Materials ▸ Term 5** 有 Add/Drop 说明与书单 / 近期文件:`MGMT 6710 - Syllabus - 2026 - Spring Q3 - Parke.pdf`(11/2)、**`52SF Weekend Schedule. Nov 6 - Nov 7.pdf`(10/31,最新周末课表)**、`Modular Courses Spring27 Student Booklist.pdf`(10/30,春季 Block Week)、Startup Bootcamp 资料(10/28)、2027 春季 Block Week 大纲(Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi,10/27)、`HCMG 8600 CMQ_PHL Dec BW.pdf`(10/27)、`LGST 6420 CMQ_SF Dec BW.pdf`(10/26)、`Cal_51_All_BW_V17_10232026.pdf`(Block Week 日历,10/23)、`Cal_52_SF_T2_V4`(Term 2 日历,9/29)/ 近期公告:**春季 Block Week 已开放报名(11/2,志愿 11/16 09:00 PT 截止)**、11/6–7 周末日程与 Room 660 午间活动(10/30)、Hyatt 周五空间(10/23)、Executive Perspectives 校友对谈(10/23)、Career Reps(10/19:SF Luis Valencia、PHL Kia Richards、Global Michael Tanner)、Excel for Finance 研讨会 11/11(10/19)"
+        "kr": "**Files ▸ Weekend Schedules ▸ Term 2** 에 주말 일정표 PDF, **Files ▸ Course Materials ▸ Term 5** 에 Add/Drop 안내와 Booklist / 최근 파일: `MGMT 6710 - Syllabus - 2026 - Spring Q3 - Parke.pdf`(11/2), **`52SF Weekend Schedule. Nov 6 - Nov 7.pdf`(10/31, 최신 주말 일정표)**, `Modular Courses Spring27 Student Booklist.pdf`(10/30, 봄 블록위크), Startup Bootcamp 자료(10/28), 2027 봄 블록위크 실라버스(Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi, 10/27), 블록위크 과목별 CMQ 일정표(10/26–27), `Cal_51_All_BW_V17_10232026.pdf`(블록위크 달력, 10/23), `Cal_52_SF_T2_V4`(Term 2 캘린더, 9/29) / 최근 공지: **봄 블록위크 등록 오픈(11/2, 지망 제출 11/16 09:00 PT)**, 11/6–7 주말 일정과 점심 세션 Room 660(10/30), Hyatt 금요일 공간(10/23), Executive Perspectives 동문 대담(10/23), Career Reps(10/19: SF Luis Valencia, PHL Kia Richards, Global Michael Tanner), Excel for Finance 웨비나 11/11(10/19)",
+        "en": "**Files ▸ Weekend Schedules ▸ Term 2** holds the weekend schedule PDFs, **Files ▸ Course Materials ▸ Term 5** has the Add/Drop instructions and booklist / recent files: `MGMT 6710 - Syllabus - 2026 - Spring Q3 - Parke.pdf` (Nov 2), **`52SF Weekend Schedule. Nov 6 - Nov 7.pdf` (Oct 31, the latest weekend schedule)**, `Modular Courses Spring27 Student Booklist.pdf` (Oct 30, spring block weeks), Startup Bootcamp materials (Oct 28), spring 2027 block week syllabi (Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi, Oct 27), block week course schedules (CMQs, Oct 26–27), `Cal_51_All_BW_V17_10232026.pdf` (block week calendar, Oct 23), `Cal_52_SF_T2_V4` (Term 2 calendar, Sep 29) / recent announcements: **spring block week registration open (Nov 2; preferences due Nov 16, 9 AM PT)**, Nov 6–7 weekend schedule and lunch sessions in Room 660 (Oct 30), Hyatt Friday spaces (Oct 23), Executive Perspectives alumni talks (Oct 23), Career Reps (Oct 19: SF Luis Valencia, PHL Kia Richards, Global Michael Tanner), Excel for Finance webinar Nov 11 (Oct 19)",
+        "cn": "**Files ▸ Weekend Schedules ▸ Term 2** 有周末课表 PDF,**Files ▸ Course Materials ▸ Term 5** 有 Add/Drop 说明与书单 / 近期文件:`MGMT 6710 - Syllabus - 2026 - Spring Q3 - Parke.pdf`(11/2)、**`52SF Weekend Schedule. Nov 6 - Nov 7.pdf`(10/31,最新周末课表)**、`Modular Courses Spring27 Student Booklist.pdf`(10/30,春季 Block Week)、Startup Bootcamp 资料(10/28)、2027 春季 Block Week 大纲(Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi,10/27)、Block Week 各课程日程 CMQ(10/26–27)、`Cal_51_All_BW_V17_10232026.pdf`(Block Week 日历,10/23)、`Cal_52_SF_T2_V4`(Term 2 日历,9/29)/ 近期公告:**春季 Block Week 已开放报名(11/2,志愿 11/16 09:00 PT 截止)**、11/6–7 周末日程与 Room 660 午间活动(10/30)、Hyatt 周五空间(10/23)、Executive Perspectives 校友对谈(10/23)、Career Reps(10/19:SF Luis Valencia、PHL Kia Richards、Global Michael Tanner)、Excel for Finance 研讨会 11/11(10/19)"
       },
       "submit": {
         "kr": "제출물 없음 (공지 전용)",
