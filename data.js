@@ -33,9 +33,9 @@ const DATA = {
     },
     "until": "2026-11-07",
     "note": {
-      "kr": "🗓 **11/6–7 시간표가 10/31에 바뀌었습니다**(Cohort Communication ▸ Files ▸ Weekend Schedules ▸ `52SF Weekend Schedule. Nov 6 - Nov 7.pdf`). **금은 두 섹션 합동, 모두 Room 660**: MKTG 9:30–12:30 → Penn Student Life 12:45(필참) → FNCE 2:00–5:00 → STAT 5:15–7:15. **토는 섹션별**: 섹션 1 MKTG 9:00–12:00(Room 612) → FNCE 1:00–4:00(Room 615), 섹션 2 는 반대, 12:10 Town Hall(Room 660). 점심 세션은 점심을 받아 들고 Room 660 으로. **MKTG 수업은 노트북과 휴대폰 금지**입니다. 주말 전 마감: **11/3(화) 23:59 LGST 페이퍼**, **11/5(목) 23:59 STAT HW3, STAT Quiz 4, FNCE Quiz #3**, 같은 날 **Fed Challenge 슬롯 신청**",
-      "en": "🗓 **The Nov 6–7 timetable changed on Oct 31** (Cohort Communication ▸ Files ▸ Weekend Schedules ▸ `52SF Weekend Schedule. Nov 6 - Nov 7.pdf`). **Friday: both sections meet together, all in Room 660**: MKTG 9:30–12:30, Penn Student Life at 12:45 (required), FNCE 2:00–5:00, STAT 5:15–7:15. **Saturday splits by section**: Section 1 has MKTG 9:00–12:00 (Room 612), then FNCE 1:00–4:00 (Room 615); Section 2 is the reverse; Town Hall at 12:10 (Room 660). For both lunchtime sessions, grab your lunch and bring it into Room 660. **MKTG is a no-laptop, no-phone class.** Due before the weekend: **Tue Nov 3, 11:59 PM LGST paper**, **Thu Nov 5, 11:59 PM STAT HW3, STAT Quiz 4 and FNCE Quiz #3**, plus the **Fed Challenge slot sign-up** that day",
-      "cn": "🗓 **11/6–7 课表于 10/31 更新**(Cohort Communication ▸ Files ▸ Weekend Schedules ▸ `52SF Weekend Schedule. Nov 6 - Nov 7.pdf`)。**周五两班合上,都在 Room 660**:MKTG 9:30–12:30 → 12:45 Penn Student Life(必须出席)→ FNCE 2:00–5:00 → STAT 5:15–7:15。**周六分班**:第1班 MKTG 9:00–12:00(Room 612)→ FNCE 1:00–4:00(Room 615),第2班相反;12:10 Town Hall(Room 660)。两场午间活动请取餐后带进 Room 660。**MKTG 课堂禁用笔记本电脑和手机。** 周末前截止:**11/3(周二)23:59 LGST 论文**、**11/5(周四)23:59 STAT HW3、STAT Quiz 4、FNCE Quiz #3**,同日还有 **Fed Challenge 时段报名**"
+      "kr": "🗓 **11/6–7 시간표**(10/31 갱신본, Cohort Communication ▸ Files ▸ Weekend Schedules ▸ `52SF Weekend Schedule. Nov 6 - Nov 7.pdf`). **금은 두 섹션 합동, 모두 Room 660**: MKTG 9:30–12:30 → Penn Student Life 12:45(필참) → FNCE 2:00–5:00 → STAT 5:15–7:15. **토는 섹션별**: 섹션 1 MKTG 9:00–12:00(Room 612) → FNCE 1:00–4:00(Room 615), 섹션 2 는 반대, 12:10 Town Hall(Room 660). 점심 세션은 점심을 받아 들고 Room 660 으로. **MKTG 수업은 노트북과 휴대폰 금지**입니다. 주말 전 마감: **11/3(화) 23:59 LGST 페이퍼**, **11/5(목) 23:59 STAT HW3, STAT Quiz 4, FNCE Quiz #3**, 같은 날 **Fed Challenge 슬롯 신청**",
+      "en": "🗓 **Nov 6–7 timetable** (updated Oct 31, Cohort Communication ▸ Files ▸ Weekend Schedules ▸ `52SF Weekend Schedule. Nov 6 - Nov 7.pdf`). **Friday: both sections meet together, all in Room 660**: MKTG 9:30–12:30, Penn Student Life at 12:45 (required), FNCE 2:00–5:00, STAT 5:15–7:15. **Saturday splits by section**: Section 1 has MKTG 9:00–12:00 (Room 612), then FNCE 1:00–4:00 (Room 615); Section 2 is the reverse; Town Hall at 12:10 (Room 660). For both lunchtime sessions, grab your lunch and bring it into Room 660. **MKTG is a no-laptop, no-phone class.** Due before the weekend: **Tue Nov 3, 11:59 PM LGST paper**, **Thu Nov 5, 11:59 PM STAT HW3, STAT Quiz 4 and FNCE Quiz #3**, plus the **Fed Challenge slot sign-up** that day",
+      "cn": "🗓 **11/6–7 课表**(10/31 更新版,Cohort Communication ▸ Files ▸ Weekend Schedules ▸ `52SF Weekend Schedule. Nov 6 - Nov 7.pdf`)。**周五两班合上,都在 Room 660**:MKTG 9:30–12:30 → 12:45 Penn Student Life(必须出席)→ FNCE 2:00–5:00 → STAT 5:15–7:15。**周六分班**:第1班 MKTG 9:00–12:00(Room 612)→ FNCE 1:00–4:00(Room 615),第2班相反;12:10 Town Hall(Room 660)。两场午间活动请取餐后带进 Room 660。**MKTG 课堂禁用笔记本电脑和手机。** 周末前截止:**11/3(周二)23:59 LGST 论文**、**11/5(周四)23:59 STAT HW3、STAT Quiz 4、FNCE Quiz #3**,同日还有 **Fed Challenge 时段报名**"
     },
     "cards": [
       {
@@ -55,9 +55,9 @@ const DATA = {
           {
             "icon": "⏰",
             "text": {
-              "kr": "**11/3(화) 23:59 PT 최종 페이퍼(25%)**, Canvas ▸ Assignments ▸ Final Paper, **600단어 이하, 연장 없음**(교수: \"마감이 1주 빠르다고 생각하고 10월 말까지 끝내라\")",
-              "en": "**Tue Nov 3, 11:59 PM PT: final paper (25%)**, Canvas ▸ Assignments ▸ Final Paper, **600 words max, no extensions** (Feinstein: \"act as if the deadline were a week earlier and finish by the end of October\")",
-              "cn": "**11/3(周二)23:59 PT 期末论文(25%)**,Canvas ▸ Assignments ▸ Final Paper,**不超过 600 词,不延期**(教授:\"就当截止日提前一周,10 月底前完成\")"
+              "kr": "**11/3(화) 23:59 PT 최종 페이퍼(25%)**, Canvas ▸ Assignments ▸ Final Paper, **600단어 이하, 연장 없음**",
+              "en": "**Tue Nov 3, 11:59 PM PT: final paper (25%)**, Canvas ▸ Assignments ▸ Final Paper, **600 words max, no extensions**",
+              "cn": "**11/3(周二)23:59 PT 期末论文(25%)**,Canvas ▸ Assignments ▸ Final Paper,**不超过 600 词,不延期**"
             }
           },
           {
@@ -71,9 +71,9 @@ const DATA = {
           {
             "icon": "🗂",
             "text": {
-              "kr": "**Class 4, 5, 6 슬라이드가 Files 에 올라왔습니다**(10/26): Legal Obligations to Markets & Shareholders, The Ethics of Influence, Capture & Disruption. 강의를 인용할 때 근거로 쓰세요",
-              "en": "**Class 4, 5 and 6 slides are now in Files** (Oct 26): Legal Obligations to Markets & Shareholders, The Ethics of Influence, Capture & Disruption. Use them when you cite a lecture",
-              "cn": "**第 4、5、6 课的幻灯片已上传到 Files**(10/26):Legal Obligations to Markets & Shareholders、The Ethics of Influence、Capture & Disruption,引用课堂内容时可作依据"
+              "kr": "🗂 **강의 인용 근거**: Files 의 Class 4–6 슬라이드(Legal Obligations to Markets & Shareholders, The Ethics of Influence, Capture & Disruption)",
+              "en": "🗂 **Sources for lecture citations**: the Class 4–6 slides in Files (Legal Obligations to Markets & Shareholders, The Ethics of Influence, Capture & Disruption)",
+              "cn": "🗂 **引用课堂内容的依据**:Files 里第 4–6 课的幻灯片(Legal Obligations to Markets & Shareholders、The Ethics of Influence、Capture & Disruption)"
             }
           },
           {
@@ -133,14 +133,6 @@ const DATA = {
             }
           },
           {
-            "icon": "📊",
-            "text": {
-              "kr": "**중간고사 결과**: 평균 약 75%, 표준편차 16%(교수: 예년과 비슷), **28점 이상 A, 20–27 B, 19 이하 C**, 분포는 Files ▸ Grade Distributions, 시험지와 정답은 10/31 Canvas 에 공개됐어요",
-              "en": "**Midterm results**: mean about 75%, SD 16% (in line with past years, per Waterman), **28+ = A, 20–27 = B, 19 or below = C**, the distribution is in Files ▸ Grade Distributions, and the exam with answers went up on Canvas on Oct 31",
-              "cn": "**期中成绩**:平均约 75%,标准差 16%(教授:与往年一致),**28 分以上 A,20–27 B,19 以下 C**,分布见 Files ▸ Grade Distributions,试卷与答案已于 10/31 在 Canvas 公开"
-            }
-          },
-          {
             "icon": "🔗",
             "text": {
               "kr": "<a href=\"#course-STAT\">강의 정보 › STAT 상세 ↓</a>, <a href=\"https://canvas.upenn.edu/courses/1937512\" target=\"_blank\" rel=\"noopener\">Canvas ↗</a>",
@@ -183,9 +175,9 @@ const DATA = {
           {
             "icon": "📖",
             "text": {
-              "kr": "**11/6(금) L14 정부와 거시경제**(재정지출과 세입, 부채와 적자, 재정승수, 부채 지속 가능성): ABC 15.1–15.3, Jones 18장, WSJ \"U.S. Debt Just Topped $40 Trillion: How We Got Here\"(2026년 8월), Notes on the Week Ahead \"Five Scenarios for the Federal Debt\"(2026년 5월), Rogoff \"America's Coming Crash\"(Foreign Affairs, 2025년 8월) / 시간: 두 섹션 합동 2:00 PM, Room 660(10/31 변경)",
-              "en": "**Fri Nov 6, L14 The Government and the Macroeconomy** (spending and revenue, debt and deficits, the fiscal multiplier, debt sustainability): ABC 15.1–15.3, Jones ch. 18, WSJ \"U.S. Debt Just Topped $40 Trillion: How We Got Here\" (Aug 2026), Notes on the Week Ahead \"Five Scenarios for the Federal Debt\" (May 2026), Rogoff \"America's Coming Crash\" (Foreign Affairs, Aug 2025) / Time: both sections together, 2:00 PM, Room 660 (changed Oct 31)",
-              "cn": "**11/6(周五)L14 政府与宏观经济**(财政支出与收入、债务与赤字、财政乘数、债务可持续性):ABC 15.1–15.3、Jones 第 18 章、WSJ \"U.S. Debt Just Topped $40 Trillion: How We Got Here\"(2026 年 8 月)、Notes on the Week Ahead \"Five Scenarios for the Federal Debt\"(2026 年 5 月)、Rogoff \"America's Coming Crash\"(Foreign Affairs,2025 年 8 月) / 时间:两班合上 2:00 PM,Room 660(10/31 更新)"
+              "kr": "**11/6(금) L14 정부와 거시경제**(재정지출과 세입, 부채와 적자, 재정승수, 부채 지속 가능성): ABC 15.1–15.3, Jones 18장, WSJ \"U.S. Debt Just Topped $40 Trillion: How We Got Here\"(2026년 8월), Notes on the Week Ahead \"Five Scenarios for the Federal Debt\"(2026년 5월), Rogoff \"America's Coming Crash\"(Foreign Affairs, 2025년 8월) / 시간: 두 섹션 합동 2:00 PM, Room 660",
+              "en": "**Fri Nov 6, L14 The Government and the Macroeconomy** (spending and revenue, debt and deficits, the fiscal multiplier, debt sustainability): ABC 15.1–15.3, Jones ch. 18, WSJ \"U.S. Debt Just Topped $40 Trillion: How We Got Here\" (Aug 2026), Notes on the Week Ahead \"Five Scenarios for the Federal Debt\" (May 2026), Rogoff \"America's Coming Crash\" (Foreign Affairs, Aug 2025) / Time: both sections together, 2:00 PM, Room 660",
+              "cn": "**11/6(周五)L14 政府与宏观经济**(财政支出与收入、债务与赤字、财政乘数、债务可持续性):ABC 15.1–15.3、Jones 第 18 章、WSJ \"U.S. Debt Just Topped $40 Trillion: How We Got Here\"(2026 年 8 月)、Notes on the Week Ahead \"Five Scenarios for the Federal Debt\"(2026 年 5 月)、Rogoff \"America's Coming Crash\"(Foreign Affairs,2025 年 8 月) / 时间:两班合上 2:00 PM,Room 660"
             }
           },
           {
@@ -231,9 +223,9 @@ const DATA = {
           {
             "icon": "🕘",
             "text": {
-              "kr": "**시간**: 11/6(금) 9:30–12:30 **두 섹션 합동, Room 660**(10/31 변경) / 11/7(토) 섹션 1 9:00–12:00, 섹션 2 1:00–4:00, Room 612. 금 Session 1 세분화, 타겟팅, 포지셔닝(STP), Session 2 고객 여정과 CLV / 토 Session 3 **Unilever Brazil 케이스 토론**, Session 4 브랜딩",
-              "en": "**When**: Fri Nov 6, 9:30–12:30, **both sections together in Room 660** (changed Oct 31) / Sat Nov 7, Section 1 9:00–12:00 and Section 2 1:00–4:00 in Room 612. Fri: Session 1 Segmentation, Targeting, Positioning (STP), Session 2 Customer Journey and CLV / Sat: Session 3 **Unilever Brazil case discussion**, Session 4 Branding",
-              "cn": "**时间**:11/6(周五)9:30–12:30 **两班合上,Room 660**(10/31 更新)/ 11/7(周六)第1班 9:00–12:00、第2班 1:00–4:00,Room 612。周五 Session 1 市场细分、目标市场与定位(STP),Session 2 顾客旅程与 CLV / 周六 Session 3 **Unilever Brazil 案例讨论**,Session 4 品牌"
+              "kr": "**시간**: 11/6(금) 9:30–12:30 **두 섹션 합동, Room 660** / 11/7(토) 섹션 1 9:00–12:00, 섹션 2 1:00–4:00, Room 612. 금 Session 1 세분화, 타겟팅, 포지셔닝(STP), Session 2 고객 여정과 CLV / 토 Session 3 **Unilever Brazil 케이스 토론**, Session 4 브랜딩",
+              "en": "**When**: Fri Nov 6, 9:30–12:30, **both sections together in Room 660** / Sat Nov 7, Section 1 9:00–12:00 and Section 2 1:00–4:00 in Room 612. Fri: Session 1 Segmentation, Targeting, Positioning (STP), Session 2 Customer Journey and CLV / Sat: Session 3 **Unilever Brazil case discussion**, Session 4 Branding",
+              "cn": "**时间**:11/6(周五)9:30–12:30 **两班合上,Room 660**/ 11/7(周六)第1班 9:00–12:00、第2班 1:00–4:00,Room 612。周五 Session 1 市场细分、目标市场与定位(STP),Session 2 顾客旅程与 CLV / 周六 Session 3 **Unilever Brazil 案例讨论**,Session 4 品牌"
             }
           },
           {
@@ -258,14 +250,6 @@ const DATA = {
               "kr": "**토요일 Unilever 케이스**(Study.Net): 러닝팀이 곧 MKTG 팀입니다. 'Unilever Questions', 'Unilever - decisions'(Files)로 함께 준비하고 **한 장(양면, 글자 크기 자유) Executive Preparation Brief** 를 만드세요(제출하지 않음): 핵심 결정, 기회 분석, 추천안, 근거, 가장 큰 불확실성, 버린 대안과 이유. 수업 중 **팀을 무작위로 지목**하고 누가 말하든 **팀 전원이 같은 점수**라, 모두 케이스 전체를 준비하고 발언자를 미리 정하세요. 준비할 때 AI 는 써도 됩니다",
               "en": "**Saturday's Unilever case** (Study.Net): your learning team is your MKTG team. Prepare together with 'Unilever Questions' and 'Unilever - decisions' (Files) and write a **one-page (two-sided, any font size) Executive Preparation Brief**, which is not collected: the central decision, your read of the opportunity, recommendations, the best evidence, the biggest risk, and the alternatives you rejected and why. **Teams are called at random** and **everyone on the team gets the same score**, whoever speaks, so everyone should prepare the whole case and agree on a spokesperson beforehand. AI is fine for prep",
               "cn": "**周六 Unilever 案例**(Study.Net):学习小组就是 MKTG 小组。用 'Unilever Questions'、'Unilever - decisions'(Files)一起准备,写一份**一页(可双面,字号不限)Executive Preparation Brief**,不用上交:核心决策、机会分析、建议、关键证据、最大的不确定性、放弃的备选方案及理由。课上**随机点名小组**,不论谁发言**全组同分**,所以每个人都要准备整个案例,并事先定好发言人。准备时可以用 AI"
-            }
-          },
-          {
-            "icon": "🎯",
-            "text": {
-              "kr": "**배점**: 개인 참여 20%, 팀 케이스 참여 10%, 시뮬레이션 성과 10%, 시뮬레이션 보고서 25%, 기말 35%(12/19 토, 대면 객관식, 노트북 Respondus, 양면 노트 1장)",
-              "en": "**Grading**: individual participation 20%, team case participation 10%, simulation performance 10%, simulation write-up 25%, final exam 35% (Sat Dec 19, in person, multiple choice on your laptop with Respondus, one two-sided page of notes)",
-              "cn": "**评分**:个人参与 20%、小组案例参与 10%、模拟成绩 10%、模拟报告 25%、期末 35%(12/19 周六,现场选择题,笔记本电脑 Respondus,可带一页双面笔记)"
             }
           },
           {
@@ -304,6 +288,11 @@ const DATA = {
           "kr": "🧹 **지난 정보 2차 정리**: 일정표의 파티 시간(7:30 PM), STAT 중간 시험지와 정답 공개(10/31), Pras 스터디 최신 상황(11/2 취소, 다음 11/10), Fed 남은 슬롯 11/3 기준, 블록위크 대기 숫자에 8/23 기준 표시, Cohort Communication 최근 파일과 공지, 지난 정정 문구를 고쳤습니다",
           "en": "🧹 **Second cleanup of stale info**: the party time in the timetable (7:30 PM), STAT midterm exam and answers on Canvas (Oct 31), the latest on Pras sessions (Nov 2 canceled, next Nov 10), Fed open slots as of Nov 3, block week waitlist numbers marked as of Aug 23, Cohort Communication recent files and announcements, and old correction notes",
           "cn": "🧹 **第二次清理过期信息**:课表中的派对时间(7:30 PM)、STAT 期中试卷与答案已公开(10/31)、Pras 辅导最新情况(11/2 取消,下次 11/10)、Fed 剩余时段(截至 11/3)、Block Week 候补人数标注为 8/23 数据、Cohort Communication 近期文件与公告,以及旧的更正说明"
+        },
+        {
+          "kr": "🧹 **지난 공지 문구 정리**: \"Class 4–6 슬라이드 게시\", \"Canvas 열림\", \"퀴즈 규칙 변경\", \"시험 형식 공개\"처럼 이미 지난 소식 문구를 참고용으로 바꾸거나 지웠고, 이번 주 준비 칸에서 지난 중간고사 결과와 배점 같은 일반 정보는 강의 정보로만 남겼습니다. 등록이 끝난 서울 블록위크 카드도 내렸습니다",
+          "en": "🧹 **Old announcements cleaned up**: past news lines such as \"Class 4–6 slides posted\", \"Canvas is open\", \"quiz rules changed\" and \"exam format released\" are now plain reference notes or removed; general info like past midterm results and grading now lives only in Course info, not in this week's prep; the Seoul block week card (registration closed) is gone",
+          "cn": "🧹 **清理过期公告**:\"第 4–6 课幻灯片已上传\"、\"Canvas 已开放\"、\"测验规则变更\"、\"考试形式公布\"等过期消息改为参考说明或删除;本周准备栏不再放期中成绩、评分比例等一般信息(保留在课程信息);已截止报名的首尔 Block Week 卡片也已移除"
         }
       ]
     },
@@ -845,14 +834,14 @@ const DATA = {
       "course": "LGST",
       "hard": true,
       "title": {
-        "kr": "LGST 6120 최종 페이퍼 (25%) · 600단어 이하",
-        "en": "LGST 6120 final paper (25%) · 600 words max",
-        "cn": "LGST 6120 期末论文(25%)· 不超过 600 词"
+        "kr": "LGST 6120 최종 페이퍼 (25%), 600단어 이하",
+        "en": "LGST 6120 final paper (25%), 600 words max",
+        "cn": "LGST 6120 期末论文(25%),不超过 600 词"
       },
       "detail": {
-        "kr": "**11/3(화) 23:59 PT**, Canvas ▸ Final Paper 100점, **연장 없음**(교수: \"1주 빠르다고 생각하고 10월 말까지 끝내라\"), 개방형, 수업 리딩이나 개념 1–3개를 깊게, 인용은 \"(Oct. 10 lecture)\" 같은 괄호식, **Class 4–6 슬라이드 Files 게시(10/26)**, AI 는 아이디어와 영어 다듬기용으로 허용, 단 동기들과 상대평가",
-        "en": "**Tue Nov 3, 11:59 PM PT**, Canvas ▸ Final Paper, 100 pts, **no extensions** (Feinstein: \"act as if it were a week earlier and finish by the end of October\"); open-ended, apply one to three course readings or concepts in depth; parenthetical citations like \"(Oct. 10 lecture)\"; **Class 4–6 slides posted in Files (Oct 26)**; AI allowed for ideas and English polishing, but graded relative to classmates",
-        "cn": "**11/3(周二)23:59 PT**,Canvas ▸ Final Paper,100 分,**不延期**(教授:\"就当提前一周,10 月底前完成\");开放式,深入运用 1–3 个课程阅读或概念;引用用 \"(Oct. 10 lecture)\" 式括注;**第 4–6 课幻灯片已上传 Files(10/26)**;可用 AI 整理思路与润色英文,但与同学相对评比"
+        "kr": "**11/3(화) 23:59 PT**, Canvas ▸ Final Paper 100점, **연장 없음**, 개방형, 수업 리딩이나 개념 1–3개를 깊게, 인용은 \"(Oct. 10 lecture)\" 같은 괄호식, 강의 인용 근거는 Files 의 Class 4–6 슬라이드, AI 는 아이디어와 영어 다듬기용으로 허용, 단 동기들과 상대평가",
+        "en": "**Tue Nov 3, 11:59 PM PT**, Canvas ▸ Final Paper, 100 pts, **no extensions**; open-ended, apply one to three course readings or concepts in depth; parenthetical citations such as \"(Oct. 10 lecture)\"; the Class 4–6 slides in Files back up lecture citations; AI is allowed for ideas and polishing your English, but grading is relative to classmates",
+        "cn": "**11/3(周二)23:59 PT**,Canvas ▸ Final Paper,100 分,**不延期**,开放式,深入运用 1–3 个课程阅读或概念,引用用 \"(Oct. 10 lecture)\" 这样的括注,引用课堂内容可依据 Files 里第 4–6 课的幻灯片,允许用 AI 整理思路和润色英文,但与同学相对评比"
       }
     },
     {
@@ -865,9 +854,9 @@ const DATA = {
         "cn": "11/30–12/3 Block Week 加课截止(SFO 太平洋时间上午9点,PHL 太平洋时间上午6点)"
       },
       "detail": {
-        "kr": "학교 Add/Drop 안내 PDF 기준: OIDD 6140 Innovation(SFO)은 **9 AM PT**, HCMG 8600(PHL)은 **9 AM ET(=6 AM PT)** / P/F, DROP 은 12/1 / ⚠️ Innovation 은 **Audit 이 안 되고**, 8/23 기준 대기가 71명으로 가장 길었어요. 지금 내 순번은 Course Match 에서 확인하세요 / 📄 OIDD 6140 SF CMQ: Cohort Communication ▸ Files(10/1 갱신)",
-        "en": "Per the school Add/Drop PDF: OIDD 6140 Innovation (SFO) closes at **9 AM PT**, HCMG 8600 (PHL) at **9 AM ET (6 AM PT)** / P/F and DROP Dec 1 / ⚠️ Innovation has **no audit option** and had the longest waitlist as of Aug 23 (71); check your current spot in Course Match / 📄 OIDD 6140 SF CMQ: Cohort Communication ▸ Files (updated Oct 1)",
-        "cn": "依学校 Add/Drop 说明 PDF:OIDD 6140 Innovation(SFO)**太平洋时间上午9点**截止,HCMG 8600(PHL)**东部上午9点(太平洋时间6点)** / P/F、退课截止 12/1 / ⚠️ Innovation **不可旁听**,8/23 时候补最长(71人),现在的排位请在 Course Match 查看 / 📄 OIDD 6140 SF CMQ:Cohort Communication ▸ Files(10/1 更新)"
+        "kr": "학교 Add/Drop 안내 PDF 기준: OIDD 6140 Innovation(SFO)은 **9 AM PT**, HCMG 8600(PHL)은 **9 AM ET(=6 AM PT)** / P/F, DROP 은 12/1 / ⚠️ Innovation 은 **Audit 이 안 되고**, 8/23 기준 대기가 71명으로 가장 길었어요. 지금 내 순번은 Course Match 에서 확인하세요 / 📄 OIDD 6140 SF CMQ: Cohort Communication ▸ Files",
+        "en": "Per the school Add/Drop PDF: OIDD 6140 Innovation (SFO) closes at **9 AM PT**, HCMG 8600 (PHL) at **9 AM ET (6 AM PT)** / P/F and DROP Dec 1 / ⚠️ Innovation has **no audit option** and had the longest waitlist as of Aug 23 (71); check your current spot in Course Match / 📄 OIDD 6140 SF CMQ: Cohort Communication ▸ Files",
+        "cn": "依学校 Add/Drop 说明 PDF:OIDD 6140 Innovation(SFO)**太平洋时间上午9点**截止,HCMG 8600(PHL)**东部上午9点(太平洋时间6点)** / P/F、退课截止 12/1 / ⚠️ Innovation **不可旁听**,8/23 时候补最长(71人),现在的排位请在 Course Match 查看 / 📄 OIDD 6140 SF CMQ:Cohort Communication ▸ Files"
       }
     },
     {
@@ -1331,9 +1320,9 @@ const DATA = {
       },
       "points": [
         {
-          "kr": "📄 **최종 페이퍼(25%) — 11/3(화) 23:59 PT · Canvas 업로드 · 100점** — **600단어 이하** · **연장 없음**(교수: \"마감이 1주 빠르다고 생각하고 10월 말까지 끝내라\") · 정답 없는 개방형 과제, 과제문은 Canvas ▸ Assignments ▸ Final Paper · 수업 리딩·개념 **1–3개를 깊게** 적용하는 게 일반적(하나만 써도 되지만 그럼 정말 깊어야 함) · 인용은 \"(Oct. 10 lecture)\" 같은 괄호식이면 충분 / 🗂 **Class 4, 5, 6 슬라이드가 Files 에 올라왔습니다(10/26)**, 강의를 인용할 때 근거로",
-          "en": "📄 **Final paper (25%) — Tue Nov 3, 11:59 PM PT · upload on Canvas · 100 pts** — **600 words max** · **no extensions** (the professor: \"pretend the due date is a week earlier and have it done by late October\") · open-ended with no single right answer; the prompt is under Canvas ▸ Assignments ▸ Final Paper · most papers apply **one to three readings or concepts in depth** (one is fine if you go really deep) · simple parenthetical citations like \"(Oct. 10 lecture)\" are enough / 🗂 **Class 4, 5 and 6 slides are now in Files (Oct 26)**, handy when you cite a lecture",
-          "cn": "📄 **期末论文(25%)— 11/3(周二)23:59 PT · Canvas 上传 · 100 分** — **不超过 600 词** · **不予延期**(教授:\"就当截止日提前一周,10 月底前写完\")· 开放式题目、没有标准答案,题目见 Canvas ▸ Assignments ▸ Final Paper · 一般深入运用 **1–3 个**课程阅读或概念(只用一个也可以,但要真正深入)· 引用用\"(Oct. 10 lecture)\"这样的括号形式即可 / 🗂 **第 4、5、6 课幻灯片已上传 Files(10/26)**,引用课堂内容时可作依据"
+          "kr": "📄 **최종 페이퍼(25%), 11/3(화) 23:59 PT, Canvas 업로드, 100점**: **600단어 이하**, **연장 없음**, 정답 없는 개방형 과제, 과제문은 Canvas ▸ Assignments ▸ Final Paper / 수업 리딩이나 개념 **1–3개를 깊게** 적용하는 게 일반적(하나만 써도 되지만 그럼 정말 깊어야 함) / 인용은 \"(Oct. 10 lecture)\" 같은 괄호식이면 충분하고, 강의 인용 근거는 Files 의 Class 4–6 슬라이드",
+          "en": "📄 **Final paper (25%), Tue Nov 3, 11:59 PM PT, upload on Canvas, 100 pts**: **600 words max**, **no extensions**, open-ended with no single right answer; the prompt is under Canvas ▸ Assignments ▸ Final Paper / most papers apply **one to three readings or concepts in depth** (one is fine if you go really deep) / simple parenthetical citations like \"(Oct. 10 lecture)\" are enough, and the Class 4–6 slides in Files back up lecture citations",
+          "cn": "📄 **期末论文(25%),11/3(周二)23:59 PT,Canvas 上传,100 分**:**不超过 600 词**,**不延期**,没有标准答案的开放式作业,题目见 Canvas ▸ Assignments ▸ Final Paper / 一般深入运用 **1–3 个**课程阅读或概念(只用一个也可以,但要非常深入)/ 引用用 \"(Oct. 10 lecture)\" 这样的括注即可,引用课堂内容可依据 Files 里第 4–6 课的幻灯片"
         },
         {
           "kr": "🤖 **페이퍼 AI 정책** — 수업 밖 과제라 AI 사용 가능(교수는 AI 탐지기를 쓰지 않음) · 아이디어 정리·영어 다듬기에 쓰는 건 교수가 직접 권함 · 다만 코어 과목이라 **동기들 페이퍼와 상대평가** → AI 결과를 그대로 내면 불리, *\"be thoughtful and original\"* · ⚠️ 함정: **\"주주가치 극대화는 법적 의무\"라고 쓰지 말 것**(마지막 수업에서 교수가 못박음 — 경영판단원칙)",
@@ -1382,9 +1371,9 @@ const DATA = {
       },
       "points": [
         {
-          "kr": "📝 **중간고사 결과** — Canvas Home 통계 **평균 70.0 · 표준편차 12.8**(10/9 수업 구두 공지는 69.9 · 12.9) · 최고 97(교수: \"목표 그대로\") · **문제·정답 PDF 10/14 Files 게시 · 본인 시험지·피드백 10/15–16 Canvas 공개** · **보험**: 기말을 중간보다 잘 보면 중간 점수는 버려짐",
-          "en": "📝 **Midterm results** — Canvas Home stats: **mean 70.0 · SD 12.8** (the Oct 9 in-class figures were 69.9 · 12.9) · high 97 (\"exactly what I aimed for\") · **question and answer-key PDFs posted in Files on Oct 14; your own exam and feedback went up on Canvas Oct 15–16** · **insurance**: if your final beats your midterm, the midterm score is dropped",
-          "cn": "📝 **期中成绩** — Canvas Home 统计:**平均 70.0 · 标准差 12.8**(10/9 课上口头公布为 69.9 · 12.9)· 最高 97(教授:\"正是我想要的\")· **试题与答案 PDF 于 10/14 发布在 Files,本人试卷与反馈于 10/15–16 在 Canvas 公开** · **保险机制**:期末若高于期中,期中成绩作废",
+          "kr": "📝 **중간고사(10/8) 결과**: 평균 70.0, 표준편차 12.8, 최고 97(교수: \"목표 그대로\") / 문제와 정답 PDF 는 Files, 본인 시험지와 피드백은 Canvas 에 있어요 / **보험**: 기말을 중간보다 잘 보면 중간 점수는 버려짐",
+          "en": "📝 **Midterm (Oct 8) results**: mean 70.0, SD 12.8, high 97 (\"exactly what I aimed for\") / the questions and answer key are in Files, and your own exam and feedback are on Canvas / **insurance**: if your final beats your midterm, the midterm score is dropped",
+          "cn": "📝 **期中考试(10/8)成绩**:平均 70.0,标准差 12.8,最高 97(教授:\"正是我想要的\")/ 试题与答案 PDF 在 Files,本人试卷与反馈在 Canvas / **保险机制**:期末若高于期中,期中成绩作废",
           "new": false
         },
         {
@@ -1393,9 +1382,9 @@ const DATA = {
           "cn": "🗓 **学期路线图(大纲)**:✅ L1–13(8/28–10/24),10/8 期中 / **11/6(周五)L14 政府与宏观经济、L15 讨论 \"What Should the FOMC Do?\" / 11/7(周六)L16 总结与复习、L17 嘉宾 Sylvain Leduc(FRB SF)** / **12/4(周五)期末,12/5(周六)Fed Challenge 报告** / ⏰ 测验:✅ Q1、Q2 / **Q3 10/24(周六)16:01 开放 → 11/5(周四)**(经济周期、美联储与货币政策)/ **Q4 11/8(周日)→ 11/29(周日)**(国际贸易与金融、政府与宏观经济),23:59 PT,4 次取最好 3 次"
         },
         {
-          "kr": "🎯 **배점은 시험 70% · 퀴즈 10% · Fed Challenge 10% · 참여 10%**(실라버스 확정) · 퀴즈는 4회 중 best 3, 시험은 중간 1 : 기말 2 중 최저 하나를 버림 · **Fed Challenge** = 학습팀이 FOMC 위원 역할로 하는 **12/5(토) 발표** — 지침·채점표 PDF 10/14 Files 게시 · **기관·발표 슬롯 신청 11/5까지**(Canvas Calendar · 선착순) · 11/3 기준 남은 슬롯은 3:00 PM BoE, 3:15 PM BoJ",
-          "en": "🎯 **Grading: exams 70% · quizzes 10% · Fed Challenge 10% · participation 10%** (final syllabus) · quizzes count your best 3 of 4; exams drop the lowest of midterm ×1 vs. final ×2 · **Fed Challenge** = a learning-team presentation in the role of FOMC members on **Sat Dec 5** — guidelines and grade sheet PDFs posted in Files Oct 14 · **sign up for an institution and slot by Nov 5** (Canvas Calendar, first come first served) · as of Nov 3, only the 3:00 PM BoE and 3:15 PM BoJ slots are left",
-          "cn": "🎯 **评分:考试 70% · 测验 10% · Fed Challenge 10% · 课堂参与 10%**(教学大纲定稿)· 测验 4 次取最好 3 次,考试在期中×1 与期末×2 中去掉最低一项 · **Fed Challenge** = 学习小组扮演 FOMC 委员的 **12/5(周六)展示** — 指南与评分表 PDF 已于 10/14 发布在 Files · **11/5 前报名机构与展示时段**(Canvas Calendar · 先到先得)· 截至 11/3 只剩下午 3:00 BoE、3:15 BoJ 时段",
+          "kr": "🎯 **배점은 시험 70% · 퀴즈 10% · Fed Challenge 10% · 참여 10%**(실라버스 확정) · 퀴즈는 4회 중 best 3, 시험은 중간 1 : 기말 2 중 최저 하나를 버림 · **Fed Challenge** = 학습팀이 FOMC 위원 역할로 하는 **12/5(토) 발표** — 지침과 채점표 PDF 는 Files · **기관·발표 슬롯 신청 11/5까지**(Canvas Calendar · 선착순) · 11/3 기준 남은 슬롯은 3:00 PM BoE, 3:15 PM BoJ",
+          "en": "🎯 **Grading: exams 70% · quizzes 10% · Fed Challenge 10% · participation 10%** (final syllabus) · quizzes count your best 3 of 4; exams drop the lowest of midterm ×1 vs. final ×2 · **Fed Challenge** = a learning-team presentation in the role of FOMC members on **Sat Dec 5** — guidelines and grade sheet PDFs are in Files · **sign up for an institution and slot by Nov 5** (Canvas Calendar, first come first served) · as of Nov 3, only the 3:00 PM BoE and 3:15 PM BoJ slots are left",
+          "cn": "🎯 **评分:考试 70% · 测验 10% · Fed Challenge 10% · 课堂参与 10%**(教学大纲定稿)· 测验 4 次取最好 3 次,考试在期中×1 与期末×2 中去掉最低一项 · **Fed Challenge** = 学习小组扮演 FOMC 委员的 **12/5(周六)展示** — 指南与评分表 PDF 在 Files · **11/5 前报名机构与展示时段**(Canvas Calendar · 先到先得)· 截至 11/3 只剩下午 3:00 BoE、3:15 BoJ 时段",
           "new": false
         },
         {
@@ -1414,9 +1403,9 @@ const DATA = {
           "cn": "📝 **考试闭卷,仅可带单面 8.5×11 手写笔记一张** — ⚠️ **禁止打字或打印的笔记,包括用 iPad/平板制作的笔记。** 允许计算器;不得合作撰写或整段照抄幻灯片与答案"
         },
         {
-          "kr": "📋 **시험 형식이 공개됐습니다** — 교수 원문: *\"대부분 **3분의 2에서 4분의 3이 객관식**이고 짧은 서술이 조금. 제가 이야기로 끌고 가면 **increase, decrease, appreciate, depreciate 를 채우고 숫자를 대입**하는 식입니다.\"* 거대 모형 풀이는 없습니다",
-          "en": "📋 **The exam format is now known** — in his words: *\"most of the time it is **two-thirds to three-quarters multiple choice**, then some short essay. I walk you through a story and **you fill in increase, decrease, appreciate, depreciate, and plug in some numbers.**\"* No large model derivations",
-          "cn": "📋 **考试形式已公布** — 教授原话:*\"大多数情况下 **三分之二至四分之三为选择题**,另有少量简答。我会用一个情境带着你走,**你只需填入 increase、decrease、appreciate、depreciate 并代入数字。**\"* 不考大型模型推导"
+          "kr": "📋 **시험 형식**, 교수 원문: *\"대부분 **3분의 2에서 4분의 3이 객관식**이고 짧은 서술이 조금. 제가 이야기로 끌고 가면 **increase, decrease, appreciate, depreciate 를 채우고 숫자를 대입**하는 식입니다.\"* 거대 모형 풀이는 없습니다",
+          "en": "📋 **Exam format**, in his words: *\"most of the time it is **two-thirds to three-quarters multiple choice**, then some short essay. I walk you through a story and **you fill in increase, decrease, appreciate, depreciate, and plug in some numbers.**\"* No large model derivations",
+          "cn": "📋 **考试形式**,教授原话:*\"大多数情况下 **三分之二至四分之三为选择题**,另有少量简答。我会用一个情境带着你走,**你只需填入 increase、decrease、appreciate、depreciate 并代入数字。**\"* 不考大型模型推导"
         },
         {
           "kr": "⚠️ **진짜 난이도는 강의 사이의 연결입니다** — 교수 원문: *\"이 수업은 소설 같습니다. **각 강의는 그 자체로는 꽤 쉽습니다. 그런데 강의들을 연결하기 시작해야 하고, 진짜 어려움은 거기서 옵니다.**\"*",
@@ -1424,9 +1413,9 @@ const DATA = {
           "cn": "⚠️ **真正的难点在于把各讲连起来** — 教授原话:*\"这门课有点像一部小说。**每一讲本身都相当容易,但你必须开始把它们串联起来,真正的挑战就在那里。**\"*"
         },
         {
-          "kr": "🔴 **퀴즈 규칙이 바뀌었습니다 — 시도 3회 · 최고점 반영 · 정오답 확인 가능.** 교수가 다른 섹션 요청을 수락해 8/29 수업 중 발표했고 Canvas 설정도 이미 바뀌었습니다. **1차를 그냥 풀어보고 오답을 확인한 뒤 2·3차**를 보는 것이 설계 의도입니다",
-          "en": "🔴 **The quiz rules changed — three attempts, highest score counts, and you can see which answers were right.** He accepted another section's request, announced it in the Aug 29 class, and Canvas is already reconfigured. The intent is to **take attempt 1 cold, review the misses, then attempt 2 and 3**",
-          "cn": "🔴 **测验规则已变更 — 可考3次 · 取最高分 · 可查看对错。** 教授接受了其他班的请求,于 8/29 课上宣布,Canvas 设置亦已更改。设计意图是**先裸考第一次,查看错题后再考第2、3次**"
+          "kr": "🔁 **퀴즈 규칙**: 시도 3회, 최고점 반영, 정오답 확인 가능 / **1차를 그냥 풀어 보고 오답을 확인한 뒤 2, 3차**를 보는 것이 설계 의도입니다",
+          "en": "🔁 **Quiz rules**: three attempts, best score counts, and you can see which answers were right / the intended approach is to **take attempt 1 cold, review what you missed, then use attempts 2 and 3**",
+          "cn": "🔁 **测验规则**:可尝试 3 次,取最高分,可查看对错 / 设计意图是**先直接做第 1 次,看完错题再做第 2、3 次**"
         },
         {
           "kr": "🤖 **퀴즈는 생성형 AI 와 팀 협업 모두 허용됩니다** — Landry 교수 원문: *\"막혔을 때는 답이 아니라 힌트나 설명을 물으세요. 생각을 대체하는 게 아니라 강화하는 데 쓰라는 뜻입니다. 시험장에는 AI 가 없습니다.\"*",
@@ -1439,9 +1428,9 @@ const DATA = {
           "cn": "⚠️ **缺席超过四次即无法及格**(无论是否有正当理由)· 大纲亦强调守时"
         },
         {
-          "kr": "🎥 **수업 녹화 정책(9/12 실라버스 확정본에 신설)** — 학기 중 녹화본은 **결석 사유가 인정된 학생에게만** 제공 · 전체 학생에게는 **중간 3일 전(10/5)과 기말 3일 전(12/1)** 에 Canvas ▸ Class Recordings 로 일괄 공개 · 개인 학습용만, 공유 금지 · **촬영·개인 녹음 금지**는 그대로(윤리강령) · 그 외 바뀐 것은 표지의 \"PRELIMINARY\" 삭제와 저작권 조항에 \"exams\" 추가뿐, 일정·배점 동일",
-          "en": "🎥 **Class recording policy (new in the Sep 12 final syllabus)** — during the term recordings go **only to students with an excused absence** · everyone gets them **three days before the midterm (Oct 5) and three days before the final (Dec 1)** under Canvas ▸ Class Recordings · personal study only, no sharing · **no photos or personal recordings** still applies (code of ethics) · the only other changes: \"PRELIMINARY\" removed from the cover and \"exams\" added to the copyright clause; dates and grading unchanged",
-          "cn": "🎥 **课堂录像政策(9/12 最终版大纲新增)** — 学期中录像**仅提供给获准缺席的学生** · 全体学生于**期中前三天(10/5)与期末前三天(12/1)**在 Canvas ▸ Class Recordings 统一获取 · 仅供个人学习,禁止分享 · **禁止拍照与个人录音**照旧(伦理守则)· 其余改动仅为封面删去 \"PRELIMINARY\" 与版权条款加入 \"exams\",日程与评分不变"
+          "kr": "🎥 **수업 녹화**: 학기 중 녹화본은 **결석 사유가 인정된 학생에게만** 제공되고, 전체 학생에게는 **기말 3일 전(12/1)** Canvas ▸ Class Recordings 로 일괄 공개돼요 / 개인 학습용만, 공유 금지 / **촬영과 개인 녹음은 금지**(윤리강령)",
+          "en": "🎥 **Class recordings**: during the term, recordings go **only to students with an approved absence**; everyone gets them in bulk **three days before the final (Dec 1)** under Canvas ▸ Class Recordings / personal study only, no sharing / **no filming or personal recording** (code of conduct)",
+          "cn": "🎥 **课堂录像**:学期中录像**只提供给缺课理由获批的学生**,全体学生在**期末前 3 天(12/1)**于 Canvas ▸ Class Recordings 统一获得 / 仅供个人学习,禁止分享 / **禁止拍摄与个人录音**(行为准则)"
         },
         {
           "kr": "🗂 **Files 의 시험 준비 세트** — `Midterm Practice … .pdf` + `… AK.pdf`(정답) · `Q1`·`Q2` 문제 + `AK`(정답) · `Jones5_answers.pdf`(교과서 연습문제 해답) · 강의 슬라이드 `lecture1~13` — 기말(전 범위) 대비에도 그대로 쓰입니다",
@@ -1449,9 +1438,9 @@ const DATA = {
           "cn": "🗂 **Files 中的备考资料** — `Midterm Practice … .pdf` + `… AK.pdf`(答案)· `Q1`·`Q2` 题目及 `AK` 答案 · `Jones5_answers.pdf`(教材习题答案)· 课件 `lecture1~13` — 期末(全范围)复习同样适用"
         },
         {
-          "kr": "💬 **원격 질문은 이메일이 아니라 Canvas Discussion Board** 로 하라고 교수가 요청했습니다 · TA Zoom 오피스아워 **월 18–19 Jonathan Maimon · 수 20:00 Adhip Gupta(10/20 변경) (PT)**, 추수감사절 주간 제외 · 📻 권유 습관: 경제지 1종 정기 구독, 시간이 없으면 **금요일 Marketplace 팟캐스트 첫 10분**",
-          "en": "💬 The professor asks that remote questions go to the **Canvas Discussion Board rather than email** · TA Zoom office hours **Mon 6–7 PM Jonathan Maimon · Wed 8 PM Adhip Gupta (changed Oct 20) (PT)**, none Thanksgiving week · 📻 his habit request: subscribe to one business daily, or if time is short, **the first ten minutes of the Friday Marketplace podcast**",
-          "cn": "💬 教授要求远程提问走 **Canvas Discussion Board 而非邮件** · 助教 Zoom 答疑 **周一 18–19 Jonathan Maimon · 周三 20:00 Adhip Gupta(10/20 调整)(PT)**,感恩节周除外 · 📻 建议习惯:订阅一份财经媒体,时间紧则听**周五 Marketplace 播客前十分钟**"
+          "kr": "💬 **원격 질문은 이메일이 아니라 Canvas Discussion Board** 로 하라고 교수가 요청했습니다 · TA Zoom 오피스아워 **월 18–19 Jonathan Maimon · 수 20:00 Adhip Gupta (PT)**, 추수감사절 주간 제외 · 📻 권유 습관: 경제지 1종 정기 구독, 시간이 없으면 **금요일 Marketplace 팟캐스트 첫 10분**",
+          "en": "💬 The professor asks that remote questions go to the **Canvas Discussion Board rather than email** · TA Zoom office hours **Mon 6–7 PM Jonathan Maimon · Wed 8 PM Adhip Gupta (PT)**, none Thanksgiving week · 📻 his habit request: subscribe to one business daily, or if time is short, **the first ten minutes of the Friday Marketplace podcast**",
+          "cn": "💬 教授要求远程提问走 **Canvas Discussion Board 而非邮件** · 助教 Zoom 答疑 **周一 18–19 Jonathan Maimon · 周三 20:00 Adhip Gupta(PT)**,感恩节周除外 · 📻 建议习惯:订阅一份财经媒体,时间紧则听**周五 Marketplace 播客前十分钟**"
         },
         {
           "kr": "📕 **교재: *Macroeconomics* 6판 · Charles Jones · ISBN 9781324063612** — 하드카피·ebook 둘 다 가능",
@@ -1485,9 +1474,9 @@ const DATA = {
           "cn": "📝 **期中成绩(10/23)**:平均约 75%,标准差 16%(教授:与往年一致,\"大多数同学下半学期状态很好\"),**28 分以上 A,20–27 B,19 以下 C**,完整分布见 Files ▸ Grade Distributions,试卷与答案已于 10/31 在 Canvas 公开"
         },
         {
-          "kr": "🎯 **교수가 권한 공부법** — Canvas 기출 3회분 중 하나를 **실전처럼(sight unseen)** 풀고 → 틀린 문제의 공통 개념을 찾아 강의 노트·녹화·케이스북으로 메우고 → 두 번째, 세 번째 순으로 · 교수: 실제 문제는 기출과 **\"very strong\"** 하게 닮음 · 기출 추가는 없음(원하면 기출을 ChatGPT 에 넣어 비슷한 문제를 만들라고 함) · **출제 개념 8개**: 기술통계(중심 vs 퍼짐, robust vs sensitive) · 경험법칙(거의 매번 1–2문항) · 평균의 표준오차 · 관리도(x̄ 한계 = 평균 ± 3·SE) · 신뢰구간(\"812 가 그럴듯한 평균인가?\") · 샘플링(표본크기 공식) · 가설검정(H₀/H₁ · Type I/II · α·β) · 상관(그림을 말로 표현)",
-          "en": "🎯 **How the professor says to study** — take one of the three past exams on Canvas **sight unseen** → find the common concept behind your misses and fill the gap with lecture notes, recordings and the casebook → then do the second and third · he says the real questions are **\"very strongly\"** correlated with past ones · no extra practice exams (he suggests feeding his exams to ChatGPT to generate look-alike questions) · **8 key concepts**: descriptive stats (center vs. spread, robust vs. sensitive) · the Empirical Rule (almost always 1–2 questions) · standard error of the mean · control charts (x̄ limits = mean ± 3·SE) · confidence intervals (\"is 812 a plausible mean?\") · sampling (sample-size formula) · hypothesis tests (H₀/H₁ · Type I/II · α and β) · correlation (describe a scatterplot in words)",
-          "cn": "🎯 **教授建议的复习法** — 从 Canvas 三套往年试题中挑一套**按实考方式(不先看)**做 → 找出错题背后的共同概念,用讲义、录像和案例书补上 → 再做第二、第三套 · 教授说正式考题与往年题**\"非常强\"**相关 · 不会再给更多模拟题(可把他的试题交给 ChatGPT 生成类似题)· **8 个考点**:描述统计(集中 vs 离散,稳健 vs 敏感)· 经验法则(几乎每次 1–2 题)· 均值标准误 · 控制图(x̄ 控制限 = 均值 ± 3·SE)· 置信区间(\"812 是否可能是均值?\")· 抽样(样本量公式)· 假设检验(H₀/H₁ · 第一/二类错误 · α 与 β)· 相关(用文字描述散点图)"
+          "kr": "🎯 **교수가 권한 시험 공부법**(중간 때 안내, 기말도 같은 방식): Canvas 기출을 **실전처럼(sight unseen)** 풀고, 틀린 문제의 공통 개념을 강의 노트, 녹화, 케이스북으로 메운 뒤 다음 회차로 / 교수: 실제 문제는 기출과 **\"very strong\"** 하게 닮음, 기출 추가는 없음(원하면 기출을 ChatGPT 에 넣어 비슷한 문제를 만들라고 함) / **기말 범위는 BAUR 자료(회귀)**",
+          "en": "🎯 **How Waterman suggests studying** (given before the midterm, same approach for the final): work a Canvas past exam **sight unseen**, find the common concepts behind your misses and fill them in with lecture notes, recordings and the casebook, then move on to the next one / Waterman: the real questions resemble the past exams **\"very strongly\"**; no new past exams will be added (he suggests feeding past exams to ChatGPT to make similar questions) / **the final covers only the BAUR material (regression)**",
+          "cn": "🎯 **教授推荐的备考方法**(期中前说明,期末同样适用):把 Canvas 上的历年试题**当真考(sight unseen)**来做,找出错题背后的共同概念,用课堂笔记、录像和案例集补上,再做下一套 / 教授:真题与历年试题**\"very strong\"**地相似,不会再加新的历年试题(想要可以把历年试题给 ChatGPT 生成类似题目)/ **期末只考 BAUR 内容(回归)**"
         },
         {
           "kr": "📄 **기출 표지의 공통 규칙**(Exam 2·3 · 2016 · 2019 · 2007 예제) — '유의(significant)'는 통계적 유의 · p-value 기준 **0.05** · **95% 신뢰구간** · 대립가설은 **양측**(2019 표지) · 로그는 **자연로그(ln)** · **오답 감점 없음**(모르면 찍기) · 형식은 Exam 2·3 · 2016 · 2019 = 객관식 35–38문항 · 2시간으로 이번과 비슷하고, **Exam 1 은 옛 지필 형식**(서술 2 + 객관식 12) · Pras 가 공유한 2016 · 2019 기출은 정답 알파벳만 있음(해설 없음) — 올해 표지 지시가 다르면 그쪽이 우선",
@@ -1502,14 +1491,14 @@ const DATA = {
           "new": false
         },
         {
-          "kr": "📗 **숙제**: HW1 평균 13.43/16(해설 Files) / **HW2 채점 공개(10/26)**, 해설 `Statistics 6130 Assignment 2 Solutions.pdf`(10/24), 분포 `Distribution of HW 2.png` / **HW3(50점, 성적 6%) 11/5(목) 23:59 PT**: 팀마다 고유 CSV(Files ▸ HW 3 → JMP), **단순회귀만**, 보고서 PDF 와 예측 템플릿 함께 업로드 / **HW4(100점, 12%)** 는 11/6 배포, 큰 다중회귀 예측 경쟁, 12/23 23:59(실라버스 12/24)",
-          "en": "📗 **Homework**: HW1 mean 13.43/16 (solutions in Files) / **HW2 grades released (Oct 26)**, solutions `Statistics 6130 Assignment 2 Solutions.pdf` (Oct 24), distribution `Distribution of HW 2.png` / **HW3 (50 pts, 6%) due Thu Nov 5, 11:59 PM PT**: each team has its own CSV (Files ▸ HW 3 → JMP), **simple regression only**, upload the report PDF with the prediction template / **HW4 (100 pts, 12%)** handed out Nov 6, a big multiple-regression prediction contest, due Dec 23, 11:59 PM (syllabus Dec 24)",
-          "cn": "📗 **作业**:HW1 平均 13.43/16(解答在 Files)/ **HW2 成绩已公布(10/26)**,解答 `Statistics 6130 Assignment 2 Solutions.pdf`(10/24),分布 `Distribution of HW 2.png` / **HW3(50 分,6%)11/5(周四)23:59 PT 截止**:每组有自己的 CSV(Files ▸ HW 3 → JMP),**只用简单回归**,报告 PDF 与预测模板一起上传 / **HW4(100 分,12%)** 11/6 发布,大型多元回归预测竞赛,12/23 23:59(大纲 12/24)"
+          "kr": "📗 **숙제**: HW1 평균 13.43/16(해설 Files) / **HW2 채점 완료**, 해설 `Statistics 6130 Assignment 2 Solutions.pdf`(10/24), 분포 `Distribution of HW 2.png` / **HW3(50점, 성적 6%) 11/5(목) 23:59 PT**: 팀마다 고유 CSV(Files ▸ HW 3 → JMP), **단순회귀만**, 보고서 PDF 와 예측 템플릿 함께 업로드 / **HW4(100점, 12%)** 는 11/6 배포, 큰 다중회귀 예측 경쟁, 12/23 23:59(실라버스 12/24)",
+          "en": "📗 **Homework**: HW1 mean 13.43/16 (solutions in Files) / **HW2 graded**, solutions `Statistics 6130 Assignment 2 Solutions.pdf` (Oct 24), distribution `Distribution of HW 2.png` / **HW3 (50 pts, 6%) due Thu Nov 5, 11:59 PM PT**: each team has its own CSV (Files ▸ HW 3 → JMP), **simple regression only**, upload the report PDF with the prediction template / **HW4 (100 pts, 12%)** handed out Nov 6, a big multiple-regression prediction contest, due Dec 23, 11:59 PM (syllabus Dec 24)",
+          "cn": "📗 **作业**:HW1 平均 13.43/16(解答在 Files)/ **HW2 已评分**,解答 `Statistics 6130 Assignment 2 Solutions.pdf`(10/24),分布 `Distribution of HW 2.png` / **HW3(50 分,6%)11/5(周四)23:59 PT 截止**:每组有自己的 CSV(Files ▸ HW 3 → JMP),**只用简单回归**,报告 PDF 与预测模板一起上传 / **HW4(100 分,12%)** 11/6 发布,大型多元回归预测竞赛,12/23 23:59(大纲 12/24)"
         },
         {
-          "kr": "🧪 **Class 5–6 요약(10/8 · 10/10)** — 상관·공분산·선형결합의 분산(포트폴리오 위험, paired t 가 강력한 이유)까지가 **중간 범위** · 그 뒤 회귀 입문: 최소제곱 · 계수 해석과 단위 · 변환(log, 1/4 제곱) · 잔차 진단(물결 = 자기상관, 부채꼴 = 이분산) · 이상값·leverage · R²·RMSE(ŷ ± 2·RMSE) → **기말 범위** · C6 s.11–13(기울기 신뢰구간, 예측구간)은 10/24 Class 7 에서 다뤘어요",
-          "en": "🧪 **Classes 5–6 recap (Oct 8 · Oct 10)** — correlation, covariance and the variance of a linear combination (portfolio risk, why the paired t is so powerful) close out the **midterm material** · then intro regression: least squares · coefficient interpretation and units · transformations (log, fourth root) · residual diagnostics (waves = autocorrelation, fans = heteroscedasticity) · outliers and leverage · R² and RMSE (ŷ ± 2·RMSE) → **final-exam material** · C6 slides 11–13 (slope CI, prediction intervals) were covered in Class 7 on Oct 24",
-          "cn": "🧪 **第5–6课回顾(10/8 · 10/10)** — 相关、协方差与线性组合方差(投资组合风险、配对 t 检验为何强大)是**期中范围**的最后部分 · 之后进入回归入门:最小二乘 · 系数解读与单位 · 变换(对数、四次方根)· 残差诊断(波浪 = 自相关,扇形 = 异方差)· 异常值与杠杆点 · R² 与 RMSE(ŷ ± 2·RMSE)→ **期末范围** · C6 第 11–13 页(斜率置信区间、预测区间)已在 10/24 Class 7 讲完"
+          "kr": "🧪 **기말 범위(회귀)의 출발점, Class 5–7**: 최소제곱, 계수 해석과 단위, 변환(log, 1/4 제곱), 잔차 진단(물결 = 자기상관, 부채꼴 = 이분산), 이상값과 leverage, R² 와 RMSE(ŷ ± 2 RMSE), 기울기 신뢰구간과 예측구간(Class 7) / 그 앞의 상관, 공분산, 선형결합의 분산까지가 중간 범위였어요",
+          "en": "🧪 **Where the final (regression) starts, Classes 5–7**: least squares, interpreting coefficients and units, transformations (log, quarter power), residual diagnostics (waves = autocorrelation, fan = heteroscedasticity), outliers and leverage, R² and RMSE (ŷ ± 2 RMSE), slope confidence intervals and prediction intervals (Class 7) / correlation, covariance and the variance of linear combinations before that were midterm material",
+          "cn": "🧪 **期末范围(回归)的起点,Class 5–7**:最小二乘、系数解读与单位、变换(log、四分之一次方)、残差诊断(波浪 = 自相关,扇形 = 异方差)、异常值与杠杆点、R² 与 RMSE(ŷ ± 2 RMSE)、斜率置信区间与预测区间(Class 7)/ 之前的相关、协方差、线性组合的方差属于期中范围"
         },
         {
           "kr": "🗓 **10회 수업 로드맵**: ✅ C1–C7(9/11–10/24), 중간 10/23 완료 / **C8 11/6 BAUR 5, SfB 23–24장(HW3 제출, HW4 배포)** / C9 12/4 BAUR 6–7 / C10 12/18 리뷰와 BAUR 11 / **기말 12/19** / HW4 12/24(Canvas 12/23) / ⚠️ **12/4 는 FNCE 기말과 같은 날**",
@@ -1547,9 +1536,9 @@ const DATA = {
           "cn": "⚠️ **BAUR(*Business Analysis Using Regression*,ISBN 9780387983561)只有纸质版,没有电子书** — 课程后半(第5课起)和期末全部基于此书"
         },
         {
-          "kr": "🗂 **Files 에 있는 것** — 기출 Exam 1·2·3(문제·정답·**해설본(annotated)**·분포, 9/21 재업로드) + example exam · 슬라이드 `class1~10.slides.2026.pdf` + **`class2~4 … 4up.pdf` 4쪽 인쇄본(9/19 추가)** · `Quantiles and Q-Q plots.pdf`(9/19) · **`BBS_All_Assignments.pdf`**(Casebook 숙제 문항 원본) · `Statistics 6130 Assignment 1/2.pdf` · **HW 3 폴더**(팀별 CSV · 지시문) · `Of interest.pdf` · `NormalQuantilePics.pdf`(NQP 모양 읽기) · datasets 폴더",
-          "en": "🗂 **What is in Files** — past Exams 1–3 (questions, solutions, **annotated solutions**, distributions; re-uploaded Sep 21) plus an example exam · slides `class1–10.slides.2026.pdf` plus **4-up print versions `class2–4 … 4up.pdf` (added Sep 19)** · `Quantiles and Q-Q plots.pdf` (Sep 19) · **`BBS_All_Assignments.pdf`** (the Casebook homework questions) · `Statistics 6130 Assignment 1/2.pdf` · the **HW 3 folder** (team CSVs · instructions) · `Of interest.pdf` · `NormalQuantilePics.pdf` (how to read NQP shapes) · the datasets folder",
-          "cn": "🗂 **Files 中的内容** — 历年 Exam 1·2·3(试题·答案·**批注版答案**·分布,9/21 重新上传)+ 样卷 · 幻灯片 `class1~10.slides.2026.pdf` + **`class2~4 … 4up.pdf` 四合一打印版(9/19 新增)** · `Quantiles and Q-Q plots.pdf`(9/19)· **`BBS_All_Assignments.pdf`**(Casebook 作业题原文)· `Statistics 6130 Assignment 1/2.pdf` · **HW 3 文件夹**(各组 CSV · 说明) · `Of interest.pdf` · `NormalQuantilePics.pdf`(NQP 形状解读)· datasets 文件夹"
+          "kr": "🗂 **Files 에 있는 것** — 기출 Exam 1·2·3(문제·정답·**해설본(annotated)**·분포) + example exam · 슬라이드 `class1~10.slides.2026.pdf` + **`class2~4 … 4up.pdf` 4쪽 인쇄본** · `Quantiles and Q-Q plots.pdf` · **`BBS_All_Assignments.pdf`**(Casebook 숙제 문항 원본) · `Statistics 6130 Assignment 1/2.pdf` · **HW 3 폴더**(팀별 CSV · 지시문) · `Of interest.pdf` · `NormalQuantilePics.pdf`(NQP 모양 읽기) · datasets 폴더",
+          "en": "🗂 **What is in Files** — past Exams 1–3 (questions, solutions, **annotated solutions**, distributions) plus an example exam · slides `class1–10.slides.2026.pdf` plus **4-up print versions `class2–4 … 4up.pdf`** · `Quantiles and Q-Q plots.pdf` · **`BBS_All_Assignments.pdf`** (the Casebook homework questions) · `Statistics 6130 Assignment 1/2.pdf` · the **HW 3 folder** (team CSVs · instructions) · `Of interest.pdf` · `NormalQuantilePics.pdf` (how to read NQP shapes) · the datasets folder",
+          "cn": "🗂 **Files 中的内容** — 历年 Exam 1·2·3(试题·答案·**批注版答案**·分布)+ 样卷 · 幻灯片 `class1~10.slides.2026.pdf` + **`class2~4 … 4up.pdf` 四合一打印版** · `Quantiles and Q-Q plots.pdf`· **`BBS_All_Assignments.pdf`**(Casebook 作业题原文)· `Statistics 6130 Assignment 1/2.pdf` · **HW 3 文件夹**(各组 CSV · 说明) · `Of interest.pdf` · `NormalQuantilePics.pdf`(NQP 形状解读)· datasets 文件夹"
         },
         {
           "kr": "📗 나머지 2권 — *BBS: A Casebook* 9780387983547 · *Statistics for Business* 3판 9780134497167 (둘 다 ebook 가능)",
@@ -1567,9 +1556,9 @@ const DATA = {
         "cn": "市场营销管理 · Sharif"
       },
       "headline": {
-        "kr": "✅ **Canvas 열림(10/29)**. 첫 수업 **11/6(금) 9:30, 두 섹션 합동 Room 660**(10/31 변경), Unilever 케이스 11/7, 기말 12/19, 0.5 CU, 📵 노트북과 휴대폰 금지",
-        "en": "✅ **Canvas is open (Oct 29)**. First class **Fri Nov 6, 9:30 AM, both sections together in Room 660** (changed Oct 31), Unilever case Nov 7, final Dec 19, 0.5 CU, 📵 no laptops or phones",
-        "cn": "✅ **Canvas 已开放(10/29)**。第一次课 **11/6(周五)9:30,两班合上,Room 660**(10/31 更新),11/7 Unilever 案例,12/19 期末,0.5 CU,📵 禁用笔记本电脑和手机"
+        "kr": "첫 수업 **11/6(금) 9:30, 두 섹션 합동 Room 660**, Unilever 케이스 11/7, 기말 12/19, 0.5 CU, 📵 노트북과 휴대폰 금지",
+        "en": "First class **Fri Nov 6, 9:30 AM, both sections together in Room 660**, Unilever case Nov 7, final Dec 19, 0.5 CU, 📵 no laptops or phones",
+        "cn": "第一次课 **11/6(周五)9:30,两班合上,Room 660**,11/7 Unilever 案例,12/19 期末,0.5 CU,📵 禁用笔记本电脑和手机"
       },
       "points": [
         {
@@ -1630,9 +1619,9 @@ const DATA = {
   ],
   "blockWeek": {
     "note": {
-      "kr": "✅ 10월 블록위크는 끝났습니다. 남은 가을 블록위크는 **11/30–12/3** 과 **12/14–16** 이고, 최신 블록위크 달력은 `Cal_51_All_BW_V17_10232026.pdf`(10/23, Cohort Communication ▸ Files) / ⚠️ 잔여석·대기 순번은 **8/23 Course Match 기준**이라 지금은 달라졌을 수 있습니다 — 지원 전 본인 계정에서 확인하세요 · 3–4일 압축 선택과목(보통 0.5 CU, 졸업 19 CU에 포함) · 정규 일정에 내장된 여유는 **1 CU = 블록위크 2개** 뿐입니다 · ⚠️ **전공(major)엔 Graded 만 인정** — P/F 불인정 · **전공 = 코어 외 4 CU = 블록위크 8개**, 컨센트레이션 = 3 CU = 6개 · PHL·SFO 혼합 수강 가능 · ⏰ **ADD·DROP 마감은 과목마다 다르고 대부분 블록위크 직전**입니다 — Course Match 시스템이 12/19까지 열려 있다는 것과 개별 마감은 별개예요 · DROP 마감은 대개 **수업 둘째 날 아침**이라 첫날 들어보고 판단할 수 있습니다 · 상세·실라버스·Booklist: Canvas ▸ Files ▸ Course Materials ▸ Term 5 · 📅 **공식 ADD 마감(학교 Add/Drop 안내 PDF)**: 11/30–12/3 사이클 **11/27(금)** · 12/14–16 사이클 **12/11(금)** — SFO 과목 9 AM PT, PHL 과목 9 AM ET(=6 AM PT) · P/F·DROP 은 12/1 · 12/15 · 🆕 **2027 봄 SF 에 AI 블록위크 2개 신설**(9/29 Werbach 교수 메일): AI-Augmented Innovation(Nave·Korst) 4/26–29 · Developing AI Products(Tambe) 5/3–6 / 🆕 **2027 봄(Term 3) 블록위크 등록이 열렸습니다(11/2 공지): 지망 제출 마감 11/16(월) 09:00 PT**, 추첨은 양식을 낸 학생만 대상이고 2학년 우선, P/F 로 들으면 전공 불인정, SF 52 는 OIDD 6930 Influence 신청 불가, 과목 첫날 10일 전까지는 벌점 없이 취소. 실라버스는 Cohort Communication ▸ Files ▸ Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi, 전공 인정은 MBA Inside majors 목록에 있는 과목만 / 12월 PHL 블록위크 일정표 `HCMG 8600 CMQ_PHL Dec BW.pdf`(10/27)",
-      "en": "✅ The October block weeks are over. The remaining fall block weeks are **Nov 30 – Dec 3** and **Dec 14–16**; the latest block week calendar is `Cal_51_All_BW_V17_10232026.pdf` (Oct 23, Cohort Communication ▸ Files) / ⚠️ Seat and waitlist counts are **as of Aug 23 in Course Match** and may have moved — check your own account before applying · Electives compressed into 3–4 days (usually 0.5 CU, counting toward the 19 CU needed to graduate) · the schedule builds in only **1 CU, i.e. two block weeks** · ⚠️ **only Graded courses count toward a major**, P/F does not · **a major is 4 CU beyond the core, so eight block weeks**; a concentration is 3 CU, or six · mix PHL and SFO freely · ⏰ **ADD and DROP deadlines are per course and mostly sit just before each block week** — the fact that Course Match stays open until Dec 19 is a separate thing · DROP usually closes on the **morning of day two**, so you can attend day one and still decide · details, syllabi and booklist: Canvas ▸ Files ▸ Course Materials ▸ Term 5 · 📅 **Official ADD deadlines (school Add/Drop PDF)**: Nov 30–Dec 3 cycle **Fri Nov 27** · Dec 14–16 cycle **Fri Dec 11** — SFO courses 9 AM PT, PHL courses 9 AM ET (6 AM PT) · P/F and DROP Dec 1, Dec 15 · 🆕 **Two new AI block weeks in SF, spring 2027** (Prof. Werbach, Sep 29): AI-Augmented Innovation (Nave, Korst) Apr 26–29 · Developing AI Products (Tambe) May 3–6 / 🆕 **Spring 2027 (Term 3) block week registration is open (Nov 2 announcement): submit your preferences by Mon Nov 16, 9:00 AM PT**. If a course fills up, there's a lottery open only to students who submitted the form, with second-years first; P/F courses don't count toward a major; SF 52 can't take OIDD 6930 Influence; you can drop without penalty until 10 days before a course starts. Syllabi are in Cohort Communication ▸ Files ▸ Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi; only courses on the MBA Inside majors list count toward a major / December PHL block week schedule: `HCMG 8600 CMQ_PHL Dec BW.pdf` (Oct 27)",
-      "cn": "✅ 10 月的 Block Week 已结束。秋季剩下 **11/30–12/3** 与 **12/14–16**,最新 Block Week 日历为 `Cal_51_All_BW_V17_10232026.pdf`(10/23,Cohort Communication ▸ Files)/ ⚠️ 余位与候补人数为 **8/23 Course Match 数据**,现在可能已变化 — 申请前请在本人账户确认 · 3–4天压缩选修(通常 0.5 CU,计入毕业19 CU)· 常规安排仅内置 **1 CU 即两门** · ⚠️ **专业只认 Graded**,P/F 不计 · **专业 = 核心外 4 CU = 八门**;concentration = 3 CU = 六门 · 可混选 PHL 与 SFO · ⏰ **ADD·DROP 因课而异,多在各 Block Week 前夕** — 与 Course Match 开放至 12/19 是两回事 · DROP 通常在**第二天上午**截止,可先上第一天再决定 · 详情、大纲与书单:Canvas ▸ Files ▸ Course Materials ▸ Term 5 · 📅 **正式加课截止(学校 Add/Drop 说明 PDF)**:11/30–12/3 轮 **11/27(周五)** · 12/14–16 轮 **12/11(周五)** — SFO 课程 PT 上午9点,PHL 课程东部上午9点(PT 6点)· P/F·退课截止 12/1 · 12/15 · 🆕 **2027 春季 SF 新增两门 AI Block Week**(Werbach 教授 9/29 邮件):AI-Augmented Innovation(Nave·Korst)4/26–29 · Developing AI Products(Tambe)5/3–6 / 🆕 **2027 春季(Term 3)Block Week 已开放报名(11/2 公告):志愿须在 11/16(周一)09:00 PT 前提交**。名额不足时抽签,只有提交表格的学生参加,二年级优先;以 P/F 修读不计入专业;SF 52 不能选 OIDD 6930 Influence;最晚在开课前 10 天可无罚退课。大纲见 Cohort Communication ▸ Files ▸ Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi;只有列在 MBA Inside 专业清单上的课程才计入专业 / 12 月 PHL Block Week 日程:`HCMG 8600 CMQ_PHL Dec BW.pdf`(10/27)"
+      "kr": "남은 가을 블록위크는 **11/30–12/3** 과 **12/14–16** 이고, 최신 블록위크 달력은 `Cal_51_All_BW_V17_10232026.pdf`(10/23, Cohort Communication ▸ Files) / ⚠️ 잔여석·대기 순번은 **8/23 Course Match 기준**이라 지금은 달라졌을 수 있습니다 — 지원 전 본인 계정에서 확인하세요 · 3–4일 압축 선택과목(보통 0.5 CU, 졸업 19 CU에 포함) · 정규 일정에 내장된 여유는 **1 CU = 블록위크 2개** 뿐입니다 · ⚠️ **전공(major)엔 Graded 만 인정** — P/F 불인정 · **전공 = 코어 외 4 CU = 블록위크 8개**, 컨센트레이션 = 3 CU = 6개 · PHL·SFO 혼합 수강 가능 · ⏰ **ADD·DROP 마감은 과목마다 다르고 대부분 블록위크 직전**입니다 — Course Match 시스템이 12/19까지 열려 있다는 것과 개별 마감은 별개예요 · DROP 마감은 대개 **수업 둘째 날 아침**이라 첫날 들어보고 판단할 수 있습니다 · 상세·실라버스·Booklist: Canvas ▸ Files ▸ Course Materials ▸ Term 5 · 📅 **공식 ADD 마감(학교 Add/Drop 안내 PDF)**: 11/30–12/3 사이클 **11/27(금)** · 12/14–16 사이클 **12/11(금)** — SFO 과목 9 AM PT, PHL 과목 9 AM ET(=6 AM PT) · P/F·DROP 은 12/1 · 12/15 · **2027 봄 SF AI 블록위크 2개**: AI-Augmented Innovation(Nave·Korst) 4/26–29 · Developing AI Products(Tambe) 5/3–6 / 🆕 **2027 봄(Term 3) 블록위크 등록이 열렸습니다(11/2 공지): 지망 제출 마감 11/16(월) 09:00 PT**, 추첨은 양식을 낸 학생만 대상이고 2학년 우선, P/F 로 들으면 전공 불인정, SF 52 는 OIDD 6930 Influence 신청 불가, 과목 첫날 10일 전까지는 벌점 없이 취소. 실라버스는 Cohort Communication ▸ Files ▸ Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi, 전공 인정은 MBA Inside majors 목록에 있는 과목만 / 12월 PHL 블록위크 일정표 `HCMG 8600 CMQ_PHL Dec BW.pdf`(10/27)",
+      "en": "The remaining fall block weeks are **Nov 30 – Dec 3** and **Dec 14–16**; the latest block week calendar is `Cal_51_All_BW_V17_10232026.pdf` (Oct 23, Cohort Communication ▸ Files) / ⚠️ Seat and waitlist counts are **as of Aug 23 in Course Match** and may have moved — check your own account before applying · Electives compressed into 3–4 days (usually 0.5 CU, counting toward the 19 CU needed to graduate) · the schedule builds in only **1 CU, i.e. two block weeks** · ⚠️ **only Graded courses count toward a major**, P/F does not · **a major is 4 CU beyond the core, so eight block weeks**; a concentration is 3 CU, or six · mix PHL and SFO freely · ⏰ **ADD and DROP deadlines are per course and mostly sit just before each block week** — the fact that Course Match stays open until Dec 19 is a separate thing · DROP usually closes on the **morning of day two**, so you can attend day one and still decide · details, syllabi and booklist: Canvas ▸ Files ▸ Course Materials ▸ Term 5 · 📅 **Official ADD deadlines (school Add/Drop PDF)**: Nov 30–Dec 3 cycle **Fri Nov 27** · Dec 14–16 cycle **Fri Dec 11** — SFO courses 9 AM PT, PHL courses 9 AM ET (6 AM PT) · P/F and DROP Dec 1, Dec 15 · **Two AI block weeks in SF, spring 2027**: AI-Augmented Innovation (Nave, Korst) Apr 26–29 · Developing AI Products (Tambe) May 3–6 / 🆕 **Spring 2027 (Term 3) block week registration is open (Nov 2 announcement): submit your preferences by Mon Nov 16, 9:00 AM PT**. If a course fills up, there's a lottery open only to students who submitted the form, with second-years first; P/F courses don't count toward a major; SF 52 can't take OIDD 6930 Influence; you can drop without penalty until 10 days before a course starts. Syllabi are in Cohort Communication ▸ Files ▸ Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi; only courses on the MBA Inside majors list count toward a major / December PHL block week schedule: `HCMG 8600 CMQ_PHL Dec BW.pdf` (Oct 27)",
+      "cn": "秋季剩下 **11/30–12/3** 与 **12/14–16**,最新 Block Week 日历为 `Cal_51_All_BW_V17_10232026.pdf`(10/23,Cohort Communication ▸ Files)/ ⚠️ 余位与候补人数为 **8/23 Course Match 数据**,现在可能已变化 — 申请前请在本人账户确认 · 3–4天压缩选修(通常 0.5 CU,计入毕业19 CU)· 常规安排仅内置 **1 CU 即两门** · ⚠️ **专业只认 Graded**,P/F 不计 · **专业 = 核心外 4 CU = 八门**;concentration = 3 CU = 六门 · 可混选 PHL 与 SFO · ⏰ **ADD·DROP 因课而异,多在各 Block Week 前夕** — 与 Course Match 开放至 12/19 是两回事 · DROP 通常在**第二天上午**截止,可先上第一天再决定 · 详情、大纲与书单:Canvas ▸ Files ▸ Course Materials ▸ Term 5 · 📅 **正式加课截止(学校 Add/Drop 说明 PDF)**:11/30–12/3 轮 **11/27(周五)** · 12/14–16 轮 **12/11(周五)** — SFO 课程 PT 上午9点,PHL 课程东部上午9点(PT 6点)· P/F·退课截止 12/1 · 12/15 · **2027 春季 SF 两门 AI Block Week**:AI-Augmented Innovation(Nave·Korst)4/26–29 · Developing AI Products(Tambe)5/3–6 / 🆕 **2027 春季(Term 3)Block Week 已开放报名(11/2 公告):志愿须在 11/16(周一)09:00 PT 前提交**。名额不足时抽签,只有提交表格的学生参加,二年级优先;以 P/F 修读不计入专业;SF 52 不能选 OIDD 6930 Influence;最晚在开课前 10 天可无罚退课。大纲见 Cohort Communication ▸ Files ▸ Classes - Block Week ▸ Term 3 - Spring 2027 ▸ Syllabi;只有列在 MBA Inside 专业清单上的课程才计入专业 / 12 月 PHL Block Week 日程:`HCMG 8600 CMQ_PHL Dec BW.pdf`(10/27)"
     },
     "options": [
       {
@@ -1648,9 +1637,9 @@ const DATA = {
           "cn": "创新"
         },
         "desc": {
-          "kr": "🔥 8/23 기준 가을 블록위크 중 대기줄이 가장 길었어요 · 👤 Netessine 은 **Senior Vice Dean for Innovation and Global Initiatives** · FAA·싱가포르 정부·Lockheed Martin·P&G·McDonald's·Rolls Royce 협업 이력 · MBA·EMBA 교육상 다수 · **Audit 이 안 되므로 정식 등록만이 유일한 길**입니다 · 📄 **SF 12월 CMQ 가 Cohort Communication ▸ Files 에 게시**(10/1 갱신) / 📱 **등록자용 왓츠앱 그룹 'Innovation BW at SF'**(WEMBA52 커뮤니티 안, JK 가 10/24 All Cohort 에 초대 링크, 관리자 승인 후 가입), Canvas 사이트는 11/3 기준 아직 없음",
-          "en": "🔥 The longest fall waitlist as of Aug 23 · 👤 Netessine is **Senior Vice Dean for Innovation and Global Initiatives**, has worked with the FAA, the Government of Singapore, Lockheed Martin, P&G, McDonald's and Rolls Royce, and holds multiple teaching awards · **audit is not allowed, so a seat is the only way in** · 📄 **the SF December CMQ is in Cohort Communication ▸ Files** (updated Oct 1) / 📱 **WhatsApp group for enrolled students: 'Innovation BW at SF'** (inside the WEMBA52 community; JK posted the invite link in All Cohort on Oct 24; admin approval required); no Canvas site yet as of Nov 3",
-          "cn": "🔥 8/23 时秋季候补最长 · 👤 Netessine 为 **Senior Vice Dean for Innovation and Global Initiatives**,曾与 FAA、新加坡政府、Lockheed Martin、P&G、McDonald's、Rolls Royce 合作,多次获教学奖 · **不可旁听,只能正式选上** · 📄 **SF 12月 CMQ 已发布在 Cohort Communication ▸ Files**(10/1 更新) / 📱 **已注册学生的 WhatsApp 群 'Innovation BW at SF'**(在 WEMBA52 社群内,JK 10/24 在 All Cohort 发了邀请链接,需管理员批准),截至 11/3 尚无 Canvas 页面"
+          "kr": "🔥 8/23 기준 가을 블록위크 중 대기줄이 가장 길었어요 · 👤 Netessine 은 **Senior Vice Dean for Innovation and Global Initiatives** · FAA·싱가포르 정부·Lockheed Martin·P&G·McDonald's·Rolls Royce 협업 이력 · MBA·EMBA 교육상 다수 · **Audit 이 안 되므로 정식 등록만이 유일한 길**입니다 · 📄 **SF 12월 CMQ**: Cohort Communication ▸ Files / 📱 **등록자용 왓츠앱 그룹 'Innovation BW at SF'**(WEMBA52 커뮤니티 안, JK 가 10/24 All Cohort 에 초대 링크, 관리자 승인 후 가입), Canvas 사이트는 11/3 기준 아직 없음",
+          "en": "🔥 The longest fall waitlist as of Aug 23 · 👤 Netessine is **Senior Vice Dean for Innovation and Global Initiatives**, has worked with the FAA, the Government of Singapore, Lockheed Martin, P&G, McDonald's and Rolls Royce, and holds multiple teaching awards · **audit is not allowed, so a seat is the only way in** · 📄 **SF December CMQ**: Cohort Communication ▸ Files / 📱 **WhatsApp group for enrolled students: 'Innovation BW at SF'** (inside the WEMBA52 community; JK posted the invite link in All Cohort on Oct 24; admin approval required); no Canvas site yet as of Nov 3",
+          "cn": "🔥 8/23 时秋季候补最长 · 👤 Netessine 为 **Senior Vice Dean for Innovation and Global Initiatives**,曾与 FAA、新加坡政府、Lockheed Martin、P&G、McDonald's、Rolls Royce 合作,多次获教学奖 · **不可旁听,只能正式选上** · 📄 **SF 12月 CMQ**:Cohort Communication ▸ Files / 📱 **已注册学生的 WhatsApp 群 'Innovation BW at SF'**(在 WEMBA52 社群内,JK 10/24 在 All Cohort 发了邀请链接,需管理员批准),截至 11/3 尚无 Canvas 页面"
         }
       },
       {
@@ -1684,27 +1673,9 @@ const DATA = {
           "cn": "大数据、大责任:迈向可问责的人工智能"
         },
         "desc": {
-          "kr": "🔥 이 과목으로 Aspen Institute **Ideas Worth Teaching Award(2021)** 수상 · 👤 Werbach 는 법학·기업윤리 학과장이자 **Wharton Accountable AI Lab** 총괄, Coursera 게이미피케이션 강의 수강생 50만 명 · **3일짜리로 가을 블록위크 중 가장 짧습니다** / 📄 **CMQ 일정표 게시(10/26, Cohort Communication ▸ Files)**: 12/14–16 매일 **9:00–16:30 Room 660**(조식 8:00, 점심 12:00–1:30 Dining Room), **3일 모두 대면 출석 필수**, 숙소는 각자 예약(Hyatt 문의 Joey Ilagan), Penn ID 와 랜야드, 이름표 지참, P/F 와 최종 DROP 12/15 09:00 PST",
-          "en": "🔥 Won the Aspen Institute **Ideas Worth Teaching Award (2021)** for this course · 👤 Werbach chairs Legal Studies & Business Ethics, leads the **Wharton Accountable AI Lab**, and his Coursera gamification course has 500,000+ learners · **three days, the shortest block week of the fall** / 📄 **CMQ schedule posted (Oct 26, Cohort Communication ▸ Files)**: Dec 14–16, daily **9:00 AM – 4:30 PM, Room 660** (breakfast 8:00, lunch 12:00–1:30 in the Dining Room), **in-person attendance required all three days**, book your own hotel (Hyatt contact: Joey Ilagan), bring your Penn ID, lanyard and name plate, P/F and final drop deadline Dec 15, 9:00 AM PST",
-          "cn": "🔥 本课获 Aspen Institute **Ideas Worth Teaching Award(2021)** · 👤 Werbach 为法学与商业伦理系主任、**Wharton Accountable AI Lab** 负责人,其 Coursera 游戏化课程学员逾50万 · **仅三天,秋季最短** / 📄 **CMQ 日程已发布(10/26,Cohort Communication ▸ Files)**:12/14–16 每天 **9:00–16:30 Room 660**(早餐 8:00,午餐 12:00–1:30 Dining Room),**三天均须现场出席**,住宿自行预订(Hyatt 联系人 Joey Ilagan),携带 Penn ID、挂绳与名牌,P/F 与最终退课截止 12/15 09:00 PST"
-        }
-      },
-      {
-        "code": "MGMT 8710 · OIDD 6540",
-        "meta": {
-          "kr": "🔴 마감됨 · Seoul · 12/7–10 · ADD 마감 7/27 경과",
-          "en": "🔴 Closed · Seoul · Dec 7–10 · ADD deadline passed Jul 27",
-          "cn": "🔴 已截止 · 首尔 · 12/7–10 · ADD 已于 7/27 截止"
-        },
-        "title": {
-          "kr": "Advanced Global Strategy (Hernandez) · Product Management (Ulrich)",
-          "en": "Advanced Global Strategy (Hernandez) · Product Management (Ulrich)",
-          "cn": "高级全球战略(Hernandez)· 产品管理(Ulrich)"
-        },
-        "desc": {
-          "kr": "🇰🇷 **둘 다 서울 개최였는데 ADD 마감이 7월 27일로 이미 지났습니다.** 글로벌 블록위크는 항공·숙박 때문에 **반년 가까이 앞서 닫힙니다** — 내년 목록이 나오면 가장 먼저 확인하세요. OIDD 6540 은 **SFO 정규 버전(10/1–16, Ulrich, Audit O)** 이 따로 있습니다",
-          "en": "🇰🇷 **Both were held in Seoul, but the ADD deadline passed on Jul 27.** Global block weeks close nearly six months ahead because of travel and lodging — check next year's list the moment it appears. OIDD 6540 also runs as a **regular SFO course (Oct 1–16, Ulrich, audit allowed)**",
-          "cn": "🇰🇷 **两门均在首尔,ADD 已于 7月27日截止。** 全球 Block Week 因机票住宿提前近半年关闭 — 明年名单一出请第一时间查看。OIDD 6540 另有 **SFO 常规版(10/1–16,Ulrich,可旁听)**"
+          "kr": "🔥 이 과목으로 Aspen Institute **Ideas Worth Teaching Award(2021)** 수상 · 👤 Werbach 는 법학·기업윤리 학과장이자 **Wharton Accountable AI Lab** 총괄, Coursera 게이미피케이션 강의 수강생 50만 명 · **3일짜리로 가을 블록위크 중 가장 짧습니다** / 📄 **CMQ 일정표**(Cohort Communication ▸ Files): 12/14–16 매일 **9:00–16:30 Room 660**(조식 8:00, 점심 12:00–1:30 Dining Room), **3일 모두 대면 출석 필수**, 숙소는 각자 예약(Hyatt 문의 Joey Ilagan), Penn ID 와 랜야드, 이름표 지참, P/F 와 최종 DROP 12/15 09:00 PST",
+          "en": "🔥 Won the Aspen Institute **Ideas Worth Teaching Award (2021)** for this course · 👤 Werbach chairs Legal Studies & Business Ethics, leads the **Wharton Accountable AI Lab**, and his Coursera gamification course has 500,000+ learners · **three days, the shortest block week of the fall** / 📄 **CMQ schedule** (Cohort Communication ▸ Files): Dec 14–16, daily **9:00 AM – 4:30 PM, Room 660** (breakfast 8:00, lunch 12:00–1:30 in the Dining Room), **in-person attendance required all three days**, book your own hotel (Hyatt contact: Joey Ilagan), bring your Penn ID, lanyard and name plate, P/F and final drop deadline Dec 15, 9:00 AM PST",
+          "cn": "🔥 本课获 Aspen Institute **Ideas Worth Teaching Award(2021)** · 👤 Werbach 为法学与商业伦理系主任、**Wharton Accountable AI Lab** 负责人,其 Coursera 游戏化课程学员逾50万 · **仅三天,秋季最短** / 📄 **CMQ 日程**(Cohort Communication ▸ Files):12/14–16 每天 **9:00–16:30 Room 660**(早餐 8:00,午餐 12:00–1:30 Dining Room),**三天均须现场出席**,住宿自行预订(Hyatt 联系人 Joey Ilagan),携带 Penn ID、挂绳与名牌,P/F 与最终退课截止 12/15 09:00 PST"
         }
       }
     ]
@@ -1900,18 +1871,18 @@ const DATA = {
   },
   "canvasSoon": {
     "text": {
-      "kr": "✅ **가을 과목 네 곳이 모두 열렸습니다**: LGST 6120, FNCE 6130, STAT 6130, 그리고 **MKTG 6110(10/29 열림, 섹션별 사이트)**. MKTG 는 Files 의 실라버스와 Unilever 자료, Assignments 의 세션별 준비 안내부터 보세요.",
-      "en": "✅ **All four fall courses are live**: LGST 6120, FNCE 6130, STAT 6130 and **MKTG 6110 (opened Oct 29, one site per section)**. For MKTG, start with the syllabus and Unilever files in Files and the per-session prep notes under Assignments.",
-      "cn": "✅ **秋季四门课均已开放**:LGST 6120、FNCE 6130、STAT 6130,以及 **MKTG 6110(10/29 开放,每班各一个页面)**。MKTG 请先看 Files 里的大纲与 Unilever 资料,以及 Assignments 中每次课的准备说明。"
+      "kr": "📚 **가을 과목 Canvas**: LGST 6120, FNCE 6130, STAT 6130, MKTG 6110(섹션별 사이트). MKTG 는 Files 의 실라버스와 Unilever 자료, Assignments 의 세션별 준비 안내부터 보세요.",
+      "en": "📚 **Fall course sites on Canvas**: LGST 6120, FNCE 6130, STAT 6130 and MKTG 6110 (one site per section). For MKTG, start with the syllabus and Unilever files in Files and the per-session prep notes under Assignments.",
+      "cn": "📚 **秋季课程 Canvas**:LGST 6120、FNCE 6130、STAT 6130、MKTG 6110(每班各一个页面)。MKTG 请先看 Files 里的大纲与 Unilever 资料,以及 Assignments 中每次课的准备说明。"
     }
   },
   "canvasMap": [
     {
       "subject": "LGST 6120 ✅",
       "where": {
-        "kr": "⚠️ **세 곳으로 갈립니다** — ① 리딩 = **Course Materials @ Penn Libraries** ② 리딩 = **Study.Net Materials** ③ 연습문제 핸드아웃 = **Files** · 실라버스는 **Syllabus 탭**에 docx 링크로 / 🗂 Class 4–6 슬라이드 PDF 3개(10/26, Files)",
-        "en": "⚠️ **Three places** — ① readings in **Course Materials @ Penn Libraries** ② readings in **Study.Net Materials** ③ exercise handouts in **Files** · the syllabus is a docx linked from the **Syllabus tab** / 🗂 three slide PDFs for Classes 4–6 (Oct 26, Files)",
-        "cn": "⚠️ **分三处** — ① 阅读在 **Course Materials @ Penn Libraries** ② 阅读在 **Study.Net Materials** ③ 练习讲义在 **Files** · 大纲为 **Syllabus 标签**中的 docx 链接 / 🗂 第 4–6 课幻灯片 PDF 3 份(10/26,Files)"
+        "kr": "⚠️ **세 곳으로 갈립니다** — ① 리딩 = **Course Materials @ Penn Libraries** ② 리딩 = **Study.Net Materials** ③ 연습문제 핸드아웃 = **Files** · 실라버스는 **Syllabus 탭**에 docx 링크로 / 🗂 Class 4–6 슬라이드 PDF 3개(Files)",
+        "en": "⚠️ **Three places** — ① readings in **Course Materials @ Penn Libraries** ② readings in **Study.Net Materials** ③ exercise handouts in **Files** · the syllabus is a docx linked from the **Syllabus tab** / 🗂 three slide PDFs for Classes 4–6 (Files)",
+        "cn": "⚠️ **分三处** — ① 阅读在 **Course Materials @ Penn Libraries** ② 阅读在 **Study.Net Materials** ③ 练习讲义在 **Files** · 大纲为 **Syllabus 标签**中的 docx 链接 / 🗂 第 4–6 课幻灯片 PDF 3 份(Files)"
       },
       "submit": {
         "kr": "**Assignments 탭** (텍스트 입력·파일 업로드 둘 다 가능)",
@@ -1919,17 +1890,17 @@ const DATA = {
         "cn": "**Assignments 标签**(文本或上传均可)"
       },
       "watch": {
-        "kr": "🔴 **교수 메일에 리딩 목록이 없습니다.** 실라버스를 직접 열어야 주말별 지정 리딩이 나옵니다 · 같은 안내가 여러 번 재발송되는데 **밑줄로 새 정보**가 표시되니 익숙해 보여도 열어보세요",
-        "en": "🔴 **The professor's emails do not list the readings.** You have to open the syllabus itself · the same email is re-sent as students join, with **new information underlined**, so open it even if it looks familiar",
-        "cn": "🔴 **教授邮件不含阅读清单**,须自行打开大纲 · 同一封邮件会多次重发,**新增内容以下划线标出**,即使看似相同也请打开"
+        "kr": "✅ 수업은 10/10에 끝났고 최종 페이퍼(11/3 23:59 PT, Assignments ▸ Final Paper)만 남았어요",
+        "en": "✅ Classes ended Oct 10; only the final paper is left (Nov 3, 11:59 PM PT, Assignments ▸ Final Paper)",
+        "cn": "✅ 课程已于 10/10 结束,只剩期末论文(11/3 23:59 PT,Assignments ▸ Final Paper)"
       }
     },
     {
       "subject": "STAT 6130 ✅",
       "where": {
-        "kr": "**Files** 에 실라버스(`Syllabus_West_2026.v1.pdf`)와 **기출 세트**(Exam 1·2·3 문제·정답·분포, example exam·정답)가 이미 올라와 있습니다 / 최근 파일: `Distribution of Mid Term.png`(10/23), `Statistics 6130 Assignment 2 Solutions.pdf`, `Of interest.pdf`, `class7.slides.2026.pdf`(10/24), `Distribution of HW 2.png`(10/26)",
-        "en": "**Files** already holds the syllabus (`Syllabus_West_2026.v1.pdf`) and a **full past-exam set** (Exams 1, 2, 3 with solutions and distributions, plus an example exam with answers) / recent files: `Distribution of Mid Term.png` (Oct 23), `Statistics 6130 Assignment 2 Solutions.pdf`, `Of interest.pdf`, `class7.slides.2026.pdf` (Oct 24), `Distribution of HW 2.png` (Oct 26)",
-        "cn": "**Files** 已上传大纲(`Syllabus_West_2026.v1.pdf`)与**历年试题全套**(Exam 1·2·3 试题·答案·分布,及样卷与答案) / 近期文件:`Distribution of Mid Term.png`(10/23)、`Statistics 6130 Assignment 2 Solutions.pdf`、`Of interest.pdf`、`class7.slides.2026.pdf`(10/24)、`Distribution of HW 2.png`(10/26)"
+        "kr": "**Files**: 실라버스(`Syllabus_West_2026.v1.pdf`), **기출 세트**(Exam 1, 2, 3 문제, 정답, 분포, example exam 과 정답) / 최근 파일: `Distribution of Mid Term.png`(10/23), `Statistics 6130 Assignment 2 Solutions.pdf`, `Of interest.pdf`, `class7.slides.2026.pdf`(10/24), `Distribution of HW 2.png`(10/26)",
+        "en": "**Files**: the syllabus (`Syllabus_West_2026.v1.pdf`) and a **full past-exam set** (Exams 1, 2, 3 with solutions and distributions, plus an example exam with solutions) / recent files: `Distribution of Mid Term.png` (Oct 23), `Statistics 6130 Assignment 2 Solutions.pdf`, `Of interest.pdf`, `class7.slides.2026.pdf` (Oct 24), `Distribution of HW 2.png` (Oct 26)",
+        "cn": "**Files**:大纲(`Syllabus_West_2026.v1.pdf`)、**历年试题全套**(Exam 1、2、3 试题、答案、分布,及样卷与答案) / 近期文件:`Distribution of Mid Term.png`(10/23)、`Statistics 6130 Assignment 2 Solutions.pdf`、`Of interest.pdf`、`class7.slides.2026.pdf`(10/24)、`Distribution of HW 2.png`(10/26)"
       },
       "submit": {
         "kr": "**Assignments 탭** — HW 는 팀당 PDF 1개(한 명 업로드) · 퀴즈는 **Quizzes 탭**(3회 시도, 생성 AI 금지)",
@@ -1937,17 +1908,17 @@ const DATA = {
         "cn": "**Assignments 标签** — 作业每组一份 PDF(一人上传)· 测验在 **Quizzes 标签**(3次机会,禁生成式 AI)"
       },
       "watch": {
-        "kr": "⚠️ **모든 메일 제목에 \"WEMBA WEST\"** · TA Albert 가 채점 · **Files 의 `BBS_All_Assignments.pdf` + `Homework guidelines` + datasets 폴더**가 HW 세트 · 수업 녹화·JMP 튜토리얼 영상·Lecture Recall 챗봇도 Canvas 에 · `class4~9.slides.2026.pdf` 9/14 재게시 · **`BBS_All_Assignments.pdf` 10/1 갱신**",
-        "en": "⚠️ **\"WEMBA WEST\" in every email subject** · TA Albert grades · the homework set is **`BBS_All_Assignments.pdf`, the `Homework guidelines` and the datasets folder in Files** · class recordings, the JMP tutorial video and the Lecture Recall chatbot are on Canvas too · `class4–9.slides.2026.pdf` re-posted Sep 14 · **`BBS_All_Assignments.pdf` updated Oct 1**",
-        "cn": "⚠️ **所有邮件主题含 \"WEMBA WEST\"** · 助教 Albert 批改 · 作业套件为 **Files 中的 `BBS_All_Assignments.pdf` + `Homework guidelines` + datasets 文件夹** · 课堂录像、JMP 教程视频与 Lecture Recall 机器人也在 Canvas · `class4~9.slides.2026.pdf` 于 9/14 重新发布 · **`BBS_All_Assignments.pdf` 已于 10/1 更新**"
+        "kr": "⚠️ **모든 메일 제목에 \"WEMBA WEST\"** · TA Albert 가 채점 · **Files 의 `BBS_All_Assignments.pdf` + `Homework guidelines` + datasets 폴더**가 HW 세트 · 수업 녹화·JMP 튜토리얼 영상·Lecture Recall 챗봇도 Canvas 에",
+        "en": "⚠️ **\"WEMBA WEST\" in every email subject** · TA Albert grades · the homework set is **`BBS_All_Assignments.pdf`, the `Homework guidelines` and the datasets folder in Files** · class recordings, the JMP tutorial video and the Lecture Recall chatbot are on Canvas too",
+        "cn": "⚠️ **所有邮件主题含 \"WEMBA WEST\"** · 助教 Albert 批改 · 作业套件为 **Files 中的 `BBS_All_Assignments.pdf` + `Homework guidelines` + datasets 文件夹** · 课堂录像、JMP 教程视频与 Lecture Recall 机器人也在 Canvas"
       }
     },
     {
       "subject": "FNCE 6130 ✅",
       "where": {
-        "kr": "**Files** — `lecture1~13.pdf`(L10–13 은 10/23 게시)(L8부터 Quarto HTML 도) · 실라버스 확정본(9/12) · **`Midterm Practice … .pdf` + `… AK.pdf`** · `Q1 … .pdf` + `Q1 AK`(퀴즈 1 문제·정답) · `Q2 … .pdf` + `Q2 AK`(퀴즈 2, 10/5) · `Jones5_answers.pdf` · **Class Recordings** 는 10/5 · 12/1 일괄 공개 · **중간 문제·정답 `FNCE6130 MIDTERM Fall 2026.pdf` + `… AK.pdf`(10/14)** · **Fed Challenge 지침·채점표 PDF(10/14)** / Assignments ▸ **Fed Challenge Presentation Upload**(12/5 9 AM), Calendar ▸ **Fed Challenge Presentations**(슬롯마다 기관이 정해짐)",
-        "en": "**Files** — `lecture1–13.pdf` (L10–13 posted Oct 23) (Quarto HTML too from L8) · the final syllabus (Sep 12) · **`Midterm Practice … .pdf` plus `… AK.pdf`** · `Q1 … .pdf` plus `Q1 AK` (Quiz 1 questions and answers) · `Q2 … .pdf` plus `Q2 AK` (Quiz 2, Oct 5) · `Jones5_answers.pdf` · **Class Recordings** are released in bulk on Oct 5 and Dec 1 · **midterm questions and key: `FNCE6130 MIDTERM Fall 2026.pdf` plus `… AK.pdf` (Oct 14)** · **Fed Challenge guidelines and grade sheet PDFs (Oct 14)** / Assignments ▸ **Fed Challenge Presentation Upload** (Dec 5, 9 AM) and Calendar ▸ **Fed Challenge Presentations** (each slot comes with an institution)",
-        "cn": "**Files** — `lecture1~13.pdf`(L10–13 于 10/23 上传)(L8 起另有 Quarto HTML) · 最终版大纲(9/12)· **`Midterm Practice … .pdf` + `… AK.pdf`** · `Q1 … .pdf` + `Q1 AK`(测验1题目与答案)· `Q2 … .pdf` + `Q2 AK`(测验2,10/5)· `Jones5_answers.pdf` · **Class Recordings** 于 10/5、12/1 统一公开 · **期中试题与答案 `FNCE6130 MIDTERM Fall 2026.pdf` + `… AK.pdf`(10/14)** · **Fed Challenge 指南与评分表 PDF(10/14)** / Assignments ▸ **Fed Challenge Presentation Upload**(12/5 9 AM)、Calendar ▸ **Fed Challenge Presentations**(每个时段对应一个机构)"
+        "kr": "**Files** — `lecture1~13.pdf`(L8부터 Quarto HTML 도) · 실라버스 확정본(9/12) · **`Midterm Practice … .pdf` + `… AK.pdf`** · `Q1 … .pdf` + `Q1 AK`(퀴즈 1 문제·정답) · `Q2 … .pdf` + `Q2 AK`(퀴즈 2, 10/5) · `Jones5_answers.pdf` · **Class Recordings** 는 기말 전 12/1 일괄 공개 · **중간 문제·정답 `FNCE6130 MIDTERM Fall 2026.pdf` + `… AK.pdf`(10/14)** · **Fed Challenge 지침·채점표 PDF(10/14)** / Assignments ▸ **Fed Challenge Presentation Upload**(12/5 9 AM), Calendar ▸ **Fed Challenge Presentations**(슬롯마다 기관이 정해짐)",
+        "en": "**Files** — `lecture1–13.pdf` (Quarto HTML too from L8) · the final syllabus (Sep 12) · **`Midterm Practice … .pdf` plus `… AK.pdf`** · `Q1 … .pdf` plus `Q1 AK` (Quiz 1 questions and answers) · `Q2 … .pdf` plus `Q2 AK` (Quiz 2, Oct 5) · `Jones5_answers.pdf` · **Class Recordings** are released in bulk on Dec 1, before the final · **midterm questions and key: `FNCE6130 MIDTERM Fall 2026.pdf` plus `… AK.pdf` (Oct 14)** · **Fed Challenge guidelines and grade sheet PDFs (Oct 14)** / Assignments ▸ **Fed Challenge Presentation Upload** (Dec 5, 9 AM) and Calendar ▸ **Fed Challenge Presentations** (each slot comes with an institution)",
+        "cn": "**Files** — `lecture1~13.pdf`(L8 起另有 Quarto HTML) · 最终版大纲(9/12)· **`Midterm Practice … .pdf` + `… AK.pdf`** · `Q1 … .pdf` + `Q1 AK`(测验1题目与答案)· `Q2 … .pdf` + `Q2 AK`(测验2,10/5)· `Jones5_answers.pdf` · **Class Recordings** 于期末前 12/1 统一公开 · **期中试题与答案 `FNCE6130 MIDTERM Fall 2026.pdf` + `… AK.pdf`(10/14)** · **Fed Challenge 指南与评分表 PDF(10/14)** / Assignments ▸ **Fed Challenge Presentation Upload**(12/5 9 AM)、Calendar ▸ **Fed Challenge Presentations**(每个时段对应一个机构)"
       },
       "submit": {
         "kr": "퀴즈 = **Quizzes 탭**(3회 시도 · 최고점 · AI·팀 협업 OK) · 시험 = 교실에서 Canvas + LockDown Browser",
@@ -1955,9 +1926,9 @@ const DATA = {
         "cn": "测验在 **Quizzes 标签**(3次取最高,允许 AI 与协作)· 考试在教室用 Canvas + LockDown Browser"
       },
       "watch": {
-        "kr": "💬 질문은 이메일 말고 **Discussion Board** · TA Zoom 오피스아워 **월 18–19 Maimon · 수 20:00 Gupta(10/20 변경) (PT)**",
-        "en": "💬 Questions go to the **Discussion Board**, not email · TA Zoom office hours **Mon 6–7 PM Maimon · Wed 8 PM Gupta (changed Oct 20) (PT)**",
-        "cn": "💬 提问用 **Discussion Board** 而非邮件 · 助教 Zoom 答疑 **周一 18–19 Maimon · 周三 20:00 Gupta(10/20 调整)(PT)**"
+        "kr": "💬 질문은 이메일 말고 **Discussion Board** · TA Zoom 오피스아워 **월 18–19 Maimon · 수 20:00 Gupta (PT)**",
+        "en": "💬 Questions go to the **Discussion Board**, not email · TA Zoom office hours **Mon 6–7 PM Maimon · Wed 8 PM Gupta (PT)**",
+        "cn": "💬 提问用 **Discussion Board** 而非邮件 · 助教 Zoom 答疑 **周一 18–19 Maimon · 周三 20:00 Gupta(PT)**"
       }
     },
     {
@@ -1991,9 +1962,9 @@ const DATA = {
         "cn": "无需提交(仅公告)"
       },
       "watch": {
-        "kr": "🔔 **가장 잘 놓치는 채널입니다.** 등록 마감, 특강, 워크숍, 비자 공지가 전부 여기로 옵니다 / ⚠️ 가을 자료가 **'Term 5'** 로 표기돼 있는데 우리 Term 2 와 같은 것입니다 / 🆕 최근 공지: **봄 블록위크 등록 오픈(11/2, 지망 제출 11/16 09:00 PT 마감)**, 11/6–7 주말 일정과 점심 세션(10/30), Executive Perspectives 동문 대담(10/23), Hyatt 금요일 공간 안내(10/23)",
-        "en": "🔔 **The easiest channel to miss.** Registration deadlines, guest sessions, workshops and visa notices all land here / ⚠️ the fall materials are labelled **'Term 5'**, which is the same as our Term 2 / 🆕 recent announcements: **spring block week registration is open (Nov 2; preferences due Nov 16, 9 AM PT)**, Nov 6–7 weekend schedule and lunch sessions (Oct 30), Executive Perspectives alumni talks (Oct 23), Hyatt Friday spaces (Oct 23)",
-        "cn": "🔔 **最易漏看的频道。** 报名截止、讲座、工作坊与签证通知均在此 / ⚠️ 秋季资料标为 **'Term 5'**,与我们的第二学期相同 / 🆕 近期公告:**春季 Block Week 已开放报名(11/2,志愿 11/16 09:00 PT 截止)**、11/6–7 周末日程与午间活动(10/30)、Executive Perspectives 校友对谈(10/23)、Hyatt 周五空间说明(10/23)"
+        "kr": "🔔 **가장 잘 놓치는 채널입니다.** 등록 마감, 특강, 워크숍, 비자 공지가 전부 여기로 옵니다 / ⚠️ 가을 자료가 **'Term 5'** 로 표기돼 있는데 우리 Term 2 와 같은 것입니다 / 최근 공지: **봄 블록위크 등록 오픈(11/2, 지망 제출 11/16 09:00 PT 마감)**, 11/6–7 주말 일정과 점심 세션(10/30), Executive Perspectives 동문 대담(10/23), Hyatt 금요일 공간 안내(10/23)",
+        "en": "🔔 **The easiest channel to miss.** Registration deadlines, guest sessions, workshops and visa notices all land here / ⚠️ the fall materials are labelled **'Term 5'**, which is the same as our Term 2 / recent announcements: **spring block week registration is open (Nov 2; preferences due Nov 16, 9 AM PT)**, Nov 6–7 weekend schedule and lunch sessions (Oct 30), Executive Perspectives alumni talks (Oct 23), Hyatt Friday spaces (Oct 23)",
+        "cn": "🔔 **最易漏看的频道。** 报名截止、讲座、工作坊与签证通知均在此 / ⚠️ 秋季资料标为 **'Term 5'**,与我们的第二学期相同 / 近期公告:**春季 Block Week 已开放报名(11/2,志愿 11/16 09:00 PT 截止)**、11/6–7 周末日程与午间活动(10/30)、Executive Perspectives 校友对谈(10/23)、Hyatt 周五空间说明(10/23)"
       }
     },
     {
