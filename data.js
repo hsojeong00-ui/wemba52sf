@@ -1788,6 +1788,11 @@ const DATA = {
   "blockWeekDetail": [
     {
       "id": "oidd6140-2026-11",
+      "nav": {
+        "kr": "🧩 Innovation BW",
+        "en": "🧩 Innovation BW",
+        "cn": "🧩 Innovation BW"
+      },
       "title": {
         "kr": "🧩 블록위크: OIDD 6140 Innovation (11/30–12/3), 수강자만 펼쳐 보세요",
         "en": "🧩 Block week: OIDD 6140 Innovation (Nov 30 – Dec 3), open only if you are taking it",

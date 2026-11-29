@@ -383,6 +383,8 @@
 
   /* block week detail (2026-11-29): 수강자만 펼쳐 보는 접이식 블록. DATA.blockWeekDetail 이 없으면 아무것도 그리지 않는다 */
   #bwDetail:empty{display:none}
+  #bwDetail details{scroll-margin-top:84px}
+  .jump a.bwnav{border-style:dashed}
   #bwDetail{margin:34px 0 0}
   details.bwd{padding:0; margin-top:12px}
   details.bwd > summary{cursor:pointer; padding:14px 18px; font-weight:700; font-size:14px; line-height:1.4; list-style:none; display:flex; align-items:baseline; gap:10px}
@@ -1428,7 +1430,28 @@ function renderNav(){
     if(el.style.display === "none") return false;   // 내용이 없어 숨긴 섹션(지난 준비 카드 등)은 메뉴에서도 뺀다
     if(id==="sec-social" && (!DATA.social || !DATA.social.url)) return false;
     return true;
-  }).map(id=>`<a href="#${id}">${T.nav[id][lang]}</a>`).join("");
+  }).map(id=>`<a href="#${id}">${T.nav[id][lang]}</a>`).join("") + bwNavLinks();
+  if(!nav._bwBound){ nav._bwBound = true;   // 2026-11-29: 블록위크 바로가기는 맨 아래 블록을 펼치고 그 자리로 이동
+    nav.addEventListener("click", ev=>{
+      const a = ev.target.closest("a[data-bw]"); if(!a) return;
+      ev.preventDefault();
+      const box = document.getElementById("bwDetail"); if(!box) return;
+      const el = [...box.querySelectorAll("details")].find(d=>d.dataset.id===a.dataset.bw) || box.querySelector("details");
+      if(!el) return;
+      el.open = true;
+      el.scrollIntoView({behavior:"smooth", block:"start"});
+    });
+  }
+}
+/* 2026-11-29: 상단 메뉴 끝에 붙는 블록위크 바로가기. DATA.blockWeekDetail 항목마다 1개, 항목이 없으면 안 나온다 */
+function bwNavLinks(){
+  const list = DATA.blockWeekDetail;
+  if(!Array.isArray(list) || !list.length) return "";
+  return list.map((it,i)=>{
+    const id = it.id || ("bwd"+i);
+    const label = it.nav ? L(it.nav) : "🧩 Block Week+";
+    return `<a href="#bwDetail" data-bw="${id}" class="bwnav">${label}</a>`;
+  }).join("");
 }
 let _spy = false;
 function setupScrollSpy(){
