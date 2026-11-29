@@ -381,6 +381,27 @@
   .jmap .jtag.now { background: var(--ink); color: var(--surface); border-color: var(--ink); }
   .jmap[hidden]{display:none!important}
 
+  /* block week detail (2026-11-29): 수강자만 펼쳐 보는 접이식 블록. DATA.blockWeekDetail 이 없으면 아무것도 그리지 않는다 */
+  #bwDetail:empty{display:none}
+  #bwDetail{margin:34px 0 0}
+  details.bwd{padding:0; margin-top:12px}
+  details.bwd > summary{cursor:pointer; padding:14px 18px; font-weight:700; font-size:14px; line-height:1.4; list-style:none; display:flex; align-items:baseline; gap:10px}
+  details.bwd > summary::-webkit-details-marker{display:none}
+  details.bwd > summary::after{content:"+"; margin-left:auto; color:var(--faint); font-family:var(--mono); font-weight:800}
+  details.bwd[open] > summary::after{content:"\2212"}
+  details.bwd[open] > summary{border-bottom:1px solid var(--line)}
+  .bwd-body{padding:12px 18px 18px; font-size:13px; line-height:1.55}
+  .bwd-sub{color:var(--muted); font-size:12.5px}
+  .bwd-body h4{font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--faint); margin:16px 0 4px; font-weight:800}
+  .bwd-body .tbl td{padding:7px 10px 7px 0}
+  .bwd-body .tbl .tm{font-family:var(--mono); white-space:nowrap}
+  .bwd-body ul{margin:0; padding-left:18px}
+  .bwd-body li{margin:4px 0}
+  .bwd-small{color:var(--faint); font-size:11.5px; margin-top:8px}
+  /* block week guide (2026-11-29): Block Week 칸 맨 위 접이식 설명. DATA.blockWeekGuide 가 없으면 아무것도 그리지 않는다 */
+  #bwGuide:empty{display:none}
+  #bwGuide details.bwd{margin:0 0 12px}
+
   footer{margin-top:30px; color:var(--faint); font-size:12.5px; text-align:center; border-top:1px solid var(--line); padding-top:18px}
 </style>
 </head>
@@ -1102,6 +1123,7 @@
 
   <section id="sec-bw">
     <div class="h"><h3 data-t="bwTitle"></h3><span class="hint" data-t="bwHint"></span></div>
+    <div id="bwGuide"></div>
     <div class="card">
       <div class="bw" id="blockWeek"></div>
     </div>
@@ -1119,6 +1141,8 @@
     <div class="h"><h3 data-t="social"></h3><span class="hint" data-t="socialHint"></span></div>
     <div class="card" id="social"></div>
   </section>
+
+  <div id="bwDetail"></div>
 
   <footer id="footer"></footer>
 </div>
@@ -1169,6 +1193,9 @@ const T = {
   socialHint:   { kr:"금요일 디너 약속은 여기서", en:"Friday dinner plans live here", cn:"周五聚餐在这里安排" },
   socialFallback:{ kr:"↑ 아래에 안 보이면 위 버튼으로 열어주세요", en:"↑ If it doesn't load below, use the button above", cn:"↑ 如下方未显示,请用上方按钮打开" },
   bwTitle:      { kr:"Block Week", en:"Block Week", cn:"Block Week" },
+  bwdSchedule:  { kr:"일정표", en:"Schedule", cn:"日程" },
+  bwdDue:       { kr:"마감 (모두 PT)", en:"Deadlines (all PT)", cn:"截止(均为 PT)" },
+  bwdNotes:     { kr:"알아 둘 것", en:"Good to know", cn:"注意事项" },
   bwHint:       { kr:"일정별 마감, 공통 규칙, 봄 등록", en:"Deadlines by cycle, shared rules, spring registration", cn:"各轮截止、通用规则、春季报名" },
   courses:      { kr:"강의 정보", en:"Course info", cn:"课程信息" },
   canvas:       { kr:"Canvas 자료 위치 맵", en:"Canvas resource map", cn:"Canvas 资料位置图" },
@@ -1382,6 +1409,8 @@ function render(){
   safe("blockWeek",  renderBlockWeek);
   safe("courses",    renderCourses);
   safe("canvas",     renderCanvas);
+  safe("bwGuide",    renderBlockWeekGuide);    // 2026-11-29: Block Week 칸 맨 위 접이식 설명(블록위크 일반 안내)
+  safe("bwDetail",   renderBlockWeekDetail);   // 2026-11-29: 맨 아래 접이식 블록(블록위크 수강자용)
   safe("nav",        renderNav);        // 2026-10-12 · 섹션을 그린 뒤에 실행해야 숨긴 섹션을 메뉴에서 뺄 수 있다
   safe("mdBold",     applyBold);
 
@@ -1890,6 +1919,69 @@ function renderBlockWeek(){
   const note = document.createElement("div"); note.className = "bw-note";
   note.textContent = "ⓘ " + L(bw.note);
   box.appendChild(note);
+}
+/* 2026-11-29: 블록위크 일반 설명(접이식, Block Week 칸 맨 위). DATA.blockWeekGuide 객체가 없으면 아무것도 그리지 않는다.
+   sections 의 각 항목은 h(제목), table(행 배열, 칸은 문자열이나 3언어 객체), items(불릿) 를 가질 수 있다. */
+function renderBlockWeekGuide(){
+  const box = document.getElementById("bwGuide"); if(!box) return;
+  const wasOpen = !!box.querySelector("details[open]");
+  box.innerHTML = "";
+  const g = DATA.blockWeekGuide;
+  if(!g || !g.title) return;
+  const el = document.createElement("details"); el.className = "card bwd"; el.dataset.id = g.id || "bw-guide";
+  if(wasOpen) el.open = true;
+  let h = `<summary>${L(g.title)}</summary><div class="bwd-body">`;
+  if(g.sub) h += `<div class="bwd-sub">${L(g.sub)}</div>`;
+  (g.sections || []).forEach(sc=>{
+    if(sc.h) h += `<h4>${L(sc.h)}</h4>`;
+    if(sc.table && sc.table.length){
+      h += `<div style="overflow-x:auto"><table class="tbl">`+
+        sc.table.map(r=>`<tr>`+ r.map((c,i)=>`<td${i===1 ? ' class="tm"' : ""}>${L(c)}</td>`).join("") +`</tr>`).join("")+
+        `</table></div>`;
+    }
+    if(sc.items && sc.items.length) h += `<ul>`+ sc.items.map(n=>`<li>${L(n)}</li>`).join("") +`</ul>`;
+  });
+  if(g.source) h += `<div class="bwd-small">${L(g.source)}</div>`;
+  el.innerHTML = h + `</div>`;
+  box.appendChild(el);
+}
+/* 2026-11-29: 블록위크 과목 상세(수강자용 접이식 블록, 페이지 맨 아래).
+   DATA.blockWeekDetail 배열이 없거나 비어 있으면 아무것도 그리지 않는다 (블록위크가 끝나면 data.js 에서 키만 지우면 된다).
+   시각은 data.js 에 적힌 글자를 그대로 보여 준다. toDate 와 PT_OFFSET 계산을 쓰지 않는다. */
+function renderBlockWeekDetail(){
+  const box = document.getElementById("bwDetail"); if(!box) return;
+  const wasOpen = new Set([...box.querySelectorAll("details[open]")].map(d=>d.dataset.id));
+  box.innerHTML = "";
+  const list = DATA.blockWeekDetail;
+  if(!Array.isArray(list) || !list.length) return;
+  list.forEach((it,i)=>{
+    const id = it.id || ("bwd"+i);
+    const el = document.createElement("details"); el.className = "card bwd"; el.dataset.id = id;
+    if(wasOpen.has(id)) el.open = true;
+    let h = `<summary>${L(it.title)}</summary><div class="bwd-body">`;
+    if(it.sub) h += `<div class="bwd-sub">${L(it.sub)}</div>`;
+    if(it.schedule && it.schedule.length){
+      h += `<h4>${T.bwdSchedule[lang]}</h4><div style="overflow-x:auto"><table class="tbl">`+
+        it.schedule.map(r=>`<tr><td>${L(r.day)}</td><td class="tm">${L(r.time)}</td><td>${L(r.topic)}</td></tr>`).join("")+
+        `</table></div>`;
+      if(it.scheduleNote) h += `<div class="bwd-small">${L(it.scheduleNote)}</div>`;
+    }
+    if(it.deadlines && it.deadlines.length){
+      h += `<h4>${T.bwdDue[lang]}</h4><div style="overflow-x:auto"><table class="tbl">`+
+        it.deadlines.map(r=>`<tr><td>${L(r.day)}</td><td class="tm">${L(r.time)}</td><td>${L(r.name)}`+
+          (r.note ? ` <span class="w">(${L(r.note)})</span>` : "")+`</td></tr>`).join("")+
+        `</table></div>`;
+    }
+    if(it.notes && it.notes.length){
+      h += `<h4>${T.bwdNotes[lang]}</h4><ul>`+ it.notes.map(n=>`<li>${L(n)}</li>`).join("") +`</ul>`;
+    }
+    if(it.links && it.links.length){
+      h += `<div class="bwd-small">`+ it.links.map(k=>`<a href="${k.url}" target="_blank" rel="noopener">${L(k.label)}</a>`).join(" / ") +`</div>`;
+    }
+    if(it.asOf) h += `<div class="bwd-small">${L(it.asOf)}</div>`;
+    el.innerHTML = h + `</div>`;
+    box.appendChild(el);
+  });
 }
 function renderCourses(){
   const box = document.getElementById("courses"); box.innerHTML="";

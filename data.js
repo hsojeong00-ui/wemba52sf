@@ -8,12 +8,14 @@
    · 3언어 필수: kr / en / cn  (하나라도 빠지면 그 언어에서 빈칸)
    · 수정할 때 meta.lastUpdated 를 반드시 함께 바꾸세요
    · prep.until(YYYY-MM-DD)이 지나면 '다음 수업 준비'가 자동으로 숨겨집니다 — 새 카드를 넣을 때 until 도 함께 바꾸세요
+   - blockWeekDetail(배열): 맨 아래 접이식 블록(블록위크 수강자용). 항목을 지우거나 키를 통째로 지우면 블록이 사라집니다. 시각은 적힌 글자 그대로 표시됩니다
+   - blockWeekGuide(객체): Block Week 칸 맨 위 접이식 설명(블록위크 일반 안내). 키를 지우면 사라집니다
    ========================================================================== */
 
 const DATA = {
   "meta": {
     "cohort": "WEMBA 52",
-    "lastUpdated": "2026-11-27",
+    "lastUpdated": "2026-11-29",
     "author": "Sally",
     "tzLabel": "PT",
     "cheerOverride": {
@@ -175,9 +177,9 @@ const DATA = {
           {
             "icon": "📝",
             "text": {
-              "kr": "**Quiz 5: 11/28(토) 21:00 공개 → 12/3(목) 23:59 PT**, 5점, 🤖 생성 AI 금지, 마지막 퀴즈",
-              "en": "**Quiz 5: opens Sat Nov 28, 9:00 PM → due Thu Dec 3, 11:59 PM PT**, 5 pts, 🤖 no generative AI, the last quiz",
-              "cn": "**Quiz 5:11/28(周六)21:00 开放 → 12/3(周四)23:59 PT 截止**,5 分,🤖 禁用生成式 AI,最后一次测验"
+              "kr": "**Quiz 5: 열림, 12/3(목) 23:59 PT 마감**, 5점, 🤖 생성 AI 금지, 마지막 퀴즈",
+              "en": "**Quiz 5: open now, due Thu Dec 3, 11:59 PM PT**, 5 pts, 🤖 no generative AI, the last quiz",
+              "cn": "**Quiz 5:已开放,12/3(周四)23:59 PT 截止**,5 分,🤖 禁用生成式 AI,最后一次测验"
             }
           },
           {
@@ -258,6 +260,21 @@ const DATA = {
   },
   "notice": null,
   "changelog": [
+    {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "kr": "🧩 **맨 아래에 블록위크 수강자용 접이식 블록을 추가**: OIDD 6140 Innovation(11/30–12/3)의 일정표, 날짜별 마감, 알아 둘 것. 듣는 분만 펼쳐 보면 돼요 / STAT Quiz 5 는 열림(12/3 23:59 PT 마감)으로 표시",
+          "en": "🧩 **New collapsible block at the bottom for block week students**: schedule, day-by-day deadlines and need-to-knows for OIDD 6140 Innovation (Nov 30 – Dec 3). Open it only if you are taking the course / STAT Quiz 5 now shows as open (due Dec 3, 11:59 PM PT)",
+          "cn": "🧩 **页面最下方新增 Block Week 选课同学专用折叠区**:OIDD 6140 Innovation(11/30–12/3)的日程、每日截止和注意事项,只有选课同学需要展开 / STAT Quiz 5 改为已开放(12/3 23:59 PT 截止)"
+        },
+        {
+          "kr": "❓ **Block Week 칸 맨 위에 \"블록위크가 뭔가요?\" 접이식 설명을 추가**: 블록위크의 뜻, 졸업 19.0 CU 와의 연결, 신청 흐름, P/F 와 전공 규칙 / OIDD 6140 블록을 Canvas 와 대조해 갱신: 과제별 개인과 팀 구분, 배점(100점), 팀 편성 방식, 블록위크 뒤 마감 없음",
+          "en": "❓ **New collapsible explainer \"What is a block week?\" at the top of the Block Week section**: what it is, how it ties to the 19.0 CU needed to graduate, how sign-up works, Pass/Fail and major rules / OIDD 6140 block re-checked against Canvas: individual vs team for each assignment, points (100 in total), how teams form, nothing due after block week",
+          "cn": "❓ **Block Week 栏目顶部新增折叠说明 \"Block Week 是什么?\"**:含义、与毕业所需 19.0 CU 的关系、报名流程、P/F 与专业规则 / OIDD 6140 区块已对照 Canvas 更新:各项作业的个人或团队、分值(共 100 分)、分组方式、Block Week 结束后没有截止事项"
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "items": [
@@ -975,9 +992,9 @@ const DATA = {
         "cn": "STAT 6130 Quiz 5(5分)"
       },
       "detail": {
-        "kr": "마지막 퀴즈, **11/28(토) 21:00 PT 공개 → 12/3(목) 23:59 PT 마감**(Canvas), 5점, 🤖 생성 AI 금지",
-        "en": "The last quiz, **opens Sat Nov 28, 9:00 PM PT → due Thu Dec 3, 11:59 PM PT** (Canvas), 5 pts, 🤖 no generative AI",
-        "cn": "最后一次测验,**11/28(周六)21:00 PT 开放 → 12/3(周四)23:59 PT 截止**(Canvas),5 分,🤖 禁用生成式 AI"
+        "kr": "마지막 퀴즈, **지금 열려 있어요, 12/3(목) 23:59 PT 마감**(Canvas), 5점, 🤖 생성 AI 금지",
+        "en": "The last quiz, **open now, due Thu Dec 3, 11:59 PM PT** (Canvas), 5 pts, 🤖 no generative AI",
+        "cn": "最后一次测验,**现已开放,12/3(周四)23:59 PT 截止**(Canvas),5 分,🤖 禁用生成式 AI"
       }
     },
     {
@@ -1496,9 +1513,9 @@ const DATA = {
   ],
   "blockWeek": {
     "note": {
-      "kr": "블록위크는 3–4일 동안 하는 압축 선택과목(보통 0.5 CU)이고, 듣는 과목은 사람마다 달라요. 내 과목의 ADD, DROP, P/F 마감과 대기 순번은 **Course Match 의 과목 설명줄**에서 확인하세요 / 정규 일정에 들어 있는 여유는 **1 CU(블록위크 2개)** 이고, 전공은 코어 외 4 CU, 컨센트레이션은 3 CU 예요. **전공에는 Graded 로 들은 과목만 인정**돼요(P/F 불인정) / DROP 마감은 대개 수업 둘째 날 아침이라 첫날 들어 보고 정할 수 있어요 / PHL 과 SFO 를 섞어 들을 수 있어요 / 블록위크 달력: `Cal_51_All_BW_V19_11202026.pdf`(Cohort Communication ▸ Files), 과목 상세와 Booklist: Canvas ▸ Files ▸ Course Materials ▸ Term 5, 전공 인정 과목은 MBA Inside majors 목록에서 확인",
-      "en": "Block weeks are compressed electives over 3–4 days (usually 0.5 CU), and everyone takes different ones. Check your own course's ADD, DROP and P/F deadlines and waitlist spot on **its line in Course Match** / the regular schedule leaves room for **1 CU (two block weeks)**; a major is 4 CU beyond the core and a concentration is 3 CU, and **only Graded courses count toward a major** (not P/F) / DROP usually closes on the morning of day two, so you can attend day one before deciding / you can mix PHL and SFO / block week calendar: `Cal_51_All_BW_V19_11202026.pdf` (Cohort Communication ▸ Files); course details and booklist: Canvas ▸ Files ▸ Course Materials ▸ Term 5; check which courses count toward a major on the MBA Inside majors list",
-      "cn": "Block Week 是 3–4 天的压缩选修课(通常 0.5 CU),每个人选的课都不同。自己课程的加课、退课、P/F 截止与候补排位请在 **Course Match 的课程说明**中查看 / 常规课表预留的空间是 **1 CU(两个 Block Week)**,专业需核心课外 4 CU,方向(concentration)需 3 CU,**只有 Graded 修读的课程才计入专业**(P/F 不计)/ 退课截止通常在上课第二天早上,可以先听第一天再决定 / PHL 与 SFO 可以混选 / Block Week 日历:`Cal_51_All_BW_V19_11202026.pdf`(Cohort Communication ▸ Files),课程详情与书单:Canvas ▸ Files ▸ Course Materials ▸ Term 5,计入专业的课程请看 MBA Inside majors 列表"
+      "kr": "듣는 과목은 사람마다 달라요. 내 과목의 ADD, DROP, P/F 마감과 대기 순번은 **Course Match 의 과목 설명줄**에서 확인하세요 / CU, 전공, P/F 같은 일반 원칙은 위의 **\"블록위크가 뭔가요?\"** 를 펼쳐 보세요 / 블록위크 달력: `Cal_51_All_BW_V19_11202026.pdf`(Cohort Communication ▸ Files ▸ Classes - Block Week), 과목별 일정표(CMQ), 실라버스, Booklist 도 같은 폴더의 학기별 하위 폴더에 있어요",
+      "en": "Everyone takes different courses. Check your own course's ADD, DROP and P/F deadlines and waitlist spot on **its line in Course Match** / for the general rules on CU, majors and Pass/Fail, open **\"What is a block week?\"** above / block week calendar: `Cal_51_All_BW_V19_11202026.pdf` (Cohort Communication ▸ Files ▸ Classes - Block Week); course schedules (CMQ), syllabi and the booklist sit in that folder's per-term subfolders",
+      "cn": "每个人选的课都不同。自己课程的加课、退课、P/F 截止与候补排位请在 **Course Match 的课程说明**中查看 / CU、专业、P/F 等一般规则请展开上方的 **\"Block Week 是什么?\"** / Block Week 日历:`Cal_51_All_BW_V19_11202026.pdf`(Cohort Communication ▸ Files ▸ Classes - Block Week),各课日程表(CMQ)、教学大纲和书单在同一文件夹的各学期子文件夹里"
     },
     "options": [
       {
@@ -1578,6 +1595,516 @@ const DATA = {
       }
     ]
   },
+  "blockWeekGuide": {
+    "id": "bw-guide",
+    "title": {
+      "kr": "❓ 블록위크가 뭔가요? 졸업 요건과 신청 방법 한눈에",
+      "en": "❓ What is a block week? Graduation credits and how to sign up, at a glance",
+      "cn": "❓ Block Week 是什么?毕业学分与报名方式一览"
+    },
+    "sub": {
+      "kr": "누구에게나 해당하는 일반 설명이에요. 이번 학기 일정과 마감은 아래 카드에 있어요",
+      "en": "General background that applies to everyone. This term's dates and deadlines are in the cards below",
+      "cn": "适用于所有人的一般说明。本学期的日期与截止请看下方卡片"
+    },
+    "sections": [
+      {
+        "h": {
+          "kr": "블록위크란",
+          "en": "What it is",
+          "cn": "Block Week 是什么"
+        },
+        "items": [
+          {
+            "kr": "격주 수업 주말과 별개로, **평일 3–4일 동안 한 과목을 몰아서 듣는 선택과목**이에요. 보통 **0.5 CU** 이고, 필라델피아(PHL)와 샌프란시스코(SF) 캠퍼스에서 열려요. 두 곳을 섞어 들어도 돼요",
+            "en": "Separate from the alternating class weekends: **an elective packed into 3–4 weekdays**. Usually **0.5 CU**, held on the Philadelphia (PHL) and San Francisco (SF) campuses, and you can take courses at either",
+            "cn": "独立于隔周的上课周末:**在 3–4 个工作日内集中上完一门选修课**。通常 **0.5 CU**,在费城(PHL)和旧金山(SF)校区开课,两地可以混选"
+          },
+          {
+            "kr": "비슷한 프로그램: **IBW**(Integrated Block Week, 캠퍼스 밖 다른 도시에서 하는 블록위크), **GMC**(Global Modular Course, 겨울과 봄 방학에 해외에서 하는 수업, 지원 에세이 필요), **GIP**(Global Immersion Program, P/F 로만 수강). 모두 0.5 CU 예요",
+            "en": "Close cousins: **IBW** (Integrated Block Week, a block week held in another city off campus), **GMC** (Global Modular Course, taught abroad over winter and spring break, application essay required) and **GIP** (Global Immersion Program, Pass/Fail only). Each is 0.5 CU",
+            "cn": "类似项目:**IBW**(Integrated Block Week,在校区以外的城市上的 Block Week)、**GMC**(Global Modular Course,寒假和春假在海外上课,申请需写短文)、**GIP**(Global Immersion Program,只能 P/F)。都是 0.5 CU"
+          },
+          {
+            "kr": "이름이 비슷한 **GBW**(Global Business Week, 0.5 CU)는 2학년 때 모두가 가는 필수 과정이라 블록위크와는 달라요",
+            "en": "**GBW** (Global Business Week, 0.5 CU) sounds similar but is the required trip everyone takes in year two, not a block week",
+            "cn": "名字相近的 **GBW**(Global Business Week,0.5 CU)是二年级所有人都参加的必修行程,不是 Block Week"
+          },
+          {
+            "kr": "비용: 22.0 CU 안에서는 등록금이 더 붙지 않아요. 다만 블록위크, IBW, GMC, GIP 의 **숙박은 본인 부담**이고, IBW, GMC, GIP 는 여행 패키지 비용이 따로 있어요",
+            "en": "Cost: no extra tuition within 22.0 CU. **Lodging is on you** for block weeks, IBWs, GMCs and GIPs, and IBWs, GMCs and GIPs also carry a travel package fee",
+            "cn": "费用:22.0 CU 以内不加收学费。但 Block Week、IBW、GMC、GIP 的**住宿自理**,IBW、GMC、GIP 另有旅行套餐费"
+          }
+        ]
+      },
+      {
+        "h": {
+          "kr": "졸업 요건과의 연결 (SF 52 기준)",
+          "en": "How it ties to graduation (SF 52)",
+          "cn": "与毕业要求的关系(SF 52)"
+        },
+        "table": [
+          [
+            {
+              "kr": "코어 과목 (Term 1–3)",
+              "en": "Core courses (Terms 1–3)",
+              "cn": "核心课(Term 1–3)"
+            },
+            "9.5 CU",
+            ""
+          ],
+          [
+            {
+              "kr": "주말 선택과목 (Term 4–6)",
+              "en": "Weekend electives (Terms 4–6)",
+              "cn": "周末选修课(Term 4–6)"
+            },
+            "8.0 CU",
+            {
+              "kr": "Term 4 3.0, Term 5 3.0, Term 6 2.0",
+              "en": "Term 4 3.0, Term 5 3.0, Term 6 2.0",
+              "cn": "Term 4 3.0,Term 5 3.0,Term 6 2.0"
+            }
+          ],
+          [
+            {
+              "kr": "Global Business Week (2학년)",
+              "en": "Global Business Week (year two)",
+              "cn": "Global Business Week(二年级)"
+            },
+            "0.5 CU",
+            ""
+          ],
+          [
+            {
+              "kr": "정규 수업 주말로 채워지는 합계",
+              "en": "Subtotal covered by the regular class weekends",
+              "cn": "常规上课周末合计"
+            },
+            "18.0 CU",
+            ""
+          ],
+          [
+            {
+              "kr": "**내가 골라 채우는 나머지**",
+              "en": "**The rest, which you choose**",
+              "cn": "**其余部分,自己选择**"
+            },
+            "**1.0 CU**",
+            {
+              "kr": "블록위크 2개면 채워져요",
+              "en": "two block weeks cover it",
+              "cn": "两个 Block Week 即可补足"
+            }
+          ],
+          [
+            {
+              "kr": "졸업 요건",
+              "en": "Required to graduate",
+              "cn": "毕业要求"
+            },
+            "19.0 CU",
+            ""
+          ]
+        ],
+        "items": [
+          {
+            "kr": "나머지 1.0 CU 는 **블록위크, IBW, GMC, GIP, Independent Study(ISP), 주말 선택과목 추가** 같은 것으로 채워요",
+            "en": "The remaining 1.0 CU can come from **block weeks, IBWs, GMCs, GIPs, an Independent Study (ISP) or extra weekend electives**",
+            "cn": "其余 1.0 CU 可以用 **Block Week、IBW、GMC、GIP、Independent Study(ISP)或多修周末选修课**来补"
+          },
+          {
+            "kr": "**추가 등록금 없이 22.0 CU 까지** 들을 수 있어서, 19.0 을 채운 뒤에도 블록위크를 더 들을 수 있어요. 청강(official audit)과 W 도 22.0 한도에 들어가요",
+            "en": "You may take **up to 22.0 CU with no extra tuition**, so more block weeks are possible beyond 19.0. Official audits and W grades also count toward the 22.0 cap",
+            "cn": "**不加学费最多可修 22.0 CU**,修满 19.0 之后还可以多上 Block Week。正式旁听(official audit)和 W 也计入 22.0 上限"
+          },
+          {
+            "kr": "Corporate Finance 를 0.5 CU 과목(FNCE 6210)으로 들으면 코어가 9.0 CU 가 되고, 그만큼을 0.5 CU 선택과목으로 채워요",
+            "en": "If you take Corporate Finance as the 0.5 CU course (FNCE 6210), the core is 9.0 CU and a 0.5 CU elective makes up the difference",
+            "cn": "如果 Corporate Finance 选 0.5 CU 的课(FNCE 6210),核心课为 9.0 CU,差额用一门 0.5 CU 选修课补上"
+          }
+        ]
+      },
+      {
+        "h": {
+          "kr": "신청 흐름",
+          "en": "How sign-up works",
+          "cn": "报名流程"
+        },
+        "items": [
+          {
+            "kr": "**1. 신청 양식**: 학기마다 Cohort Communication 공지와 함께 WEMBA 신청 양식이 열려요. 양식의 그룹(같은 주)마다 **1과목만** 고르고, 관심이 없으면 No Choice 를 골라요",
+            "en": "**1. Registration form**: each term a WEMBA form opens with a Cohort Communication announcement. Pick **one course per group** (same week) on the form, or No Choice",
+            "cn": "**1. 报名表**:每学期随 Cohort Communication 通知开放 WEMBA 报名表。表中每个分组(同一周)**只能选 1 门**,不感兴趣就选 No Choice"
+          },
+          {
+            "kr": "**2. 추첨**: 신청이 정원을 넘으면 추첨해요. **2학년이 먼저**이고 1학년은 그 뒤 대기 순번을 받아요. 기간 안에 양식을 낸 사람만 추첨에 들어가요",
+            "en": "**2. Lottery**: oversubscribed courses go to a lottery. **Second-years go first**, and first-years are waitlisted after them. Only students who filed the form on time are in the lottery",
+            "cn": "**2. 抽签**:报名超额时抽签。**二年级优先**,一年级排在其后候补。只有在期限内提交报名表的人才参加抽签"
+          },
+          {
+            "kr": "**3. Course Match Add/Drop**: 배정이 끝나면 Course Match 에서 남은 자리에 등록하거나 대기를 걸어요. 양식을 놓쳤어도 여기서 신청할 수 있지만 대기는 맨 뒤예요",
+            "en": "**3. Course Match add/drop**: after seats are assigned, use Course Match to add a course with open seats or join a waitlist. You can still get in here if you missed the form, but you go to the back of the waitlist",
+            "cn": "**3. Course Match 加退课**:名额分配后,在 Course Match 里加入有空位的课或排候补。错过报名表也可以在这里报名,但候补排在最后"
+          },
+          {
+            "kr": "블록위크가 정규 수업 주말과 겹치면 그 과목은 신청할 수 없어요. 정규 수업 출석이 먼저예요",
+            "en": "You may not take a block week that overlaps a regular class weekend. The regular class comes first",
+            "cn": "与常规上课周末冲突的 Block Week 不能报名,常规课出勤优先"
+          }
+        ]
+      },
+      {
+        "h": {
+          "kr": "알아 둘 규칙",
+          "en": "Rules worth knowing",
+          "cn": "需要知道的规则"
+        },
+        "items": [
+          {
+            "kr": "**P/F**: P/F 로 들은 과목은 **전공에 인정되지 않아요**. P/F 는 텀당 선택과목 1.0 CU 까지이고, 블록위크의 P/F 신청은 과목 첫날까지만 받아요. Pass 는 GPA 에서 빠지고 Fail 은 F 로 들어가요",
+            "en": "**Pass/Fail**: a course taken Pass/Fail **does not count toward a major**. You may take up to 1.0 CU of electives Pass/Fail per term, and for a block week you must choose it by day one. A Pass stays out of your GPA; a Fail counts as an F",
+            "cn": "**P/F**:以 P/F 修读的课**不计入专业**。每学期最多 1.0 CU 选修课可选 P/F,Block Week 的 P/F 只能在开课第一天之前申请。Pass 不计入 GPA,Fail 按 F 计入"
+          },
+          {
+            "kr": "**ADD 와 DROP**: 과목마다 마감이 따로 있어요(학기별 ADD/DROP 안내문과 Course Match 의 과목 설명줄). **DROP 마감 뒤에 빼면 성적표에 W** 가 남아요",
+            "en": "**ADD and DROP**: each course has its own deadlines (see the term's ADD/DROP instructions and the course line in Course Match). **Dropping after the DROP deadline leaves a W** on your transcript",
+            "cn": "**加课与退课**:每门课有各自的截止时间(见各学期的 ADD/DROP 说明和 Course Match 的课程说明)。**过了退课截止再退,成绩单上会记 W**"
+          },
+          {
+            "kr": "**전공은 선택이에요.** 전공은 코어 외 4 CU, 컨센트레이션은 3 CU 가 기본이고 세부 요건은 학과마다 달라요(<a href=\"https://mba-inside.wharton.upenn.edu/majors-2/\" target=\"_blank\" rel=\"noopener\">MBA Inside 전공 목록 ↗</a>). 전공 신청은 마지막 학기(Term 6)가 시작된 뒤, 마지막 수업 2주 전까지 해요",
+            "en": "**A major is optional.** A major takes 4 CU beyond the core and a concentration 3 CU, with details set by each department (<a href=\"https://mba-inside.wharton.upenn.edu/majors-2/\" target=\"_blank\" rel=\"noopener\">MBA Inside majors list ↗</a>). You request a major once your last term (Term 6) starts, no later than two weeks before the last day of class",
+            "cn": "**专业是可选的。**专业一般需核心课外 4 CU,方向(concentration)需 3 CU,具体要求由各系决定(<a href=\"https://mba-inside.wharton.upenn.edu/majors-2/\" target=\"_blank\" rel=\"noopener\">MBA Inside 专业列表 ↗</a>)。专业申请在最后一个学期(Term 6)开始后提交,最迟在最后一堂课两周前"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "kr": "출처: WEMBA 52 Resource Guide(7/30 판)와 Cohort Communication 공지. 개인별 이수 현황과 전공 인정은 Class Manager 에게 확인하세요",
+      "en": "Source: WEMBA 52 Resource Guide (Jul 30 edition) and Cohort Communication announcements. Check your own credit count and what counts toward your major with your class manager",
+      "cn": "来源:WEMBA 52 Resource Guide(7/30 版)和 Cohort Communication 通知。个人学分进度与专业认定请向 Class Manager 确认"
+    }
+  },
+  "blockWeekDetail": [
+    {
+      "id": "oidd6140-2026-11",
+      "title": {
+        "kr": "🧩 블록위크: OIDD 6140 Innovation (11/30–12/3), 수강자만 펼쳐 보세요",
+        "en": "🧩 Block week: OIDD 6140 Innovation (Nov 30 – Dec 3), open only if you are taking it",
+        "cn": "🧩 Block Week:OIDD 6140 Innovation(11/30–12/3),仅选课同学展开查看"
+      },
+      "sub": {
+        "kr": "Serguei Netessine 교수, 0.5 CU, SF 캠퍼스 **Room 660**, 4일 모두 대면 / **100점 만점(개인 50점, 팀 50점), 기말시험 없음** / 아래 시각은 모두 PT",
+        "en": "Prof. Serguei Netessine, 0.5 CU, SF campus **Room 660**, in person all four days / **100 points in total (50 individual, 50 team), no final exam** / all times below are PT",
+        "cn": "Serguei Netessine 教授,0.5 CU,SF 校区 **Room 660**,4 天全部现场上课 / **满分 100 分(个人 50 分,团队 50 分),没有期末考试** / 以下时间均为 PT"
+      },
+      "schedule": [
+        {
+          "day": {
+            "kr": "11/30(월)",
+            "en": "Mon Nov 30",
+            "cn": "11/30(周一)"
+          },
+          "time": "14:00–17:00",
+          "topic": {
+            "kr": "Session 1: 과목 소개, Idea Generation I (점심 12:30부터)",
+            "en": "Session 1: course intro, Idea Generation I (lunch from 12:30)",
+            "cn": "Session 1:课程介绍、Idea Generation I(午餐 12:30 起)"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/1(화)",
+            "en": "Tue Dec 1",
+            "cn": "12/1(周二)"
+          },
+          "time": "09:00–17:30",
+          "topic": {
+            "kr": "S2: Idea Generation II, Opportunity Evaluation, IdeaSpark / S3: 피치 준비, Opportunity Pitch, Customer Discovery",
+            "en": "S2: Idea Generation II, Opportunity Evaluation, IdeaSpark / S3: pitch prep, Opportunity Pitches, Customer Discovery",
+            "cn": "S2:Idea Generation II、Opportunity Evaluation、IdeaSpark / S3:路演准备、Opportunity Pitch、Customer Discovery"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/2(수)",
+            "en": "Wed Dec 2",
+            "cn": "12/2(周三)"
+          },
+          "time": "09:00–16:30",
+          "topic": {
+            "kr": "S4: Product-market fit / S5: Concept Pitch, Venture risk",
+            "en": "S4: product-market fit / S5: Concept Pitches, venture risk",
+            "cn": "S4:Product-market fit / S5:Concept Pitch、Venture risk"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/3(목)",
+            "en": "Thu Dec 3",
+            "cn": "12/3(周四)"
+          },
+          "time": "09:00–15:30",
+          "topic": {
+            "kr": "S6: Experimentation, 최종 피치 준비 / S7: Investor Pitch, 마무리",
+            "en": "S6: experimentation, final pitch prep / S7: Investor Pitches, wrap-up",
+            "cn": "S6:Experimentation、最终路演准备 / S7:Investor Pitch、总结"
+          }
+        }
+      ],
+      "scheduleNote": {
+        "kr": "12/1–3 은 오전 09:00–12:00, 오후 13:30 시작, 아침은 08:00부터 (학교 일정표 CMQ 기준)",
+        "en": "Dec 1–3: morning 09:00–12:00, afternoon starts 13:30, breakfast from 08:00 (per the school schedule, CMQ)",
+        "cn": "12/1–3:上午 09:00–12:00,下午 13:30 开始,早餐 08:00 起(依学校日程表 CMQ)"
+      },
+      "deadlines": [
+        {
+          "day": {
+            "kr": "11/30(월)",
+            "en": "Mon Nov 30",
+            "cn": "11/30(周一)"
+          },
+          "time": "09:30",
+          "name": "Read Course Policies and Grading",
+          "note": {
+            "kr": "개인, 1점 / 수업 정책을 읽고 \"I agree\" 를 글로 제출, 약 10분",
+            "en": "individual, 1 pt / read the class policies and submit \"I agree\" as text, about 10 minutes",
+            "cn": "个人,1 分 / 阅读课程政策并以文字提交 \"I agree\",约 10 分钟"
+          }
+        },
+        {
+          "day": {
+            "kr": "11/30(월)",
+            "en": "Mon Nov 30",
+            "cn": "11/30(周一)"
+          },
+          "time": "09:30",
+          "name": "Add Blogs, New Business Ideas (ungraded)",
+          "note": {
+            "kr": "무채점 2건 / 추천 블로그 구독, 사업 아이디어 미리 생각해 두기",
+            "en": "two ungraded items / follow the suggested blogs and start thinking of business ideas",
+            "cn": "两项不计分 / 订阅推荐博客,提前想一些创业点子"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/1(화)",
+            "en": "Tue Dec 1",
+            "cn": "12/1(周二)"
+          },
+          "time": "09:00",
+          "name": "Opportunity Generation I",
+          "note": {
+            "kr": "개인, 5점 / 기회 10개 이상(아이디어 트리거 5종 이상), 각각 제목과 50단어 설명, 글로 제출",
+            "en": "individual, 5 pts / at least 10 opportunities using 5 or more idea triggers, each with a title and a 50-word description, text entry",
+            "cn": "个人,5 分 / 至少 10 个机会(用到 5 种以上 idea trigger),每个写标题和 50 词说明,文字提交"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/1(화)",
+            "en": "Tue Dec 1",
+            "cn": "12/1(周二)"
+          },
+          "time": "12:00",
+          "name": "Opportunity Generation II",
+          "note": {
+            "kr": "개인, 5점 / 10개 더(누적 20개), 같은 형식",
+            "en": "individual, 5 pts / 10 more (20 in total), same format",
+            "cn": "个人,5 分 / 再写 10 个(累计 20 个),格式相同"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/1(화)",
+            "en": "Tue Dec 1",
+            "cn": "12/1(周二)"
+          },
+          "time": "12:00",
+          "name": "IdeaSpark - Submit 5 Ideas",
+          "note": {
+            "kr": "개인, 10점 / 가장 좋은 5개 이상을 IdeaSpark 에 하나씩 등록, Canvas 에만 내면 점수 없음",
+            "en": "individual, 10 pts / enter your best 5 or more into IdeaSpark, one entry each; submitting on Canvas alone earns no credit",
+            "cn": "个人,10 分 / 把最好的 5 个以上逐条录入 IdeaSpark,只在 Canvas 提交不得分"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/1(화)",
+            "en": "Tue Dec 1",
+            "cn": "12/1(周二)"
+          },
+          "time": "13:25",
+          "name": "IdeaSpark - Rate 100 Ideas",
+          "note": {
+            "kr": "개인, 9점 / 점심 시간에 100개 이상 평가(5개 넘게 냈다면 낸 개수의 20배)",
+            "en": "individual, 9 pts / rate at least 100 ideas over lunch (20 times your own count if you entered more than 5)",
+            "cn": "个人,9 分 / 午餐时间评价至少 100 个点子(若提交超过 5 个,则为提交数的 20 倍)"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/1(화)",
+            "en": "Tue Dec 1",
+            "cn": "12/1(周二)"
+          },
+          "time": "14:25",
+          "name": "Opportunity Pitch",
+          "note": {
+            "kr": "개인, 15점 / 55초 발표, 슬라이드 정확히 1장(PDF, 16:9, 이름 표기, 글자 24pt 이상), 원고 읽기 금지",
+            "en": "individual, 15 pts / 55-second pitch, exactly one slide (PDF, 16:9, your name on it, no text under 24 pt), no reading from notes",
+            "cn": "个人,15 分 / 55 秒路演,只能 1 页幻灯片(PDF,16:9,写上姓名,字号不小于 24pt),不能照稿念"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/2(수)",
+            "en": "Wed Dec 2",
+            "cn": "12/2(周三)"
+          },
+          "time": "09:00",
+          "name": "Customer Discovery",
+          "note": {
+            "kr": "각자 제출, 5점 / 질문 5개짜리 설문, 인터뷰 5건 이상(수업 중 2건, 수업 뒤 3건), 질문과 메모를 함께 업로드",
+            "en": "submitted individually, 5 pts / a 5-question questionnaire and at least 5 interviews (2 in class, 3 after), upload questions and notes together",
+            "cn": "各自提交,5 分 / 5 个问题的问卷,至少 5 次访谈(课上 2 次,课后 3 次),问题和记录一起上传"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/2(수)",
+            "en": "Wed Dec 2",
+            "cn": "12/2(周三)"
+          },
+          "time": "10:30",
+          "name": "Value Proposition Canvas",
+          "note": {
+            "kr": "2인 팀, 5점 / PDF",
+            "en": "team of two, 5 pts / PDF",
+            "cn": "2 人团队,5 分 / PDF"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/2(수)",
+            "en": "Wed Dec 2",
+            "cn": "12/2(周三)"
+          },
+          "time": "12:00",
+          "name": "Business Model Canvas",
+          "note": {
+            "kr": "2인 팀, 5점 / PDF",
+            "en": "team of two, 5 pts / PDF",
+            "cn": "2 人团队,5 分 / PDF"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/2(수)",
+            "en": "Wed Dec 2",
+            "cn": "12/2(周三)"
+          },
+          "time": "13:25",
+          "name": "Concept Pitch",
+          "note": {
+            "kr": "2인 팀, 15점 / 최대 120초, 팀에서 한 명만 제출, 원고 읽기 금지",
+            "en": "team of two, 15 pts / 120 seconds at most, only one teammate submits, no reading from notes",
+            "cn": "2 人团队,15 分 / 最长 120 秒,团队只需一人提交,不能照稿念"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/3(목)",
+            "en": "Thu Dec 3",
+            "cn": "12/3(周四)"
+          },
+          "time": "09:00",
+          "name": "Risk Mitigation Strategies Test Card",
+          "note": {
+            "kr": "최종 팀, 5점 / 다음에 해 볼 실험 1개",
+            "en": "final team, 5 pts / one experiment you would run next",
+            "cn": "最终团队,5 分 / 下一步要做的 1 个实验"
+          }
+        },
+        {
+          "day": {
+            "kr": "12/3(목)",
+            "en": "Thu Dec 3",
+            "cn": "12/3(周四)"
+          },
+          "time": "13:25",
+          "name": "Investor Pitch",
+          "note": {
+            "kr": "최종 팀, 20점 / 정확히 4분, 프로토타입 포함, PDF(영상이 있으면 PPT 에 넣어서)",
+            "en": "final team, 20 pts / exactly 4 minutes, with a prototype, PDF (PowerPoint with embedded video if you have any)",
+            "cn": "最终团队,20 分 / 正好 4 分钟,含原型,PDF(有视频则嵌入 PPT)"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "kr": "**4일 모두 대면 출석 필수**, 지정 좌석 없음. Penn ID, 랜야드, 이름판을 챙기세요 / 아침(12/1–3), 점심, 커피는 캠퍼스에서 제공 / 결석은 어드바이저의 확인(수업 정책 표현)이 있어야 인정돼요",
+          "en": "**In-person attendance is required on all four days**; no assigned seats. Bring your Penn ID, lanyard and name tent / breakfast (Dec 1–3), lunch and coffee are provided on campus / absences are excused only with a note from your advisor (as the course policy puts it)",
+          "cn": "**4 天都必须现场出席**,不指定座位。请带 Penn ID、挂绳和姓名牌 / 早餐(12/1–3)、午餐和咖啡由校区提供 / 缺课需有 advisor 的说明(课程政策原文)才算请假"
+        },
+        {
+          "kr": "**필수 리딩 없음.** Canvas 의 Fun Readings 는 선택이고, 모듈(Day 1–4)을 한 번 훑어보면 충분해요",
+          "en": "**No required readings.** The Fun Readings on Canvas are optional; skimming the modules (Day 1–4) is enough",
+          "cn": "**没有必读材料。**Canvas 上的 Fun Readings 为选读,浏览一遍模块(Day 1–4)即可"
+        },
+        {
+          "kr": "**공지는 Canvas 로만** 와요(환영 공지만 메일로도 왔어요). Canvas 알림을 실시간으로 켜 두세요",
+          "en": "**Announcements come through Canvas only** (just the welcome note was also emailed). Turn on real-time Canvas notifications",
+          "cn": "**通知只通过 Canvas 发布**(只有欢迎通知同时发了邮件)。请打开 Canvas 实时提醒"
+        },
+        {
+          "kr": "**P/F 전환과 DROP 마감: 12/1(화) 09:00 PT.** P/F 로 들으면 전공 인정이 안 되고, ADD 마감(11/27) 뒤의 드랍은 W 로 남아요",
+          "en": "**Pass/Fail and DROP deadline: Tue Dec 1, 09:00 PT.** Pass/Fail does not count toward a major, and a drop after the ADD deadline (Nov 27) shows as a W",
+          "cn": "**P/F 转换与退课截止:12/1(周二)09:00 PT。**P/F 不计入专业,加课截止(11/27)之后退课会记 W"
+        },
+        {
+          "kr": "마감이 **수업 시작 전(09:00)과 점심 직후(13:25)** 에 몰려 있어요. 전날 저녁에 다음 날 아침 과제를 미리 확인하세요 / **1분만 늦어도 0점**이고, 부분 점수와 보충 과제가 없어요(수업 정책)",
+          "en": "Deadlines cluster **before class (09:00) and right after lunch (13:25)**. Check the next morning's assignment the evening before / **even one minute late is a 0**, with no partial credit and no make-up work (course policy)",
+          "cn": "截止时间集中在**上课前(09:00)和午饭后(13:25)**。请在前一晚先看第二天早上的作业 / **迟交 1 分钟也是 0 分**,没有部分得分,也不能补交(课程政策)"
+        },
+        {
+          "kr": "**채점**: Canvas 과제 점수를 그대로 더한 100점이에요. 개인 50점(11/30–12/2 오전), 2인 팀 25점(12/2), 최종 팀 25점(12/3). 발표는 동기와 교수가 함께 채점하고, 기말시험은 없어요 / 🟡 정책 문서에 결석하면 세션마다 몇 점을 잃는다고 적혀 있는데, 출석 점수는 Canvas 과제 목록에 따로 보이지 않아요. 자세한 기준은 Canvas ▸ Files ▸ Syllabus and Grading 의 `Detailed Assignment List and Grading Dec 2026.pdf` 를 보세요",
+          "en": "**Grading**: a simple sum of the Canvas assignment points, 100 in total. Individual 50 (Nov 30 to the morning of Dec 2), team of two 25 (Dec 2), final team 25 (Dec 3). Pitches are graded by classmates and the professor, and there is no final exam / 🟡 the policy page says a missed session costs a few points, but attendance points do not appear in the Canvas assignment list. For the details see `Detailed Assignment List and Grading Dec 2026.pdf` under Canvas ▸ Files ▸ Syllabus and Grading",
+          "cn": "**评分**:Canvas 各项作业分数直接相加,共 100 分。个人 50 分(11/30 至 12/2 上午),2 人团队 25 分(12/2),最终团队 25 分(12/3)。路演由同学和教授共同评分,没有期末考试 / 🟡 政策页写着缺一节课会扣几分,但出勤分没有单独出现在 Canvas 作业列表里。详细标准见 Canvas ▸ Files ▸ Syllabus and Grading 的 `Detailed Assignment List and Grading Dec 2026.pdf`"
+        },
+        {
+          "kr": "**팀 편성은 수업 중에 해요(미리 짜 올 필요 없음).** 처음에는 개인 → 12/1 Opportunity Pitch 뒤 투표로 상위 약 30개 아이디어를 고르고, 그 자리에서 **2인 팀**을 만들어요 → 12/2 Concept Pitch 뒤 평가가 높은 컨셉을 중심으로 **4인 팀**으로 다시 모여요. 내 아이디어가 떨어지면 남은 팀에 합류하고, 팀이 된 뒤에는 어떤 아이디어로 바꿔도 돼요 / Canvas 그룹 틀(Initial Team 27개, Final Team 14개)은 만들어져 있고 11/29 기준 배정은 비어 있어요",
+          "en": "**Teams form during class (no need to arrive with one).** You start solo → after the Dec 1 Opportunity Pitch the class votes, about 30 ideas move on, and you pair up into **teams of two** right there → after the Dec 2 Concept Pitch you regroup into **teams of four** around the top-rated concepts. If your idea is cut you join a surviving team, and once you are a team you may switch to any idea / the Canvas group shells exist (27 Initial Teams, 14 Final Teams) and were still empty as of Nov 29",
+          "cn": "**分组在课上进行(不用提前组队)。**一开始是个人 → 12/1 Opportunity Pitch 之后全班投票,选出约 30 个点子,当场组成 **2 人团队** → 12/2 Concept Pitch 之后围绕评分高的概念重新组成 **4 人团队**。自己的点子被淘汰就加入留下来的团队,组队后可以换成任何点子 / Canvas 的分组框架已建好(Initial Team 27 个,Final Team 14 个),截至 11/29 尚未分配成员"
+        },
+        {
+          "kr": "**블록위크 뒤 마감은 없어요.** Canvas 의 마지막 마감은 12/3 13:25 Investor Pitch 예요(11/29 확인) / 점수 오류는 게시 뒤 72시간 안에 TA 에게 알리고, 이의 제기는 마지막 수업 1주 뒤에 끝나요",
+          "en": "**Nothing is due after block week.** The last deadline on Canvas is the Investor Pitch on Dec 3 at 13:25 (checked Nov 29) / report a grading error to the TA within 72 hours of posting; disputes close one week after the last class",
+          "cn": "**Block Week 结束后没有截止事项。**Canvas 上最后一项是 12/3 13:25 的 Investor Pitch(11/29 核对)/ 分数有误请在公布后 72 小时内告知 TA,异议在最后一堂课一周后截止"
+        },
+        {
+          "kr": "**교실 규칙**: 노트북과 휴대폰은 교수가 쓰라고 할 때만 꺼내요. 이름판을 쓰고, 강의실은 휴대폰 신호가 약하니 Wi-Fi 를 미리 연결해 두세요. 수업 첫 몇 분에 출석 확인이 있을 수 있으니 정시에, 발표가 있는 날은 조금 일찍 오세요 / AI 도구는 어떤 용도로든 자유롭게 써도 돼요",
+          "en": "**Classroom rules**: laptops and phones stay away unless the professor asks for them. Use your name card, and connect to Wi-Fi in advance because mobile signal in the room is weak. Attention checks can happen in the first few minutes, so be on time, and come a little early on pitch days / AI tools are allowed for any purpose",
+          "cn": "**课堂规则**:笔记本和手机只有教授要求时才拿出来。请用名牌;教室手机信号弱,请提前连好 Wi-Fi。开课头几分钟可能点名,请准时到,有路演的日子请早一点到 / AI 工具可以自由使用,不限用途"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "kr": "OIDD 6140 Canvas 홈 ↗",
+            "en": "OIDD 6140 Canvas home ↗",
+            "cn": "OIDD 6140 Canvas 首页 ↗"
+          },
+          "url": "https://canvas.upenn.edu/courses/1963666"
+        }
+      ],
+      "asOf": {
+        "kr": "Canvas 의 과제 14개, 모듈, 공지, 그룹, 파일 목록을 11/29 오전(PT)에 확인했어요. 수업 시간은 학교 일정표(CMQ) 기준이고, 그 뒤 바뀐 것은 Canvas 가 우선이에요",
+        "en": "Checked against Canvas (all 14 assignments, modules, announcements, groups and the file list) on the morning of Nov 29 PT. Class hours follow the school schedule (CMQ); if anything has changed since, Canvas wins",
+        "cn": "已于 11/29 上午(PT)核对 Canvas 的 14 项作业、模块、通知、分组和文件列表。上课时间以学校日程表(CMQ)为准,此后如有变动以 Canvas 为准"
+      }
+    }
+  ],
   "schedule": {
     "notes": {
       "kr": "🕒 출처: 학교 시간표 `52SF Weekend Schedule_04Dec26-05Dec26_v2.pdf`(Canvas Cohort Communication ▸ Files ▸ Weekend Schedules, 11/24 게시). 바뀌면 학교 시간표가 기준이에요 / 📍 금요일은 두 섹션이 종일 함께(Room 660, FNCE 기말만 성 기준 강의실), 토요일만 섹션별이고 게스트 세션(12:00–1:20, Room 660)은 함께 / 🏦 Fed Challenge 는 각 섹션의 FNCE 세션 안에서 진행하고 팀별 시각은 FNCE Canvas 홈의 배정표로 확인하세요. 다른 섹션 세션에 배정된 팀은 그 세션에서 발표하고 그날 MKTG 도 그 섹션과 함께 들어요 / 🏨 Hyatt Regency SF (5 Embarcadero Ctr), 스터디룸 Board Rooms A, B, C 금 17:00–23:00, Wharton Pub 금 20:30–23:30(Hyatt Eclipse Bar)",
