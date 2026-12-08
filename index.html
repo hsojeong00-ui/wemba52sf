@@ -1240,10 +1240,16 @@ const TYPE_COLOR = {
 
 let lang = localStorage.getItem("wemba_lang") || "en";
 
-/* ---------- date helpers (PT = UTC-7 in summer) ---------- */
-const PT_OFFSET = "-07:00";
+/* ---------- date helpers (PT: UTC-7 during US daylight time, UTC-8 otherwise) ---------- */
+function ptOffsetFor(s){ // s starts with "YYYY-MM-DD"; US DST = 2nd Sunday of March to 1st Sunday of November
+  const y=+s.slice(0,4), m=+s.slice(5,7), d=+s.slice(8,10);
+  const nthSunday=(mon,n)=>{ const first=new Date(Date.UTC(y,mon-1,1)).getUTCDay(); return 1+((7-first)%7)+(n-1)*7; };
+  const key=m*100+d, start=300+nthSunday(3,2), end=1100+nthSunday(11,1);
+  return (key>=start && key<end) ? "-07:00" : "-08:00";
+}
 function toDate(s){ // "YYYY-MM-DD" or "YYYY-MM-DDTHH:mm" -> Date (PT-anchored)
   const hasTime = s.includes("T");
+  const PT_OFFSET = ptOffsetFor(s);
   const iso = hasTime ? `${s}:00${PT_OFFSET}` : `${s}T23:59:00${PT_OFFSET}`;
   return { d:new Date(iso), allDay:!hasTime };
 }
