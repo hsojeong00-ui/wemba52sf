@@ -15,7 +15,7 @@
 const DATA = {
   "meta": {
     "cohort": "WEMBA 52",
-    "lastUpdated": "2026-12-12",
+    "lastUpdated": "2026-12-13",
     "author": "Sally",
     "tzLabel": "PT",
     "cheerOverride": {
@@ -161,9 +161,9 @@ const DATA = {
           {
             "icon": "💻",
             "text": {
-              "kr": "**Respondus LockDown 점검**: 연습 퀴즈(1점)는 12/12(토) 20:59 PT 마감이에요. 마감 뒤에는 시험 전에 내 노트북에서 LockDown 이 열리는지, 충전기와 함께 미리 확인하세요",
-              "en": "**Respondus LockDown check**: the practice quiz (1 pt) is due Sat Dec 12, 8:59 PM PT. After it closes, still make sure ahead of the exam that LockDown opens on your laptop, and bring the charger",
-              "cn": "**Respondus LockDown 测试**:练习测验(1 分)12/12(周六)20:59 PT 截止。截止后也请在考试前确认 LockDown 能在自己的电脑上打开,并带上充电器"
+              "kr": "**Respondus LockDown 점검**: 연습 퀴즈(1점)의 마감 시각(12/12 토 20:59 PT)은 지났어요. 그래도 시험 전에 내 노트북에서 LockDown 이 열리는지, 충전기와 함께 미리 확인하세요",
+              "en": "**Respondus LockDown check**: the due time of the practice quiz (1 pt), Sat Dec 12, 8:59 PM PT, has passed. Still make sure ahead of the exam that LockDown opens on your laptop, and bring the charger",
+              "cn": "**Respondus LockDown 测试**:练习测验(1 分)的截止时间(12/12 周六 20:59 PT)已过。考前仍请确认 LockDown 能在自己的电脑上打开,并带上充电器"
             }
           },
           {
@@ -236,9 +236,9 @@ const DATA = {
         "course": "WEMBA",
         "color": "#8a7460",
         "when": {
-          "kr": "시험 당일 준비와 행정, 12/12 → 2027-01-05",
-          "en": "Exam-day prep and admin, Dec 12 → Jan 5, 2027",
-          "cn": "考试当天准备与行政,12/12 → 2027-01-05"
+          "kr": "시험 당일 준비와 행정, 12/13 → 2027-01-05",
+          "en": "Exam-day prep and admin, Dec 13 → Jan 5, 2027",
+          "cn": "考试当天准备与行政,12/13 → 2027-01-05"
         },
         "badge": {
           "kr": "안내",
@@ -257,9 +257,9 @@ const DATA = {
           {
             "icon": "🖨",
             "text": {
-              "kr": "**SF 대형 프린터는 12/12(토)까지만** 쓸 수 있어요. 치트시트와 슬라이드는 미리 인쇄(PaperCut 에 미리 올려 두기)",
-              "en": "**The large SF printers work only through Sat Dec 12.** Print cheat sheets and slides early (load them into PaperCut ahead of time)",
-              "cn": "**SF 大型打印机只能用到 12/12(周六)。** 小抄和幻灯片请提前打印(先上传到 PaperCut)"
+              "kr": "**SF 대형 프린터는 12/12(토)로 사용이 끝났어요**(11/24 공지). 치트시트와 슬라이드는 다른 곳에서 인쇄하세요. 캠퍼스에는 Dining Room 과 Front Desk 에 소형 프린터 몇 대만 있어요(USB 연결, 대량 인쇄는 어려워요)",
+              "en": "**The large SF printers were available only through Sat Dec 12** (Nov 24 announcement). Print cheat sheets and slides elsewhere; the campus has only a few desktop printers in the Dining Room and at the Front Desk (USB, not suited to large print jobs)",
+              "cn": "**SF 大型打印机只能用到 12/12(周六),现已停用**(11/24 通知)。小抄和幻灯片请在别处打印;校内只有 Dining Room 和 Front Desk 的几台小型打印机(USB 连接,不适合大量打印)"
             }
           },
           {
@@ -300,6 +300,21 @@ const DATA = {
   },
   "notice": null,
   "changelog": [
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "kr": "🧹 **지난 항목 정리**: 마감 목록에서 12/12(토) 20:59 MKTG 연습 퀴즈와 12/12 SF 대형 프린터 항목을 내렸고, 마감이 지난 OIDD 6140 블록위크 수강자용 접이식 블록(과목 평가 안내)과 상단 바로가기 버튼도 내렸어요 / 준비 칸, 자료 맵, 일정표 안내에 남아 있던 연습 퀴즈와 프린터 문구는 지난 일로 고쳤어요(대형 프린터는 12/12 에 종료)",
+          "en": "🧹 **Past items cleared**: removed the Dec 12 (Sat) 8:59 PM MKTG practice quiz and the Dec 12 large SF printer items from the deadline list, and removed the OIDD 6140 block week collapsible block (course evaluation notice, past due) with its shortcut button at the top / the practice quiz and printer wording left in the prep section, the Canvas map and the timetable notes now reads as past (the large printers ended on Dec 12)",
+          "cn": "🧹 **清理过期事项**:已从截止列表撤下 12/12(周六)20:59 的 MKTG 练习测验和 12/12 的 SF 大型打印机事项,并撤下已过期的 OIDD 6140 Block Week 选课同学折叠区(课程评价提示)及顶部快捷按钮 / 准备区、资料地图和课表说明里留下的练习测验与打印机文字已改成过去式(大型打印机 12/12 已停用)"
+        },
+        {
+          "kr": "🟡 **아직 확인 중**: STAT 계산기 허용 여부, STAT 시험 길이(시간표 3시간 대 안내 2시간), MKTG Canvas 창(9:30–12:30)과 수업 시간(10:00–12:00)의 관계, 성이 Q, R 로 시작할 때의 강의실, MKTG Session 9, 10, 11 슬라이드(12/12 현재 Files 에 없음), 봄 블록위크 Add/Drop 이 실제로 열렸는지",
+          "en": "🟡 **Still being confirmed**: whether calculators are allowed on the STAT final, the STAT exam length (3-hour slot on the schedule vs 2 hours in the announcement), how the MKTG Canvas window (9:30–12:30) relates to the class time (10:00–12:00), the room for last names starting with Q or R, the MKTG Session 9, 10 and 11 slides (not in Files as of Dec 12), and whether the spring block week Add/Drop actually opened",
+          "cn": "🟡 **仍在确认**:STAT 期末是否允许计算器、STAT 考试时长(课表 3 小时对说明 2 小时)、MKTG Canvas 时间窗(9:30–12:30)与上课时间(10:00–12:00)的关系、姓氏以 Q、R 开头的教室、MKTG Session 9、10、11 的幻灯片(12/12 时 Files 里还没有),以及春季 Block Week Add/Drop 是否真的已开放"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "items": [
@@ -1072,23 +1087,6 @@ const DATA = {
       "new": true
     },
     {
-      "date": "2026-12-12T20:59",
-      "type": "quiz",
-      "course": "MKTG",
-      "hard": false,
-      "title": {
-        "kr": "MKTG 6110 Practice Quiz (Respondus LockDown 점검, 1점)",
-        "en": "MKTG 6110 Practice Quiz (Respondus LockDown check, 1 pt)",
-        "cn": "MKTG 6110 Practice Quiz(Respondus LockDown 测试,1 分)"
-      },
-      "detail": {
-        "kr": "Canvas ▸ Assignments, **12/12(토) 20:59 PT** 마감(Canvas 의 11:59 PM ET), 12/19 기말 전에 내 노트북에서 Respondus 가 되는지 미리 확인하는 연습 / 교수도 12/12 까지 해 보라고 다시 안내했어요(12/6 공지) / 이전에 09:00 으로 적었던 마감 시각은 Canvas 값(12/13 04:59 UTC)에 맞춰 20:59 로 정정했어요",
-        "en": "Canvas ▸ Assignments, due **Sat Dec 12, 8:59 PM PT** (11:59 PM ET in Canvas); a practice run to check that Respondus works on your laptop before the Dec 19 final / the professor reminded everyone to do it by Dec 12 (announcement, Dec 6) / the due time was earlier listed as 9:00 AM; it is corrected to 8:59 PM to match the Canvas value (Dec 13, 04:59 UTC)",
-        "cn": "Canvas ▸ Assignments,**12/12(周六)20:59 PT** 截止(Canvas 显示 11:59 PM ET),在 12/19 期末前先确认 Respondus 能在自己的电脑上运行 / 教授也再次提醒在 12/12 前完成(12/6 公告)/ 截止时间之前写的是 09:00,现已按 Canvas 的值(12/13 04:59 UTC)更正为 20:59"
-      },
-      "new": true
-    },
-    {
       "date": "2026-12-19T09:30",
       "type": "exam",
       "course": "MKTG",
@@ -1099,27 +1097,11 @@ const DATA = {
         "cn": "MKTG 6110 期末考试(35%,10:00–12:00,Canvas 时间窗 9:30–12:30)"
       },
       "detail": {
-        "kr": "**12/19(토) 10:00–12:00**(학교 시간표), 강의실은 **성 기준 A–P Room 660, S–Z Room 612** / **Canvas 시험은 9:30 PT 열림, 12:30 마감, 12:45 닫힘**(12/12 Canvas 확인, 이전에 적은 9:30–11:30 과 11:45 는 정정) / 🟡 수업 시간과 Canvas 창의 관계, 즉 몇 시부터 2시간을 쓰는지는 확인 필요 / 🟡 성이 Q, R 로 시작하면 강의실이 시간표에 없어요 / 앞서 9:00–9:45 Session 11 디브리프(Room 660, 두 섹션 함께) / **객관식 10문항 + 한 단락 서술형 8문항**, 2시간, 대면 감독, **노트북 Respondus LockDown**(미리 설치, 12/12 20:59 마감 연습 퀴즈로 점검), **노트 1장 양면**, 개인 응시 / 계산 문제는 **incremental break-even 한 유형**, 논문과 케이스의 세부 사실은 묻지 않아요(12/5 수업에서 안내) / **예시 문항과 답**: Canvas Files 의 `Exam Example Questions +Answers_2026.pptx`(12/6) / ⚠️ 같은 날 STAT 기말(13:00)",
-        "en": "**Sat Dec 19, 10:00 AM–12:00 PM** (school schedule), room **by last name: A–P Room 660, S–Z Room 612** / **the Canvas exam opens at 9:30 AM PT, is due at 12:30 PM and closes at 12:45 PM** (checked in Canvas on Dec 12; this corrects the earlier 9:30–11:30 and 11:45) / 🟡 how the class time and the Canvas window fit together, i.e. when your 2 hours start, needs to be confirmed / 🟡 the schedule lists no room for last names starting with Q or R / before it, the Session 11 debrief runs 9:00–9:45 AM (Room 660, both sections together) / **10 multiple-choice questions + 8 one-paragraph short answers**, 2 hours, proctored in person, **Respondus LockDown on your laptop** (install it beforehand; the practice quiz due Dec 12, 8:59 PM is the check), **one page of notes, both sides**, individual work / only **one type of calculation question: incremental break-even**; no questions on the details of research papers or cases (announced in class on Dec 5) / **sample questions with answers**: `Exam Example Questions +Answers_2026.pptx` in Canvas Files (Dec 6) / ⚠️ the STAT final is the same day (1:00 PM)",
-        "cn": "**12/19(周六)10:00–12:00**(学校课表),教室**按姓氏分:A–P Room 660,S–Z Room 612** / **Canvas 考试 9:30 PT 开放,12:30 截止,12:45 关闭**(12/12 在 Canvas 确认,更正之前写的 9:30–11:30 和 11:45)/ 🟡 上课时间与 Canvas 时间窗如何衔接,即 2 小时从几点算起,待确认 / 🟡 姓氏以 Q、R 开头的教室课表上没有写 / 之前 9:00–9:45 有 Session 11 总结课(Room 660,两个班一起)/ **10 道选择题 + 8 道一段话的简答题**,2 小时,现场监考,**笔记本电脑 Respondus LockDown**(提前安装,用 12/12 20:59 截止的练习测验测试),**笔记 1 页,可双面**,独立作答 / 计算题只有 **incremental break-even 一种题型**,不考论文和案例的细节(12/5 课上说明)/ **样题和答案**:Canvas Files 的 `Exam Example Questions +Answers_2026.pptx`(12/6)/ ⚠️ 同一天有 STAT 期末(13:00)"
+        "kr": "**12/19(토) 10:00–12:00**(학교 시간표), 강의실은 **성 기준 A–P Room 660, S–Z Room 612** / **Canvas 시험은 9:30 PT 열림, 12:30 마감, 12:45 닫힘**(12/12 Canvas 확인, 이전에 적은 9:30–11:30 과 11:45 는 정정) / 🟡 수업 시간과 Canvas 창의 관계, 즉 몇 시부터 2시간을 쓰는지는 확인 필요 / 🟡 성이 Q, R 로 시작하면 강의실이 시간표에 없어요 / 앞서 9:00–9:45 Session 11 디브리프(Room 660, 두 섹션 함께) / **객관식 10문항 + 한 단락 서술형 8문항**, 2시간, 대면 감독, **노트북 Respondus LockDown**(미리 설치, 점검용 연습 퀴즈는 12/12 20:59 에 마감), **노트 1장 양면**, 개인 응시 / 계산 문제는 **incremental break-even 한 유형**, 논문과 케이스의 세부 사실은 묻지 않아요(12/5 수업에서 안내) / **예시 문항과 답**: Canvas Files 의 `Exam Example Questions +Answers_2026.pptx`(12/6) / ⚠️ 같은 날 STAT 기말(13:00)",
+        "en": "**Sat Dec 19, 10:00 AM–12:00 PM** (school schedule), room **by last name: A–P Room 660, S–Z Room 612** / **the Canvas exam opens at 9:30 AM PT, is due at 12:30 PM and closes at 12:45 PM** (checked in Canvas on Dec 12; this corrects the earlier 9:30–11:30 and 11:45) / 🟡 how the class time and the Canvas window fit together, i.e. when your 2 hours start, needs to be confirmed / 🟡 the schedule lists no room for last names starting with Q or R / before it, the Session 11 debrief runs 9:00–9:45 AM (Room 660, both sections together) / **10 multiple-choice questions + 8 one-paragraph short answers**, 2 hours, proctored in person, **Respondus LockDown on your laptop** (install it beforehand; the practice quiz for checking it was due Dec 12, 8:59 PM), **one page of notes, both sides**, individual work / only **one type of calculation question: incremental break-even**; no questions on the details of research papers or cases (announced in class on Dec 5) / **sample questions with answers**: `Exam Example Questions +Answers_2026.pptx` in Canvas Files (Dec 6) / ⚠️ the STAT final is the same day (1:00 PM)",
+        "cn": "**12/19(周六)10:00–12:00**(学校课表),教室**按姓氏分:A–P Room 660,S–Z Room 612** / **Canvas 考试 9:30 PT 开放,12:30 截止,12:45 关闭**(12/12 在 Canvas 确认,更正之前写的 9:30–11:30 和 11:45)/ 🟡 上课时间与 Canvas 时间窗如何衔接,即 2 小时从几点算起,待确认 / 🟡 姓氏以 Q、R 开头的教室课表上没有写 / 之前 9:00–9:45 有 Session 11 总结课(Room 660,两个班一起)/ **10 道选择题 + 8 道一段话的简答题**,2 小时,现场监考,**笔记本电脑 Respondus LockDown**(提前安装;用于测试的练习测验截止时间是 12/12 20:59,已过),**笔记 1 页,可双面**,独立作答 / 计算题只有 **incremental break-even 一种题型**,不考论文和案例的细节(12/5 课上说明)/ **样题和答案**:Canvas Files 的 `Exam Example Questions +Answers_2026.pptx`(12/6)/ ⚠️ 同一天有 STAT 期末(13:00)"
       },
       "new": true
-    },
-    {
-      "date": "2026-12-12",
-      "type": "milestone",
-      "course": "WEMBA",
-      "hard": false,
-      "title": {
-        "kr": "🖨 SF 캠퍼스 대형 프린터, 12/12(토)까지만 사용 가능",
-        "en": "🖨 Large printers at Wharton SF available only through Sat Dec 12",
-        "cn": "🖨 SF 校区大型打印机只能用到 12/12(周六)"
-      },
-      "detail": {
-        "kr": "캠퍼스 이전 준비로 **12/12(토) 이후에는 Wharton SF 의 대형 프린터를 쓸 수 없어요**(Cohort Communication 공지 11/24) / 인쇄할 것은 미리 끝내고, **PaperCut 에 문서를 미리 올려 두면** 빠릅니다 / 12/12 뒤에는 가능하면 다른 곳에서 인쇄, 캠퍼스에는 Dining Room 과 Front Desk 의 소형 프린터 몇 대만(USB 연결, 분당 몇 장이라 대량 인쇄 불가) / 12/18–19 주말의 시험 노트와 슬라이드 인쇄는 미리 해 두세요",
-        "en": "Because of the upcoming move, **the large printers at Wharton San Francisco will not be available after Sat Dec 12** (Cohort Communication announcement, Nov 24) / finish print jobs in advance; it is fastest if you **load your documents into PaperCut beforehand** / after Dec 12, print elsewhere if you can; on campus there will be only a few desktop printers in the Dining Room and at the Front Desk (USB, a few pages a minute, no large jobs) / print exam note sheets and slides for the Dec 18–19 weekend ahead of time",
-        "cn": "因校区即将搬迁,**12/12(周六)之后 Wharton SF 的大型打印机不能使用**(Cohort Communication 公告 11/24) / 要打印的请提前完成,**提前把文件上传到 PaperCut** 会更快 / 12/12 之后尽量在别处打印,校内只有 Dining Room 和 Front Desk 的几台小型打印机(USB 连接,每分钟几页,无法大量打印) / 12/18–19 周末的考试笔记和幻灯片请提前打印"
-      }
     },
     {
       "date": "2026-12-19T16:00",
@@ -1452,9 +1434,9 @@ const DATA = {
           "cn": "🎮 **Pivot or Perish 模拟**:评分为按 'Market Value' 计的成绩 10% + 小组文章(Simulation Debrief)25% / **8 轮决策 12/17(周四)20:59 PT 截止**(Canvas 显示,教授公告写的是 \"11:59 PM\"),每组由 1 人负责提交 / **Simulation Debrief 文章确认延期到 12/22(周二)20:59 PT**(教授 12/6 公告),少于 2,500 词 / 12/19 的总结课(9:00–9:45)上排名靠前的小组逐轮讲解策略 / Files:`Student Guide to Pivot or Perish_Updated.pdf`、`Simulation Write up .docx` / 背景阅读(选读):Barbara Kahn, The Shopping Revolution"
         },
         {
-          "kr": "📝 **기말(35%) 12/19(토) 10:00–12:00**(학교 시간표), 강의실 **성 기준 A–P Room 660, S–Z Room 612**: **객관식 10문항 + 한 단락 서술형 8문항**, 2시간, 대면 감독, **내 노트북으로 Respondus LockDown**(미리 설치, 12/12 20:59 마감 연습 퀴즈로 점검), **노트 1장 양면**, 개인 응시 / **Canvas 시험은 9:30 열림, 12:30 마감, 12:45 닫힘**(12/12 Canvas 확인) / 계산 문제는 **incremental break-even 한 유형**, 논문과 케이스의 세부 사실은 묻지 않아요(12/5 수업에서 안내) / **예시 문항과 답**: Files 의 `Exam Example Questions +Answers_2026.pptx`(12/6) / 🟡 수업 시간(10:00–12:00)과 Canvas 창(9:30–12:30)의 관계는 확인 필요 / 🟡 성이 Q, R 로 시작하면 강의실이 시간표에 없어요 / 같은 날 STAT 기말(13:00) / 성적 이의는 성적 게시 후 1주 안에만(전체 재채점이라 점수가 오를 수도, 내릴 수도)",
-          "en": "📝 **Final exam (35%), Sat Dec 19, 10:00 AM–12:00 PM** (school schedule), room **by last name: A–P Room 660, S–Z Room 612**: **10 multiple-choice questions + 8 one-paragraph short answers**, 2 hours, proctored in person, **on your own laptop with Respondus LockDown** (install it beforehand; the practice quiz due Dec 12, 8:59 PM is the check), **one page of notes, both sides**, individual work / **the Canvas exam opens at 9:30, is due at 12:30 and closes at 12:45** (checked in Canvas on Dec 12) / only **one type of calculation question: incremental break-even**; no questions on the details of research papers or cases (announced in class on Dec 5) / **sample questions with answers**: `Exam Example Questions +Answers_2026.pptx` in Files (Dec 6) / 🟡 how the class time (10:00–12:00) and the Canvas window (9:30–12:30) fit together needs to be confirmed / 🟡 the schedule lists no room for last names starting with Q or R / the STAT final is the same day (1:00 PM) / grade disputes only within one week of posting, and the whole item is regraded, so the score can go up or down",
-          "cn": "📝 **期末(35%)12/19(周六)10:00–12:00**(学校课表),教室**按姓氏分:A–P Room 660,S–Z Room 612**:**10 道选择题 + 8 道一段话的简答题**,2 小时,现场监考,**用自己的笔记本电脑运行 Respondus LockDown**(提前安装,用 12/12 20:59 截止的练习测验测试),**笔记 1 页,可双面**,独立作答 / **Canvas 考试 9:30 开放,12:30 截止,12:45 关闭**(12/12 在 Canvas 确认)/ 计算题只有 **incremental break-even 一种题型**,不考论文和案例的细节(12/5 课上说明)/ **样题和答案**:Files 的 `Exam Example Questions +Answers_2026.pptx`(12/6)/ 🟡 上课时间(10:00–12:00)与 Canvas 时间窗(9:30–12:30)如何衔接待确认 / 🟡 姓氏以 Q、R 开头的教室课表上没有写 / 同一天有 STAT 期末(13:00)/ 成绩申诉须在公布后一周内提出,整份重新评分,分数可能升也可能降",
+          "kr": "📝 **기말(35%) 12/19(토) 10:00–12:00**(학교 시간표), 강의실 **성 기준 A–P Room 660, S–Z Room 612**: **객관식 10문항 + 한 단락 서술형 8문항**, 2시간, 대면 감독, **내 노트북으로 Respondus LockDown**(미리 설치, 점검용 연습 퀴즈는 12/12 20:59 에 마감), **노트 1장 양면**, 개인 응시 / **Canvas 시험은 9:30 열림, 12:30 마감, 12:45 닫힘**(12/12 Canvas 확인) / 계산 문제는 **incremental break-even 한 유형**, 논문과 케이스의 세부 사실은 묻지 않아요(12/5 수업에서 안내) / **예시 문항과 답**: Files 의 `Exam Example Questions +Answers_2026.pptx`(12/6) / 🟡 수업 시간(10:00–12:00)과 Canvas 창(9:30–12:30)의 관계는 확인 필요 / 🟡 성이 Q, R 로 시작하면 강의실이 시간표에 없어요 / 같은 날 STAT 기말(13:00) / 성적 이의는 성적 게시 후 1주 안에만(전체 재채점이라 점수가 오를 수도, 내릴 수도)",
+          "en": "📝 **Final exam (35%), Sat Dec 19, 10:00 AM–12:00 PM** (school schedule), room **by last name: A–P Room 660, S–Z Room 612**: **10 multiple-choice questions + 8 one-paragraph short answers**, 2 hours, proctored in person, **on your own laptop with Respondus LockDown** (install it beforehand; the practice quiz for checking it was due Dec 12, 8:59 PM), **one page of notes, both sides**, individual work / **the Canvas exam opens at 9:30, is due at 12:30 and closes at 12:45** (checked in Canvas on Dec 12) / only **one type of calculation question: incremental break-even**; no questions on the details of research papers or cases (announced in class on Dec 5) / **sample questions with answers**: `Exam Example Questions +Answers_2026.pptx` in Files (Dec 6) / 🟡 how the class time (10:00–12:00) and the Canvas window (9:30–12:30) fit together needs to be confirmed / 🟡 the schedule lists no room for last names starting with Q or R / the STAT final is the same day (1:00 PM) / grade disputes only within one week of posting, and the whole item is regraded, so the score can go up or down",
+          "cn": "📝 **期末(35%)12/19(周六)10:00–12:00**(学校课表),教室**按姓氏分:A–P Room 660,S–Z Room 612**:**10 道选择题 + 8 道一段话的简答题**,2 小时,现场监考,**用自己的笔记本电脑运行 Respondus LockDown**(提前安装;用于测试的练习测验截止时间是 12/12 20:59,已过),**笔记 1 页,可双面**,独立作答 / **Canvas 考试 9:30 开放,12:30 截止,12:45 关闭**(12/12 在 Canvas 确认)/ 计算题只有 **incremental break-even 一种题型**,不考论文和案例的细节(12/5 课上说明)/ **样题和答案**:Files 的 `Exam Example Questions +Answers_2026.pptx`(12/6)/ 🟡 上课时间(10:00–12:00)与 Canvas 时间窗(9:30–12:30)如何衔接待确认 / 🟡 姓氏以 Q、R 开头的教室课表上没有写 / 同一天有 STAT 期末(13:00)/ 成绩申诉须在公布后一周内提出,整份重新评分,分数可能升也可能降",
           "new": true
         },
         {
@@ -1736,55 +1718,11 @@ const DATA = {
       "cn": "来源:WEMBA 52 Resource Guide(7/30 版)和 Cohort Communication 通知。个人学分进度与专业认定请向 Class Manager 确认"
     }
   },
-  "blockWeekDetail": [
-    {
-      "id": "oidd6140-2026-11",
-      "nav": {
-        "kr": "🧩 Innovation BW",
-        "en": "🧩 Innovation BW",
-        "cn": "🧩 Innovation BW"
-      },
-      "title": {
-        "kr": "🧩 블록위크: OIDD 6140 Innovation (11/30–12/3 종료), 수강자용 마무리 안내",
-        "en": "🧩 Block week: OIDD 6140 Innovation (Nov 30 – Dec 3, finished), wrap-up for those who took it",
-        "cn": "🧩 Block Week:OIDD 6140 Innovation(11/30–12/3 已结束),选课同学的收尾提示"
-      },
-      "sub": {
-        "kr": "수업은 12/3 에 끝났어요. 남은 것만 적어요 / 아래 시각은 모두 PT",
-        "en": "The course ended on Dec 3. Only what is left is listed here / all times below are PT",
-        "cn": "课程已于 12/3 结束,这里只列出剩下的事项 / 以下时间均为 PT"
-      },
-      "schedule": [],
-      "deadlines": [],
-      "notes": [
-        {
-          "kr": "**과목 평가 12/12(토) 20:59 PT** 마감",
-          "en": "**Course evaluation due Sat Dec 12, 8:59 PM PT**",
-          "cn": "**课程评价 12/12(周六)20:59 PT 截止**"
-        }
-      ],
-      "links": [
-        {
-          "label": {
-            "kr": "OIDD 6140 Canvas 홈 ↗",
-            "en": "OIDD 6140 Canvas home ↗",
-            "cn": "OIDD 6140 Canvas 首页 ↗"
-          },
-          "url": "https://canvas.upenn.edu/courses/1963666"
-        }
-      ],
-      "asOf": {
-        "kr": "지난 항목은 12/12 에 정리했어요(과목 평가 마감 12/12 20:59 PT 만 남음)",
-        "en": "Past items were cleared on Dec 12 (only the course evaluation due Dec 12, 8:59 PM PT is left)",
-        "cn": "过期事项已于 12/12 清理(只剩 12/12 20:59 PT 的课程评价)"
-      }
-    }
-  ],
   "schedule": {
     "notes": {
-      "kr": "🕒 출처: 학교 시간표 `52SF Weekend Schedule_18Dec26-19Dec26_v3.pdf`(Canvas Cohort Communication ▸ Files ▸ Weekend Schedules ▸ Term 2, 12/12 09:36 PT 게시). 바뀌면 학교 시간표가 기준이에요 / 📍 금요일은 섹션별이에요(Section 1 은 오전 MKTG, 오후 STAT / Section 2 는 오전 STAT, 오후 MKTG). 토요일은 9:00 디브리프만 두 섹션이 Room 660 에서 함께하고, 기말 2개는 성 기준 강의실이에요: **A–P 는 Room 660, S–Z 는 Room 612** / 🟡 시간표에 Q, R 로 시작하는 성이 빠져 있어요(오타로 보여요, 확인 필요) / 🟡 STAT 기말은 시간표 칸이 3시간(13:00–16:00)인데 안내된 시험은 2시간이라 끝나는 시각은 확인 필요 / 🟡 MKTG 기말은 수업 시간이 10:00–12:00 이고 Canvas 시험 창은 9:30 열림, 12:30 마감, 12:45 닫힘이라 둘의 관계는 확인 필요 / 🎓 금요일 점심에 Erika James 학장과 Brian Bushee 수석 부학장이 식당에서 함께해요(12/12 공지) / 🏨 Hyatt Regency SF (5 Embarcadero Ctr), 스터디룸 Board Rooms A, B, C 금 17:00–23:00, Wharton Pub 금 20:30–23:30(Hyatt Eclipse Bar) / 🖨 대형 프린터는 12/12(토)까지만 쓸 수 있어요",
-      "en": "🕒 Source: the school schedule `52SF Weekend Schedule_18Dec26-19Dec26_v3.pdf` (Canvas Cohort Communication ▸ Files ▸ Weekend Schedules ▸ Term 2, posted Dec 12, 9:36 AM PT). If anything changes, the school schedule is the reference / 📍 Friday is split by section (Section 1: MKTG in the morning, STAT in the afternoon / Section 2: STAT in the morning, MKTG in the afternoon). On Saturday only the 9:00 debrief is shared (both sections in Room 660); the two finals use rooms by last name: **A–P Room 660, S–Z Room 612** / 🟡 the schedule skips last names starting with Q and R (looks like a typo, needs to be confirmed) / 🟡 the STAT final block on the schedule is 3 hours (1:00–4:00 PM) while the announced exam is 2 hours, so the end time needs to be confirmed / 🟡 the MKTG final is 10:00 AM–12:00 PM in class, while the Canvas exam window opens at 9:30, is due at 12:30 and closes at 12:45, so how the two fit together needs to be confirmed / 🎓 at Friday lunch Dean Erika James and Sr. Vice Dean Brian Bushee join everyone in the dining room (announcement, Dec 12) / 🏨 Hyatt Regency SF (5 Embarcadero Ctr), study rooms Board Rooms A, B, C on Friday 5:00–11:00 PM, Wharton Pub on Friday 8:30–11:30 PM (Hyatt Eclipse Bar) / 🖨 the large printers work only through Sat Dec 12",
-      "cn": "🕒 来源:学校课表 `52SF Weekend Schedule_18Dec26-19Dec26_v3.pdf`(Canvas Cohort Communication ▸ Files ▸ Weekend Schedules ▸ Term 2,12/12 09:36 PT 发布)。如有变动以学校课表为准 / 📍 周五按班分开(Section 1 上午 MKTG、下午 STAT / Section 2 上午 STAT、下午 MKTG)。周六只有 9:00 的总结课两个班一起在 Room 660,两场期末按姓氏分教室:**A–P Room 660,S–Z Room 612** / 🟡 课表漏了姓氏以 Q、R 开头的同学(疑为笔误,待确认)/ 🟡 STAT 期末在课表上是 3 小时(13:00–16:00),而说明的考试是 2 小时,结束时间待确认 / 🟡 MKTG 期末课堂时间是 10:00–12:00,而 Canvas 考试 9:30 开放、12:30 截止、12:45 关闭,两者如何衔接待确认 / 🎓 周五午餐时 Erika James 院长和 Brian Bushee 高级副院长会在餐厅与大家一起(12/12 公告)/ 🏨 Hyatt Regency SF(5 Embarcadero Ctr),学习室 Board Rooms A、B、C 周五 17:00–23:00,Wharton Pub 周五 20:30–23:30(Hyatt Eclipse Bar)/ 🖨 大型打印机只能用到 12/12(周六)"
+      "kr": "🕒 출처: 학교 시간표 `52SF Weekend Schedule_18Dec26-19Dec26_v3.pdf`(Canvas Cohort Communication ▸ Files ▸ Weekend Schedules ▸ Term 2, 12/12 09:36 PT 게시). 바뀌면 학교 시간표가 기준이에요 / 📍 금요일은 섹션별이에요(Section 1 은 오전 MKTG, 오후 STAT / Section 2 는 오전 STAT, 오후 MKTG). 토요일은 9:00 디브리프만 두 섹션이 Room 660 에서 함께하고, 기말 2개는 성 기준 강의실이에요: **A–P 는 Room 660, S–Z 는 Room 612** / 🟡 시간표에 Q, R 로 시작하는 성이 빠져 있어요(오타로 보여요, 확인 필요) / 🟡 STAT 기말은 시간표 칸이 3시간(13:00–16:00)인데 안내된 시험은 2시간이라 끝나는 시각은 확인 필요 / 🟡 MKTG 기말은 수업 시간이 10:00–12:00 이고 Canvas 시험 창은 9:30 열림, 12:30 마감, 12:45 닫힘이라 둘의 관계는 확인 필요 / 🎓 금요일 점심에 Erika James 학장과 Brian Bushee 수석 부학장이 식당에서 함께해요(12/12 공지) / 🏨 Hyatt Regency SF (5 Embarcadero Ctr), 스터디룸 Board Rooms A, B, C 금 17:00–23:00, Wharton Pub 금 20:30–23:30(Hyatt Eclipse Bar) / 🖨 대형 프린터는 12/12(토)에 사용이 끝났어요",
+      "en": "🕒 Source: the school schedule `52SF Weekend Schedule_18Dec26-19Dec26_v3.pdf` (Canvas Cohort Communication ▸ Files ▸ Weekend Schedules ▸ Term 2, posted Dec 12, 9:36 AM PT). If anything changes, the school schedule is the reference / 📍 Friday is split by section (Section 1: MKTG in the morning, STAT in the afternoon / Section 2: STAT in the morning, MKTG in the afternoon). On Saturday only the 9:00 debrief is shared (both sections in Room 660); the two finals use rooms by last name: **A–P Room 660, S–Z Room 612** / 🟡 the schedule skips last names starting with Q and R (looks like a typo, needs to be confirmed) / 🟡 the STAT final block on the schedule is 3 hours (1:00–4:00 PM) while the announced exam is 2 hours, so the end time needs to be confirmed / 🟡 the MKTG final is 10:00 AM–12:00 PM in class, while the Canvas exam window opens at 9:30, is due at 12:30 and closes at 12:45, so how the two fit together needs to be confirmed / 🎓 at Friday lunch Dean Erika James and Sr. Vice Dean Brian Bushee join everyone in the dining room (announcement, Dec 12) / 🏨 Hyatt Regency SF (5 Embarcadero Ctr), study rooms Board Rooms A, B, C on Friday 5:00–11:00 PM, Wharton Pub on Friday 8:30–11:30 PM (Hyatt Eclipse Bar) / 🖨 the large printers were available only through Sat Dec 12",
+      "cn": "🕒 来源:学校课表 `52SF Weekend Schedule_18Dec26-19Dec26_v3.pdf`(Canvas Cohort Communication ▸ Files ▸ Weekend Schedules ▸ Term 2,12/12 09:36 PT 发布)。如有变动以学校课表为准 / 📍 周五按班分开(Section 1 上午 MKTG、下午 STAT / Section 2 上午 STAT、下午 MKTG)。周六只有 9:00 的总结课两个班一起在 Room 660,两场期末按姓氏分教室:**A–P Room 660,S–Z Room 612** / 🟡 课表漏了姓氏以 Q、R 开头的同学(疑为笔误,待确认)/ 🟡 STAT 期末在课表上是 3 小时(13:00–16:00),而说明的考试是 2 小时,结束时间待确认 / 🟡 MKTG 期末课堂时间是 10:00–12:00,而 Canvas 考试 9:30 开放、12:30 截止、12:45 关闭,两者如何衔接待确认 / 🎓 周五午餐时 Erika James 院长和 Brian Bushee 高级副院长会在餐厅与大家一起(12/12 公告)/ 🏨 Hyatt Regency SF(5 Embarcadero Ctr),学习室 Board Rooms A、B、C 周五 17:00–23:00,Wharton Pub 周五 20:30–23:30(Hyatt Eclipse Bar)/ 🖨 大型打印机只能用到 12/12(周六),现已停用"
     },
     "weekends": [
       {
@@ -2031,9 +1969,9 @@ const DATA = {
   },
   "canvasSoon": {
     "text": {
-      "kr": "📚 **가을 과목 Canvas**: 진행 중인 것은 STAT 6130, MKTG 6110(섹션별 사이트), FNCE 6130 과 LGST 6120 은 종강. 12/18–19 주말 전에는 STAT Files 의 Old exams ▸ Finals(연습 기말 3회분), MKTG Files 의 `Exam Example Questions +Answers_2026.pptx` 와 Post Lecture Slides(Session 1–7), MKTG 의 LockDown 연습 퀴즈(12/12 20:59)를 보세요. 12/18–19 주말 시간표(v3)는 Cohort Communication ▸ Files ▸ Weekend Schedules ▸ Term 2 에 12/12 에 올라왔어요.",
-      "en": "📚 **Fall course Canvas sites**: STAT 6130 and MKTG 6110 (one site per section) are still running; FNCE 6130 and LGST 6120 are complete. Before the Dec 18–19 weekend, look at Old exams ▸ Finals in STAT Files (three practice finals), `Exam Example Questions +Answers_2026.pptx` and Post Lecture Slides for Sessions 1–7 in MKTG Files, and the MKTG LockDown practice quiz (Dec 12, 8:59 PM). The Dec 18–19 weekend schedule (v3) was posted on Dec 12 in Cohort Communication ▸ Files ▸ Weekend Schedules ▸ Term 2.",
-      "cn": "📚 **秋季课程 Canvas**:仍在进行的是 STAT 6130、MKTG 6110(按班分站),FNCE 6130 和 LGST 6120 已结课。12/18–19 周末前请看:STAT Files 的 Old exams ▸ Finals(3 套期末练习卷)、MKTG Files 的 `Exam Example Questions +Answers_2026.pptx` 和 Post Lecture Slides(Session 1–7),以及 MKTG 的 LockDown 练习测验(12/12 20:59)。12/18–19 周末课表(v3)已于 12/12 发布在 Cohort Communication ▸ Files ▸ Weekend Schedules ▸ Term 2。"
+      "kr": "📚 **가을 과목 Canvas**: 진행 중인 것은 STAT 6130, MKTG 6110(섹션별 사이트), FNCE 6130 과 LGST 6120 은 종강. 12/18–19 주말 전에는 STAT Files 의 Old exams ▸ Finals(연습 기말 3회분), MKTG Files 의 `Exam Example Questions +Answers_2026.pptx` 와 Post Lecture Slides(Session 1–7)를 보세요. 12/18–19 주말 시간표(v3)는 Cohort Communication ▸ Files ▸ Weekend Schedules ▸ Term 2 에 12/12 에 올라왔어요.",
+      "en": "📚 **Fall course Canvas sites**: STAT 6130 and MKTG 6110 (one site per section) are still running; FNCE 6130 and LGST 6120 are complete. Before the Dec 18–19 weekend, look at Old exams ▸ Finals in STAT Files (three practice finals), `Exam Example Questions +Answers_2026.pptx` and Post Lecture Slides for Sessions 1–7 in MKTG Files. The Dec 18–19 weekend schedule (v3) was posted on Dec 12 in Cohort Communication ▸ Files ▸ Weekend Schedules ▸ Term 2.",
+      "cn": "📚 **秋季课程 Canvas**:仍在进行的是 STAT 6130、MKTG 6110(按班分站),FNCE 6130 和 LGST 6120 已结课。12/18–19 周末前请看:STAT Files 的 Old exams ▸ Finals(3 套期末练习卷)、MKTG Files 的 `Exam Example Questions +Answers_2026.pptx` 和 Post Lecture Slides(Session 1–7)。12/18–19 周末课表(v3)已于 12/12 发布在 Cohort Communication ▸ Files ▸ Weekend Schedules ▸ Term 2。"
     }
   },
   "canvasMap": [
@@ -2099,14 +2037,14 @@ const DATA = {
         "cn": "**Files**:**`Exam Example Questions +Answers_2026.pptx`(期末样题和答案,12/6)**、**Post Lecture Slides Session 5、6、7(12/6)**、Post Lecture Slides S1&2、S3&4、教学大纲 `2026 MKTG 6110 Syllabus_Sharif.pdf`(12/6 更新)、Marketing Math Slides、Analytic foundations、Mini Cases、`Student Guide to Pivot or Perish_Updated.pdf`、`Simulation Write up .docx`、`Case Preparation Materials.pptx` / 案例正文在 **Study.Net** / **Assignments** 里有各节课的主题和准备说明"
       },
       "submit": {
-        "kr": "**Assignments**: Practice Quiz(12/12 20:59), Simulation Decisions Due(12/17 20:59), 기말(12/19 Canvas 9:30 열림, 12:30 마감, 12:45 닫힘, Respondus), Simulation Debrief(팀 글, 12/22 20:59) / 케이스 참여 점수는 수업 중 평가(제출물 없음)",
-        "en": "**Assignments**: Practice Quiz (Dec 12, 8:59 PM), Simulation Decisions Due (Dec 17, 8:59 PM), final exam (Dec 19, Canvas opens 9:30 AM, due 12:30 PM, closes 12:45 PM, Respondus), Simulation Debrief (team paper, Dec 22, 8:59 PM) / case participation is graded in class (nothing to submit)",
-        "cn": "**Assignments**:Practice Quiz(12/12 20:59)、Simulation Decisions Due(12/17 20:59)、期末(12/19 Canvas 9:30 开放,12:30 截止,12:45 关闭,Respondus)、Simulation Debrief(小组文章,12/22 20:59)/ 案例参与分在课上评定(无需提交)"
+        "kr": "**Assignments**: Practice Quiz(12/12 20:59, 마감 지남), Simulation Decisions Due(12/17 20:59), 기말(12/19 Canvas 9:30 열림, 12:30 마감, 12:45 닫힘, Respondus), Simulation Debrief(팀 글, 12/22 20:59) / 케이스 참여 점수는 수업 중 평가(제출물 없음)",
+        "en": "**Assignments**: Practice Quiz (Dec 12, 8:59 PM, deadline passed), Simulation Decisions Due (Dec 17, 8:59 PM), final exam (Dec 19, Canvas opens 9:30 AM, due 12:30 PM, closes 12:45 PM, Respondus), Simulation Debrief (team paper, Dec 22, 8:59 PM) / case participation is graded in class (nothing to submit)",
+        "cn": "**Assignments**:Practice Quiz(12/12 20:59,已过截止时间)、Simulation Decisions Due(12/17 20:59)、期末(12/19 Canvas 9:30 开放,12:30 截止,12:45 关闭,Respondus)、Simulation Debrief(小组文章,12/22 20:59)/ 案例参与分在课上评定(无需提交)"
       },
       "watch": {
-        "kr": "📵 수업 중 기기 금지라 **슬라이드는 인쇄**해 가세요(대형 프린터는 12/12 까지) / Canvas 가 섹션별이라 내 섹션 사이트의 날짜를 보세요 / 다음 수업 12/18(금) S9, S10: Section 1 9:30–12:30, Section 2 14:00–17:00, Room 612 / 🟡 Session 9, 10, 11 슬라이드는 12/12 현재 Files 에 없어요",
-        "en": "📵 No devices in class, so **print the slides** (the large printers work only through Dec 12) / Canvas is per section, so check the dates on your own section's site / next class Fri Dec 18, S9 and S10: Section 1 9:30 AM–12:30 PM, Section 2 2:00–5:00 PM, Room 612 / 🟡 slides for Sessions 9, 10 and 11 are not in Files yet (checked Dec 12)",
-        "cn": "📵 课上禁用电子设备,请**打印幻灯片**(大型打印机只能用到 12/12)/ Canvas 按班分站,请看自己班级站点的日期 / 下次课 12/18(周五)S9、S10:Section 1 9:30–12:30,Section 2 14:00–17:00,Room 612 / 🟡 Session 9、10、11 的幻灯片 12/12 时 Files 里还没有"
+        "kr": "📵 수업 중 기기 금지라 **슬라이드는 인쇄**해 가세요(대형 프린터는 12/12 에 종료) / Canvas 가 섹션별이라 내 섹션 사이트의 날짜를 보세요 / 다음 수업 12/18(금) S9, S10: Section 1 9:30–12:30, Section 2 14:00–17:00, Room 612 / 🟡 Session 9, 10, 11 슬라이드는 12/12 현재 Files 에 없어요",
+        "en": "📵 No devices in class, so **print the slides** (the large printers ended on Dec 12) / Canvas is per section, so check the dates on your own section's site / next class Fri Dec 18, S9 and S10: Section 1 9:30 AM–12:30 PM, Section 2 2:00–5:00 PM, Room 612 / 🟡 slides for Sessions 9, 10 and 11 are not in Files yet (checked Dec 12)",
+        "cn": "📵 课上禁用电子设备,请**打印幻灯片**(大型打印机 12/12 已停用)/ Canvas 按班分站,请看自己班级站点的日期 / 下次课 12/18(周五)S9、S10:Section 1 9:30–12:30,Section 2 14:00–17:00,Room 612 / 🟡 Session 9、10、11 的幻灯片 12/12 时 Files 里还没有"
       }
     },
     {
@@ -2122,9 +2060,9 @@ const DATA = {
         "cn": "无需提交(仅公告)"
       },
       "watch": {
-        "kr": "🔔 **가장 잘 놓치는 채널입니다.** 등록 마감, 특강, 워크숍, 비자 공지가 전부 여기로 옵니다 / ⚠️ 가을 자료가 **'Term 5'** 로 표기돼 있는데 우리 Term 2 와 같은 것입니다 / 최근 공지: **12/18–19 주말 안내(12/12, 학장 방문 포함)**, **봄 블록위크 Add/Drop 오픈 공지(12/10, 12/4 연기 뒤)**, 12/4–5 시간표와 프린터 안내(11/24, 대형 프린터는 12/12 까지), Executive Perspectives 동문 대담(남은 회차 12/18)",
-        "en": "🔔 **The channel people miss most.** Registration deadlines, special talks, workshops and visa notices all come through here / ⚠️ fall materials are labeled **'Term 5'**, which is the same as our Term 2 / recent announcements: **the Dec 18–19 weekend announcement (Dec 12, includes the Dean's visit)**, **the spring block week Add/Drop opening notice (Dec 10, after the Dec 4 postponement)**, Dec 4–5 schedule and printer note (Nov 24; the large printers work only through Dec 12), Executive Perspectives alumni talks (one left, Dec 18)",
-        "cn": "🔔 **最容易漏看的频道。** 选课截止、讲座、工作坊、签证通知都发在这里 / ⚠️ 秋季资料标为 **'Term 5'**,其实就是我们的 Term 2 / 最近公告:**12/18–19 周末通知(12/12,含院长到访)**、**春季 Block Week Add/Drop 开放通知(12/10,12/4 延期之后)**、12/4–5 课表和打印机提示(11/24,大型打印机只能用到 12/12)、Executive Perspectives 校友对谈(还剩 12/18 一场)"
+        "kr": "🔔 **가장 잘 놓치는 채널입니다.** 등록 마감, 특강, 워크숍, 비자 공지가 전부 여기로 옵니다 / ⚠️ 가을 자료가 **'Term 5'** 로 표기돼 있는데 우리 Term 2 와 같은 것입니다 / 최근 공지: **12/18–19 주말 안내(12/12, 학장 방문 포함)**, **봄 블록위크 Add/Drop 오픈 공지(12/10, 12/4 연기 뒤)**, 12/4–5 시간표와 프린터 안내(11/24, 대형 프린터는 12/12 에 종료), Executive Perspectives 동문 대담(남은 회차 12/18)",
+        "en": "🔔 **The channel people miss most.** Registration deadlines, special talks, workshops and visa notices all come through here / ⚠️ fall materials are labeled **'Term 5'**, which is the same as our Term 2 / recent announcements: **the Dec 18–19 weekend announcement (Dec 12, includes the Dean's visit)**, **the spring block week Add/Drop opening notice (Dec 10, after the Dec 4 postponement)**, Dec 4–5 schedule and printer note (Nov 24; the large printers ended on Dec 12), Executive Perspectives alumni talks (one left, Dec 18)",
+        "cn": "🔔 **最容易漏看的频道。** 选课截止、讲座、工作坊、签证通知都发在这里 / ⚠️ 秋季资料标为 **'Term 5'**,其实就是我们的 Term 2 / 最近公告:**12/18–19 周末通知(12/12,含院长到访)**、**春季 Block Week Add/Drop 开放通知(12/10,12/4 延期之后)**、12/4–5 课表和打印机提示(11/24,大型打印机 12/12 已停用)、Executive Perspectives 校友对谈(还剩 12/18 一场)"
       }
     },
     {
